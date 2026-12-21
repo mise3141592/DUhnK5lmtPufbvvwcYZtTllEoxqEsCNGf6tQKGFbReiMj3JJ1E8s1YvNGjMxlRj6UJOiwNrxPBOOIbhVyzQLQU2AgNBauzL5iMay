@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="https://woojoon.today/">
+<link rel="stylesheet" href="https://woojoon.today/assets/index-8us7ZMJe.css">
+</head>
+<body>
+<div class="container">
+<div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Gold IV" style="background: rgb(236, 154, 0);">골드 4</span><h2 title="룰렛" style="margin: 0px;">#3905번 · 룰렛</h2></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 1초 · 메모리 제한 256MB</span></div><hr><h3>문제</h3><div class="boj-content"><div class="_chunkWrapper_6ta1u_30"><p class="font-claude-response-body break-words whitespace-normal"><span class="_animating_6ta1u_10" data-newtext-seq="0">미세미세는 </span><span class="_animating_6ta1u_10" data-newtext-seq="6">Geometry Dash </span><span class="_animating_6ta1u_10" data-newtext-seq="20">룰렛을 플레이하려고 </span><span class="_animating_6ta1u_10" data-newtext-seq="31">한다. 모든 맵은 m개의 </span><span class="_animating_6ta1u_10" data-newtext-seq="45">구간으로 이루어져 있다. </span><span class="_animating_6ta1u_10" data-newtext-seq="59">미세미세가 지금까지 </span><strong>스킵하지 않고 통과한 맵의 수</strong><span class="_animating_6ta1u_10" data-newtext-seq="72">를 k라고 하자 </span><span class="_animating_6ta1u_10" data-newtext-seq="99">(처음에는 k = 0).</span></p></div><div class="_chunkWrapper_6ta1u_30"><p class="font-claude-response-body break-words whitespace-normal"><span class="_animating_6ta1u_10" data-newtext-seq="0">룰렛의 규칙은 아래와 </span><span class="_animating_6ta1u_10" data-newtext-seq="12">같다.</span></p></div><div class="_chunkWrapper_6ta1u_30"><ul class="[li_&amp;]:mb-0 [li_&amp;]:mt-1 [li_&amp;]:gap-1 [&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc flex flex-col gap-1 pl-8 mb-3">
+<li class="font-claude-response-body whitespace-normal break-words pl-2"><span class="_animating_6ta1u_10" data-newtext-seq="2">미세미세는 </span><span class="_animating_6ta1u_10" data-newtext-seq="8">주어진 n개의 맵을 </span><strong>첫 번째 맵부터 순서대로</strong><span class="_animating_6ta1u_10" data-newtext-seq="21"> 하나씩 처리한다. 각 </span><span class="_animating_6ta1u_10" data-newtext-seq="49">맵은 통과하거나 스킵할 수 </span><span class="_animating_6ta1u_10" data-newtext-seq="64">있으며, 한 번 지나간 </span><span class="_animating_6ta1u_10" data-newtext-seq="77">맵으로는 되돌아올 수 </span><span class="_animating_6ta1u_10" data-newtext-seq="89">없다.</span></li>
+<li class="font-claude-response-body whitespace-normal break-words pl-2"><span class="_animating_6ta1u_10" data-newtext-seq="89">어떤 맵을 </span><strong>통과</strong><span class="_animating_6ta1u_10" data-newtext-seq="103">할 경우, 그 </span><span class="_animating_6ta1u_10" data-newtext-seq="115">맵의 (k+1)번째 </span><span class="_animating_6ta1u_10" data-newtext-seq="126">구간까지 통과해야 하며 이때 </span><span class="_animating_6ta1u_10" data-newtext-seq="142">노력 </span><span class="_animating_6ta1u_10" data-newtext-seq="145">a</span><span class="_animating_6ta1u_10" data-newtext-seq="146">_{k+1}이 든다. 통과에 성공하면 k가 1 증가한다.</span></li>
+<li class="font-claude-response-body whitespace-normal break-words pl-2"><span class="_animating_6ta1u_10" data-newtext-seq="146">어떤 맵을 </span><strong>스킵</strong><span class="_animating_6ta1u_10" data-newtext-seq="188">할 경우, 아무 </span><span class="_animating_6ta1u_10" data-newtext-seq="201">노력 없이 다음 맵으로 </span><span class="_animating_6ta1u_10" data-newtext-seq="214">넘어가며 k는 변하지 </span><span class="_animating_6ta1u_10" data-newtext-seq="226">않는다. 스킵은 전체 과정에서 </span><span class="_animating_6ta1u_10" data-newtext-seq="243">최대 s번까지만 사용할 </span><span class="_animating_6ta1u_10" data-newtext-seq="256">수 있다.</span></li>
+<li class="font-claude-response-body whitespace-normal break-words pl-2"><span class="_animating_6ta1u_10" data-newtext-seq="256">어떤 </span><span class="_animating_6ta1u_10" data-newtext-seq="267">맵을 스킵하지 않고 </span><span class="_animating_6ta1u_10" data-newtext-seq="278">통과했을 때 그 통과가 </span><strong>m번째 구간(마지막 구간)</strong><span class="_animating_6ta1u_10" data-newtext-seq="293"> 통과, 즉 k가 </span><span class="_animating_6ta1u_10" data-newtext-seq="319">m이 되는 순간이면 </span><span class="_animating_6ta1u_10" data-newtext-seq="330">룰렛을 </span><strong>클리어</strong><span class="_animating_6ta1u_10" data-newtext-seq="330">한다</span><span class="_animating_6ta1u_10" data-newtext-seq="343">.</span></li>
+</ul></div><div class="_chunkWrapper_6ta1u_30"><p class="font-claude-response-body break-words whitespace-normal"><span class="_animating_6ta1u_10" data-newtext-seq="0">즉 클리어하려면 </span><span class="_animating_6ta1u_10" data-newtext-seq="9">서로 다른 m개의 맵을 </span><span class="_animating_6ta1u_10" data-newtext-seq="22">순서대로 골라 각각 1, </span><span class="_animating_6ta1u_10" data-newtext-seq="36">2, …, m번째 </span><span class="_animating_6ta1u_10" data-newtext-seq="46">구간을 통과해야 하며, </span><span class="_animating_6ta1u_10" data-newtext-seq="59">그 사이에 있는 </span><span class="_animating_6ta1u_10" data-newtext-seq="68">맵들은 스킵으로 건너뛴다.</span></p></div><div class="_chunkWrapper_6ta1u_30"><p class="font-claude-response-body break-words whitespace-normal"><span class="_animating_6ta1u_10" data-newtext-seq="0">각 맵의 각 </span><span class="_animating_6ta1u_10" data-newtext-seq="7">구간까지 필요한 노력이 </span><span class="_animating_6ta1u_10" data-newtext-seq="20">주어질 때, 미세미세가 </span><span class="_animating_6ta1u_10" data-newtext-seq="33">룰렛을 클리어할 때까지 </span><span class="_animating_6ta1u_10" data-newtext-seq="46">드는 노력의 총합의 </span><span class="_animating_6ta1u_10" data-newtext-seq="57">최솟값을 구하여라.</span></p></div></div><h3>입력</h3><div class="boj-content"><p class="font-claude-response-body break-words whitespace-normal">첫째 줄에 맵의 개수 n, 구간의 개수 m, 사용할 수 있는 스킵 횟수 s가 주어진다. (m ≤ n ≤ 10000, 1 ≤ m ≤ 50, 0 ≤ s ≤ n−m)</p>
+<p class="font-claude-response-body break-words whitespace-normal">둘째 줄부터 n개의 줄에 걸쳐, i번째 맵의 각 구간까지 통과하는 데 필요한 노력 a_1, a_2, …, a_m이 주어진다. (1 ≤ a_i ≤ 10000, i &lt; j이면 a_i ≤ a_j)</p></div><h3>출력</h3><div class="boj-content"><div>노력 총합의 최솟값을 출력한다.</div><h3>예제 1</h3>첫 번째 맵의 1번째 구간을 통과하여 1의 노력을 한다. 그 이후 k는 1이 된다.<div>두 번째 맵은 스킵하여 세 번째 맵으로 넘어간다. <span style="font-weight: bold;">이때 k는 여전히 1이다.</span></div><div>세 번째 맵의 2번째 구간을 통과하여 5의 노력을 한다. 그 이후 k는 2가 된다.</div><div>네 번째 맵은 스킵하여 다섯 번째 맵으로 넘어간다.&nbsp;<span style="font-weight: 700; color: var(--text);">이때 k는 여전히 2이다.</span></div><div>다섯 번째 맵의 3번째 구간을 통과하여 20의 노력을 한다. 마지막 구간을 통과하였으므로 미세미세는 룰렛을 클리어하였다.</div><div>이 과정에서 미세미세는 총합 26의 노력을 한다.</div><h3>서브태스크</h3><table><thead>
+  <tr>
+    <th>번호</th>
+    <th>점수</th>
+    <th style="text-align: left;">제한 조건</th>
+  </tr></thead>
+<tbody>
+  <tr>
+    <td>1</td>
+    <td>5</td>
+    <td style="text-align: left;">n ≤ 12</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td>13</td>
+    <td style="text-align: left;">n ≤ 1000,&nbsp;s ≤ 2</td></tr>
+  <tr>
+    <td>3</td>
+    <td>9</td>
+    <td style="text-align: left;">s&nbsp;≤ 1</td></tr>
+  <tr>
+    <td>4</td>
+    <td>30</td>
+    <td style="text-align: left;">n ≤ 1000</td></tr>
+  <tr>
+    <td>5</td>
+    <td>43</td>
+    <td style="text-align: left;">추가 제약 조건이 없다.</td>
+  </tr>
+</tbody>
+</table></div><div class="sample-section"><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">5 3 2
+1 2 3
+999 999 999
+5 5 5
+1 20 21
+1 4 20</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">26</pre></div></div></div><div class="problem-source" style="margin-top: 24px; padding: 10px 14px; border-radius: 6px; font-size: 13px;"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 만든 사람</div><div>광주과학고등학교 · <a href="https://woojoon.today/users/3612">3612 정영록</a></div><div style="margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--border);"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 수정한 사람</div><div style="display: flex; flex-direction: column; gap: 4px;"><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"><strong>`</strong></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 10. 16. 10:08 · <a href="https://woojoon.today/users/3612" style="color: inherit;">3612 정영록</a></span></div></div></div></div><hr><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap;"><h3 style="margin: 0px; cursor: pointer; user-select: none;">▸ 전체 제출 현황</h3><span class="muted" style="font-size: 13px;">시도 <b>2</b>명 · 성공 <b>2</b>명 · 제출 <b>4</b>건 · AC <b>3</b>건</span></div></div>
+</div>
+</body>
+</html>

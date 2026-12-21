@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="https://woojoon.today/">
+<link rel="stylesheet" href="https://woojoon.today/assets/index-8us7ZMJe.css">
+</head>
+<body>
+<div class="container">
+<div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Silver V" style="background: rgb(67, 95, 122);">실버 5</span><h2 title="몬스터 전투 시스템" style="margin: 0px;">#3965번 · 몬스터 전투 시스템</h2></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 1.001초 · 메모리 제한 432MB</span></div><hr><h3>문제</h3><div class="boj-content"><div>플레이어와 여러 몬스터가 전투하는 게임을 구현하세요.</div><div><br></div><div>`Player` 클래스와 `Monster` 클래스를 작성합니다.</div><div><br></div><div>플레이어와 몬스터는 다음 정보를 가집니다.</div><div><br></div><div>- 이름</div><div>- 체력</div><div>- 공격력</div><div><br></div><div>다음 메서드를 구현하세요.</div><div><br></div><div>### `take_damage(damage)`</div><div><br></div><div>받은 피해만큼 체력을 감소시킵니다.</div><div><br></div><div>체력은 0보다 작아질 수 없습니다.</div><div><br></div><div>### `is_alive()`</div><div><br></div><div>체력이 0보다 크면 `True`, 아니면 `False`를 반환합니다.</div><div><br></div><div>### `attack_enemy(enemy)`</div><div><br></div><div>자신의 공격력만큼 상대에게 피해를 줍니다.</div><div><br></div><div>플레이어가 각 몬스터를 한 번에 하나씩 공격합니다.</div><div><br></div><div>몬스터의 체력이 0이 될 때까지 공격하며, 몬스터가 쓰러지면 다음 몬스터로 넘어갑니다.</div></div><h3>입력</h3><div class="boj-content"><div>첫째 줄에 플레이어의 이름, 체력, 공격력이 주어집니다.</div><div><br></div><div>둘째 줄에 몬스터의 수 `N`이 주어집니다.</div><div><br></div><div>다음 N개의 줄에 몬스터의 이름, 체력, 공격력이 주어집니다.</div><div><br></div><div><div>## 제한</div><div><br></div><div>- `1 ≤ N ≤ 20`</div><div>- 체력은 1 이상 1000 이하</div><div>- 공격력은 1 이상 200 이하</div></div></div><h3>출력</h3><div class="boj-content"><div>플레이어가 공격할 때마다 다음을 출력합니다.</div><div><br></div><div>`플레이어이름 attacks 몬스터이름`</div><div><br></div><div>그 다음 줄에&nbsp;<span style="color: var(--text);">`몬스터이름 HP: 현재체력`&nbsp;</span><span style="color: var(--text);">을 출력합니다.</span></div><div><br></div><div>몬스터가 쓰러지면&nbsp;<span style="color: var(--text);">`몬스터이름 defeated`&nbsp;</span><span style="color: var(--text);">를 출력합니다.</span></div></div><div class="sample-section"><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">Hero 100 30
+2
+Slime 40 10
+Goblin 60 15</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">Hero attacks Slime
+Slime HP: 10
+Hero attacks Slime
+Slime HP: 0
+Slime defeated
+Hero attacks Goblin
+Goblin HP: 30
+Hero attacks Goblin
+Goblin HP: 0
+Goblin defeated</pre></div></div><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">Hero 297 63
+1
+Monster1 152 37
+</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">Hero attacks Monster1
+Monster1 HP: 89
+Hero attacks Monster1
+Monster1 HP: 26
+Hero attacks Monster1
+Monster1 HP: 0
+Monster1 defeated
+</pre></div></div></div><div class="problem-source" style="margin-top: 24px; padding: 10px 14px; border-radius: 6px; font-size: 13px;"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 만든 사람</div><div>광주과학고등학교 · <a href="https://woojoon.today/users/1112">1112 이진헌</a></div></div><hr><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap;"><h3 style="margin: 0px; cursor: pointer; user-select: none;">▸ 전체 제출 현황</h3><span class="muted" style="font-size: 13px;">시도 <b>9</b>명 · 성공 <b>9</b>명 · 제출 <b>27</b>건 · AC <b>9</b>건</span></div></div>
+</div>
+</body>
+</html>

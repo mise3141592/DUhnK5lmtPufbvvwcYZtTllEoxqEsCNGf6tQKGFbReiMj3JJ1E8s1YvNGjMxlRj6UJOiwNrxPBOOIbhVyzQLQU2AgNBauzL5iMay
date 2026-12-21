@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="https://woojoon.today/">
+<link rel="stylesheet" href="https://woojoon.today/assets/index-8us7ZMJe.css">
+</head>
+<body>
+<div class="container">
+<div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Gold V" style="background: rgb(236, 154, 0);">골드 5</span><h2 title="이차곡선 클래스" style="margin: 0px;">#3998번 · 이차곡선 클래스</h2></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 2초 · 메모리 제한 512MB</span></div><hr><h3>문제</h3><div class="boj-content">이차곡선을 나타내는&nbsp;ConicSection 클래스를 작성하시오.<h3>초기화</h3>이차곡선은 아래와 같은 정보를 가진다.<div>● `a`,`b`,`c`,`d`,`e`: 이차곡선 ax²+by²+cx+dy+e=0의 각 항의 계수<br><h3>메서드 설명</h3>`normal()`: 해당 이차곡선의 일반형을 아래와 같이 보기 좋게 반환한다.</div><div>`isParabola()`,`isEllipse()`,`isHyperbola()`: 해당 이차곡선이 포물선/타원/쌍곡선이면 True, 아니면 False를 반환한다.</div><div>`tangentline(x, y)`: 해당 이차곡선 위의 점 (x, y) 위의 접선을 아래와 같이 보기 좋게 반환한다. 만약 점 (x, y)가 이차곡선 위에 있지 않다면 None을 반환한다.</div><div>`cent()`: 해당 이차곡선의 중심의 좌표를 Tuple 형태로 반환한다.</div></div><h3>입력</h3><div class="boj-content">첫째 줄에 이차곡선의 개수 n이 주어진다.<div>둘째 줄부터 n개의 줄에 걸쳐 각각의 이차곡선의 a, b, c, d, e가 주어진다.</div><div>n+2째 줄에 쿼리의 개수 q가 주어진다.</div><div>n+3째 줄부터 q개의 줄에 걸쳐 쿼리가 주어진다.&nbsp;</div><h3>쿼리 설명</h3><div>`k normal`: k번째 이차곡선의 일반형을 출력한다.</div><div>`k isParabola`, `k isEllipse`, `k isHyperbola`: k번째 이차곡선이 포물선/타원/쌍곡선이면 `YES`, 아니면 `NO`를 출력한다.</div><div>`k tangentline x y`: k번째 이차곡선 위의 점 (x, y)<span style="color: var(--text);">&nbsp;</span><span style="color: var(--text);">위의 접선을 출력한다.&nbsp;</span><span style="color: var(--text);">만약 점 (x, y)가 이차곡선 위에 있지 않다면 `SON`을 출력한다.</span></div><div><span style="color: var(--text);">`k cent` k번째 이차곡선의 중심(포물선이면 꼭짓점)의 좌표를 (x, y) 형식으로 출력한다.</span></div><h3>제한</h3>● 1&nbsp;≤ n, q ≤&nbsp;63333<div>●&nbsp;<span style="color: var(--text);">모든 이차곡선은 포물선, 타원, 쌍곡선 중 하나이다.</span></div><div>● 모든 이차곡선의 중심<span style="color: var(--text);">(포물선이면 꼭짓점)</span><span style="color: var(--text);">의 좌표는 정수이다.</span></div><div>● -63333&nbsp;<span style="color: var(--text);">≤&nbsp;</span><span style="color: var(--text);">a, b, c, d, e&nbsp;</span><span style="color: var(--text);">≤ 63333</span></div><div>● c와 d는 2로 나누어 떨어진다.<span style="color: var(--text);"></span></div><div>● 입력으로 주어지는 모든 수는 정수이다.</div></div><h3>출력</h3><div class="boj-content"><div>각각의 쿼리마다 정답을 한 줄에 하나씩 출력한다.</div></div><div class="sample-section"><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">2
+0 1 -4 6 29
+4 3 -24 -12 0
+9
+1 normal
+2 normal
+1 isParabola
+1 isEllipse
+1 isHyperbola
+1 cent
+2 cent
+1 tangentline 9 1
+2 tangentline 0 39420</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">y²-4x+6y+29=0
+4x²+3y²-24x-12y=0
+YES
+NO
+NO
+(5, -3)
+(3, 2)
+-2x+4y+14=0
+SON</pre></div></div><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">8
+0 29 -94 -1798 26271
+10 0 420 38 3612
+26 0 2028 42 40050
+0 16 -94 -96 50
+-16 13 800 52 6527
+16 7 928 -28 -11475
+-22 5 -1056 180 -7964
+0 25 32 -1600 26912
+9
+2 normal
+5 isParabola
+1 normal
+4 tangentline 96 -50
+3 isParabola
+2 isEllipse
+5 isHyperbola
+2 isHyperbola
+6 tangentline 3 37
+</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">10x²+420x+38y+3612=0
+NO
+29y²-94x-1798y+26271=0
+SON
+YES
+NO
+YES
+NO
+512x+245y-10601=0
+</pre></div></div></div><div class="problem-source" style="margin-top: 24px; padding: 10px 14px; border-radius: 6px; font-size: 13px;"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 만든 사람</div><div>광주과학고등학교 · <a href="https://woojoon.today/users/3612">3612 정영록</a></div><div style="margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--border);"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 수정한 사람</div><div style="display: flex; flex-direction: column; gap: 4px;"><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"><strong>`</strong></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 09. 13. 21:32 · <a href="https://woojoon.today/users/3612" style="color: inherit;">3612 정영록</a></span></div></div></div></div><hr><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap;"><h3 style="margin: 0px; cursor: pointer; user-select: none;">▸ 전체 제출 현황</h3><span class="muted" style="font-size: 13px;">시도 <b>6</b>명 · 성공 <b>5</b>명 · 제출 <b>50</b>건 · AC <b>18</b>건</span></div></div>
+</div>
+</body>
+</html>

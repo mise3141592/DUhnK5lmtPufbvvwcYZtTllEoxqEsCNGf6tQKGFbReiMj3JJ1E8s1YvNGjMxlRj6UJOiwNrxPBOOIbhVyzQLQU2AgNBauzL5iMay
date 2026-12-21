@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="https://woojoon.today/">
+<link rel="stylesheet" href="https://woojoon.today/assets/index-8us7ZMJe.css">
+</head>
+<body>
+<div class="container">
+<div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Silver II" style="background: rgb(67, 95, 122);">실버 2</span><h2 title="영화관 좌석" style="margin: 0px;">#4012번 · 영화관 좌석</h2></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 1초 · 메모리 제한 256MB</span></div><hr><h3>문제</h3><div class="boj-content"><p data-start="4360" data-end="4391" class="PDq2pG_selectionAnchorContainer">영화관의 좌석을 관리하는 <code data-start="4374" data-end="4380">Seat</code> 클래스를 작성하자.<span aria-hidden="true" class="PDq2pG_selectionAnchor"></span></p>
+<p data-start="4393" data-end="4417">각 좌석은 좌석 번호와 예약 여부를 가진다.</p>
+<p data-start="4419" data-end="4463">예약 여부는 외부에서 직접 접근할 수 없도록 <strong data-start="4444" data-end="4453">정보 은닉</strong>을 사용해야 한다.</p>
+<p data-start="4465" data-end="4478">다음 메서드를 구현한다.</p>
+<ul data-start="4480" data-end="4530">
+<li data-start="4480" data-end="4505">
+<code data-start="4482" data-end="4493">reserve()</code> : 좌석을 예약한다.
+</li>
+<li data-start="4506" data-end="4530">
+<code data-start="4508" data-end="4518">cancel()</code> : 예약을 취소한다.
+</li>
+</ul>
+<p data-start="4532" data-end="4589">이미 예약된 좌석을 다시 예약하거나, 예약되지 않은 좌석을 취소하는 경우 아무 변화도 일어나지 않는다.</p>
+<p data-start="4591" data-end="4661">또한 <code data-start="4594" data-end="4603">print()</code>를 이용해 <code data-start="4609" data-end="4615">Seat</code> 객체의 출력이 되도록 해야 한다.</p>
+<p data-start="4663" data-end="4684">예약된 좌석은 다음 형식으로 출력한다.</p><p data-start="4663" data-end="4684"><span style="background-color: rgb(241, 243, 245); color: rgb(199, 37, 78); font-family: D2Coding, &quot;Fira Code&quot;, Consolas, Menlo, &quot;Courier New&quot;, monospace; font-size: 13px;">A1: RESERVED</span></p>
+<p data-start="4712" data-end="4736">예약되지 않은 좌석은 다음과 같이 출력한다.</p><p data-start="4712" data-end="4736"><span style="background-color: rgb(241, 243, 245); color: rgb(199, 37, 78); font-family: D2Coding, &quot;Fira Code&quot;, Consolas, Menlo, &quot;Courier New&quot;, monospace; font-size: 13px;">A1: EMPTY</span></p></div><h3>입력</h3><div class="boj-content"><p data-start="4768" data-end="4791" class="PDq2pG_selectionAnchorContainer">첫째 줄에 좌석의 개수 <code data-start="4781" data-end="4784">N</code>이 주어진다.<span aria-hidden="true" class="PDq2pG_selectionAnchor"></span></p>
+<p data-start="4793" data-end="4817">다음 <code data-start="4796" data-end="4799">N</code>개의 줄에 좌석 번호가 주어진다.</p>
+<p data-start="4819" data-end="4843">그 다음 줄에 명령 개수 <code data-start="4833" data-end="4836">M</code>이 주어진다.</p>
+<p data-start="4845" data-end="4866">다음 <code data-start="4848" data-end="4851">M</code>개의 줄에 명령이 주어진다.</p>
+<ul data-start="4868" data-end="4914">
+<li data-start="4868" data-end="4884">
+<code data-start="4870" data-end="4884">reserve 좌석번호</code>
+</li>
+<li data-start="4885" data-end="4900">
+<code data-start="4887" data-end="4900">cancel 좌석번호</code>
+</li>
+<li data-start="4901" data-end="4914">
+<code data-start="4903" data-end="4914">show 좌석번호</code></li></ul><div><span style="font-size: 16px; font-weight: bold;">제한</span></div><li data-start="4966" data-end="4980"><code data-start="4968" data-end="4980">1 ≤ N ≤ 20</code><span aria-hidden="true" class="PDq2pG_selectionAnchor"></span>
+</li>
+<li data-start="4981" data-end="4996">
+<code data-start="4983" data-end="4996">10 ≤ M ≤ 50</code></li></div><h3>출력</h3><div class="boj-content"><code data-start="4923" data-end="4929">show</code> 명령이 주어질 때마다 해당 좌석 객체를 출력한다.</div><div class="sample-section"><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">3
+A4
+B2
+C1
+5
+reverse A4
+show A4
+cancel B2
+show C1
+show B2</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">A4: RESERVED
+C1: EMPTY
+B2: EMPTY</pre></div></div></div><div class="problem-source" style="margin-top: 24px; padding: 10px 14px; border-radius: 6px; font-size: 13px;"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 만든 사람</div><div>광주과학고등학교 · <a href="https://woojoon.today/users/1112">1112 이진헌</a></div></div><hr><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap;"><h3 style="margin: 0px; cursor: pointer; user-select: none;">▸ 전체 제출 현황</h3><span class="muted" style="font-size: 13px;">시도 <b>2</b>명 · 성공 <b>2</b>명 · 제출 <b>4</b>건 · AC <b>2</b>건</span></div></div>
+</div>
+</body>
+</html>

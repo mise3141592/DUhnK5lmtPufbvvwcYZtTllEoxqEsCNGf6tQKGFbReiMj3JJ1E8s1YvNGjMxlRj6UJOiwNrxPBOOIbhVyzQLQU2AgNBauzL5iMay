@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="https://woojoon.today/">
+<link rel="stylesheet" href="https://woojoon.today/assets/index-8us7ZMJe.css">
+</head>
+<body>
+<div class="container">
+<div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Diamond III" style="background: rgb(0, 180, 252);">다이아몬드 3</span><h2 title="Ⓒ Cinccino (치라치노)" style="margin: 0px;">Pokemon_C · Ⓒ Cinccino (치라치노)</h2></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 3초 · 메모리 제한 573MB</span></div><hr><h3>문제</h3><div class="boj-content">치라치노는 방에 먼지 한 톨도 용납하지 않는 치료가 필요할 정도로 심각한 결벽증이다. 오늘도 신나게 집에 들어온 치라치노는 방에 n개의 먼지가 있는 것을 발견했다. 매일 먼지를 치우기는 귀찮았기 때문에 치라치노는 로봇청소기를 이용하기로 했다. 하지만 바닥에는 인형들이 전시되어 있었다. 치라치노는 인형들이 흐트러지는 것을 몹시 싫어하기 때문에 로봇청소기는 반드시 인형을 피해 가야 한다고 가정한다. 치라치노의 방은 무한한 좌표평면 모양이며 먼지와 인형은 항상 정수 격자점에 있다. 로봇청소기의 폭은 d이며 이 값은 정수이다. 즉 로봇청소기는 거리가 d인 두 평행한 직선의 경게 또는 내부의 공간을 청소할 수 있으며 도중에 멈추는 것은 불가능하다. 당연한 소리지만 그 공간 내에 인형이 있다면 로봇청소기를 아예 돌릴 수 없다. 치라치노가 모든 먼지를 제거할 수 있도록 도와주자!<div><span style="color: rgb(225, 29, 72); font-weight: bold;">근데 메가치라치노 언제 나옴?</span></div></div><h3>입력</h3><div class="boj-content">첫 번째 줄에 먼지의 수 n, 인형의 수 m, d가 주어진다. (1&nbsp;≤ n ≤ 12, 0 ≤ m ≤ 200, 1 ≤ d ≤ 100000)<div>두 번째 줄부터 n개의 줄에 걸쳐 먼지의 좌표가 주어진다. 좌표의 절댓값은 100000 이하이다.</div><div>그 뒤 m개의 줄에 걸쳐 인형의 좌표가 주어진다. 먼지와 인형이 같은 점 위에 있지 않다.</div></div><h3>출력</h3><div class="boj-content">모든 먼지를 제거하기 위한 최소 로봇청소기의 작동 횟수를 구하여 출력한다. 불가능하면 -1을 출력한다.</div><div class="sample-section"><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">1 4 1
+0 0
+1 0
+-1 0
+0 1
+1 1</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">1</pre></div></div><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">1 4 2
+0 0
+1 0
+-1 0
+0 1
+1 1</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">-1</pre></div></div><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 3</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">2 1 1
+-1 0
+1 0
+0 0
+</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 3</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">2</pre></div></div></div><div class="problem-source" style="margin-top: 24px; padding: 10px 14px; border-radius: 6px; font-size: 13px;"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 만든 사람</div><div>광주과학고등학교 · <a href="https://woojoon.today/users/3612">3612 정영록</a></div><div style="margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--border);"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 수정한 사람</div><div style="display: flex; flex-direction: column; gap: 4px;"><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"><strong>1</strong></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 11. 10. 13:12 · <a href="https://woojoon.today/users/3612" style="color: inherit;">3612 정영록</a></span></div><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"><strong>ZA말고 블화3나왔어야 했는데</strong></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 07. 03. 11:05 · <a href="https://woojoon.today/users/1113" style="color: inherit;">1113 이혁환</a></span></div></div></div></div><hr><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap;"><h3 style="margin: 0px; cursor: pointer; user-select: none;">▸ 전체 제출 현황</h3><span class="muted" style="font-size: 13px;">시도 <b>1</b>명 · 성공 <b>1</b>명 · 제출 <b>4</b>건 · AC <b>4</b>건</span></div></div>
+</div>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="https://woojoon.today/">
+<link rel="stylesheet" href="https://woojoon.today/assets/index-8us7ZMJe.css">
+</head>
+<body>
+<div class="container">
+<div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Silver IV" style="background: rgb(67, 95, 122);">실버 4</span><h2 title="도서관 시스템" style="margin: 0px;">#3962번 · 도서관 시스템</h2></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 1.234초 · 메모리 제한 456MB</span></div><hr><h3>문제</h3><div class="boj-content"><div>## 문제</div><div><br></div><div>도서관의 책을 관리하는 프로그램을 작성하세요.</div><div><br></div><div>책을 나타내는 `Book` 클래스를 작성하세요.</div><div><br></div><div>책은 다음 정보를 가집니다.</div><div><br></div><div>- 제목 `title`</div><div>- 저자 `author`</div><div>- 대여 가능 여부 `available`</div><div><br></div><div>책은 처음에 모두 대여 가능한 상태입니다.</div><div><br></div><div>다음 명령을 처리하세요.</div><div><br></div><div>- `borrow 제목` : 책을 대여합니다.</div><div>- `return 제목` : 책을 반납합니다.</div><div>- `info 제목` : 책의 대여 가능 여부를 출력합니다.</div><div><br></div><div>이미 대여 중인 책을 다시 대여하면 `Unavailable`을 출력합니다.</div><div><br></div><div>대여 가능한 책을 대여하면 `Borrowed`를 출력합니다.</div><div><br></div><div>반납하면 `Returned`를 출력합니다.</div><div><br></div><div>`info` 명령에서는 대여 가능하면 `Available`, 대여 중이면 `Unavailable`을 출력합니다.</div><div><br></div><div>## 제한</div><div><br></div><div>- 책의 수는 1 이상 100입니다.</div><div>- 명령의 수는 1 이상 500입니다.</div><div>- 제목과 저자는 공백이 없는 문자열입니다.</div></div><h3>입력</h3><div class="boj-content"><div>첫째 줄에 도서의 수 N이 주어집니다.</div><div><br></div><div>다음 N개의 줄에 각 도서의 제목과 저자가 주어집니다.</div><div>제목과 저자는 공백이 없는 문자열입니다.</div><div><br></div><div>그 다음 줄에 명령의 수 M이 주어집니다.</div><div><br></div><div>다음 M개의 줄에 하나의 명령이 주어집니다.</div><div><br></div><div>명령은 다음 세 가지 중 하나입니다.</div><div><br></div><div>- `borrow 제목` : 해당 책을 대여합니다.</div><div>- `return 제목` : 해당 책을 반납합니다.</div><div>- `info 제목` : 해당 책의 현재 대여 가능 여부를 확인합니다.</div><div><br></div><div>모든 책은 처음에는 대여 가능한 상태입니다.</div></div><h3>출력</h3><div class="boj-content"><div>`borrow` 명령이 주어졌을 때:</div><div><br></div><div>대여 가능한 책이면 `Borrowed`를 출력합니다.</div><div>이미 대여 중인 책이면 `Unavailable`을 출력합니다.</div><div><br></div><div>`return` 명령이 주어졌을 때:</div><div><br></div><div>해당 책을 반납하고 `Returned`를 출력합니다.</div><div><br></div><div>`info` 명령이 주어졌을 때:</div><div><br></div><div>책을 대여할 수 있는 상태이면 `Available`을 출력합니다.</div><div>대여 중인 상태이면 `Unavailable`을 출력합니다.</div><div><br></div><div>각 명령에 대한 결과를 한 줄에 하나씩 출력합니다.</div></div><div class="sample-section"><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">3
+Harry Rowling
+Python Kim
+Physics Lee
+6
+borrow Python
+borrow Python
+return Python
+borrow Physics
+info Python
+info Physics</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">Borrowed
+Unavailable
+Returned
+Borrowed
+Available
+Unavailable</pre></div></div><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">2
+Book0 Author0
+Book1 Author1
+6
+return Book0
+info Book0
+return Book1
+info Book0
+info Book0
+return Book0
+</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">Returned
+Available
+Returned
+Available
+Available
+Returned
+</pre></div></div></div><div class="problem-source" style="margin-top: 24px; padding: 10px 14px; border-radius: 6px; font-size: 13px;"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 만든 사람</div><div>광주과학고등학교 · <a href="https://woojoon.today/users/1112">1112 이진헌</a></div><div style="margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--border);"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 수정한 사람</div><div style="display: flex; flex-direction: column; gap: 4px;"><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"><strong>난이도 수정</strong></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 08. 18. 18:10 · <a href="https://woojoon.today/users/1112" style="color: inherit;">1112 이진헌</a></span></div></div></div></div><hr><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap;"><h3 style="margin: 0px; cursor: pointer; user-select: none;">▸ 전체 제출 현황</h3><span class="muted" style="font-size: 13px;">시도 <b>9</b>명 · 성공 <b>9</b>명 · 제출 <b>22</b>건 · AC <b>9</b>건</span></div></div>
+</div>
+</body>
+</html>

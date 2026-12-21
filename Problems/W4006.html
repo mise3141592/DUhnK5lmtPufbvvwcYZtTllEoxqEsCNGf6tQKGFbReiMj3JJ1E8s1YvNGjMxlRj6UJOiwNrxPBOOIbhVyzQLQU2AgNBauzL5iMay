@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="https://woojoon.today/">
+<link rel="stylesheet" href="https://woojoon.today/assets/index-8us7ZMJe.css">
+</head>
+<body>
+<div class="container">
+<div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Silver III" style="background: rgb(67, 95, 122);">실버 3</span><h2 title="우주선의 연료 관리" style="margin: 0px;">#4006번 · 우주선의 연료 관리</h2></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 1초 · 메모리 제한 256MB</span></div><hr><h3>문제</h3><div class="boj-content"><p data-start="133" data-end="169" class="PDq2pG_selectionAnchorContainer">우주선의 연료를 관리하는 <code data-start="147" data-end="158">SpaceShip</code> 클래스를 작성하자.<span aria-hidden="true" class="PDq2pG_selectionAnchor"></span></p>
+<p data-start="171" data-end="204">우주선은 <strong data-start="176" data-end="186">최대 연료량</strong>과 <strong data-start="188" data-end="198">현재 연료량</strong>을 가진다.</p>
+<p data-start="206" data-end="251">현재 연료량은 외부에서 직접 수정할 수 없도록 <strong data-start="232" data-end="241">정보 은닉</strong>을 사용해야 한다.</p>
+<p data-start="253" data-end="300">현재 연료량은 <code data-start="261" data-end="267">fuel</code>이라는 <code data-start="271" data-end="281">property</code>를 통해 읽을 수 있도록 구현한다.</p>
+<p data-start="302" data-end="313">다음 규칙을 따른다.</p>
+<ul data-start="315" data-end="449">
+<li data-start="315" data-end="339">
+최대 연료량을 초과하여 충전할 수 없다.
+</li>
+<li data-start="340" data-end="366">
+현재 연료보다 많은 연료를 사용할 수 없다.
+</li>
+<li data-start="367" data-end="390">
+잘못된 충전 및 사용 요청은 무시한다.
+</li>
+<li data-start="391" data-end="421">
+<code data-start="393" data-end="404">refuel(X)</code>는 연료를 <code data-start="410" data-end="413">X</code>만큼 충전한다.
+</li>
+<li data-start="422" data-end="449">
+<code data-start="424" data-end="432">use(X)</code>는 연료를 <code data-start="438" data-end="441">X</code>만큼 사용한다.</li></ul></div><h3>입력</h3><div class="boj-content"><p data-start="458" data-end="493" class="PDq2pG_selectionAnchorContainer">첫째 줄에 최대 연료량 <code data-start="471" data-end="474">M</code>과 초기 연료량 <code data-start="483" data-end="486">F</code>가 주어진다.<span aria-hidden="true" class="PDq2pG_selectionAnchor"></span></p>
+<p data-start="495" data-end="517">둘째 줄에 명령 개수 <code data-start="507" data-end="510">N</code>이 주어진다.</p>
+<p data-start="519" data-end="540">다음 <code data-start="522" data-end="525">N</code>개의 줄에 명령이 주어진다.</p>
+<ul data-start="542" data-end="575">
+<li data-start="542" data-end="554">
+<code data-start="544" data-end="554">refuel X</code>
+</li>
+<li data-start="555" data-end="564">
+<code data-start="557" data-end="564">use X</code>
+</li>
+<li data-start="565" data-end="575">
+<code data-start="567" data-end="575">status</code></li></ul><div><h2 data-start="620" data-end="625" class="PDq2pG_selectionAnchorContainer"><span style="font-size: 16px;">제한</span><span aria-hidden="true" class="PDq2pG_selectionAnchor"></span></h2>
+<ul data-start="627" data-end="680">
+<li data-start="627" data-end="647">
+<code data-start="629" data-end="647">1 ≤ F ≤ M ≤ 1000</code>
+</li>
+<li data-start="648" data-end="663">
+<code data-start="650" data-end="663">10 ≤ N ≤ 50</code>
+</li>
+<li data-start="664" data-end="680">
+<code data-start="666" data-end="680">1 ≤ X ≤ 1000</code></li></ul></div></div><h3>출력</h3><div class="boj-content"><code data-start="584" data-end="592">status</code> 명령이 주어질 때마다 현재 연료량을 출력한다.</div><div class="sample-section"><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">28 15
+3
+refuel 5
+use 10
+status</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">10</pre></div></div></div><div class="problem-source" style="margin-top: 24px; padding: 10px 14px; border-radius: 6px; font-size: 13px;"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 만든 사람</div><div>광주과학고등학교 · <a href="https://woojoon.today/users/1112">1112 이진헌</a></div></div><hr><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap;"><h3 style="margin: 0px; cursor: pointer; user-select: none;">▸ 전체 제출 현황</h3><span class="muted" style="font-size: 13px;">시도 <b>2</b>명 · 성공 <b>2</b>명 · 제출 <b>3</b>건 · AC <b>2</b>건</span></div></div>
+</div>
+</body>
+</html>

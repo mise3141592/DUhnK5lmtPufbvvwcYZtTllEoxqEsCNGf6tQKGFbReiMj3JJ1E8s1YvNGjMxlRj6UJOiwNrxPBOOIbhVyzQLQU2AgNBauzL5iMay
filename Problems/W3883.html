@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="https://woojoon.today/">
+<link rel="stylesheet" href="https://woojoon.today/assets/index-8us7ZMJe.css">
+</head>
+<body>
+<div class="container">
+<div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Ruby V" style="background: rgb(255, 0, 98);">루비 5</span><h2 title="중간고사 2번 - Fire in the hole! (부제: 클로드를 이겨라) (200점)" style="margin: 0px;">Exam_1-B · 중간고사 2번 - Fire in the hole! (부제: 클로드를 이겨라) (200점)</h2></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 14초 · 메모리 제한 1024MB</span></div><hr><h3>문제</h3><div class="boj-content"><p class="font-claude-response-body break-words whitespace-normal"><img src="https://woojoon.today/static/images/upload_e09269153bbe650d2b88.png" alt="" style="max-width:67%"><span style="color: var(--text);"></span></p><p class="font-claude-response-body break-words whitespace-normal"><span style="color: var(--text);">평화롭던 </span><strong style="color: var(--text);">Difficulty 마을</strong><span style="color: var(--text);">에는 수많은 얼굴들이 살고 있었습니다. 그들은 Easy, Normal, Hard, Harder, Insane 등 난이도를 나타내는 얼굴을 하고 있었습니다. 다들 적당히 어렵고 적당히 만만한, 그런 사이좋은 이웃들이었죠.</span></p>
+<p class="font-claude-response-body break-words whitespace-normal"><img src="https://woojoon.today/static/images/upload_f0ea02d8312c3238251b.png" alt="" style="max-width:50%"><img src="https://woojoon.today/static/images/upload_efe8d497460dca477842.png" alt="" style="color: var(--text); max-width: 50%;"></p><p class="font-claude-response-body break-words whitespace-normal">그러나 2.2 업데이트가 떨어지던 그날, <a href="https://www.youtube.com/watch?v=1Zrq8FiKS6A&amp;list=RD1Zrq8FiKS6A&amp;start_radio=1">At the speed of light</a> 음악이 들리며 게임 최고 난도의 얼굴 — <strong>Extreme Demon</strong> — 이 강림합니다. 그는 자신의 군단, 즉 자기보다 한 단계씩 약한 부하 데몬들 <strong>Easy Demon · Medium Demon · Hard Demon · Insane Demon</strong> 을 이끌고 마을을 순식간에 초토화했습니다. 얼굴들은 일그러졌고(Lobotomized), 마을엔 잿더미만 남았습니다.</p>
+<p class="font-claude-response-body break-words whitespace-normal">살아남은 건 단 두 명, 초록색 Normal 난이도 얼굴&nbsp;<strong>Normark</strong>와 그의 아들 Normike. 분노한 Normark는 입에서 불을 뿜으며 외칩니다.</p>
+<blockquote class="ml-2 border-l-4 border-[hsl(var(--border-300)/0.1)] pl-4 text-text-300">
+<p class="font-claude-response-body break-words whitespace-normal"><strong>"FIRE IN THE HOLE!"</strong></p>
+</blockquote>
+<p class="font-claude-response-body break-words whitespace-normal">Normark는 데몬 군단의 지휘 계통을 거슬러 올라가 <strong>Extreme Demon</strong>의 목을 치기로 합니다. 군단은 트리(가계도) 구조입니다. 꼭대기(루트)엔 Extreme Demon, 그 아래로 부하 데몬들이 매달려 있습니다.</p>
+<p class="font-claude-response-body break-words whitespace-normal">각 데몬은 두 개의 능력치를 갖습니다.</p>
+<ul class="[li_&amp;]:mb-0 [li_&amp;]:mt-1 [li_&amp;]:gap-1 [&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc flex flex-col gap-1 pl-8 mb-3">
+<li class="font-claude-response-body whitespace-normal break-words pl-2"><strong>레벨</strong> <code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]">a</code> (음수도 가능)</li>
+<li class="font-claude-response-body whitespace-normal break-words pl-2"><strong>기본 화염 저항</strong> <code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]">b</code> (음수도 가능)</li>
+</ul>
+<p class="font-claude-response-body break-words whitespace-normal">Normark가 어떤 데몬을 향해 <strong>세기 <code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]">x</code></strong> 짜리 불덩이를 쏘면, 중력에 의해 불덩이가 가속되기 때문에 불덩이는 군단 트리를 타고 아래로 내려가며 <strong>깊이 1칸당 세기가 1씩 누적</strong>됩니다. 즉 <span style="font-weight: bold;">루트</span><strong>에서 깊이 d만큼 떨어진 데몬</strong>에게 도달할 때 불덩이의 실효 세기는 <code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]">x + d</code>가 됩니다.</p>
+<p class="font-claude-response-body break-words whitespace-normal">이때 그 데몬이 버텨내는 <strong>저항력</strong>은 <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>a</mi><mo stretchy="false">(</mo><mi>x</mi><mo>+</mo><mi>d</mi><mo stretchy="false">)</mo><mo>+</mo><mi>b</mi></math><span style="background-color: transparent; color: var(--text); font-family: var(--font-mono);">입니다.&nbsp;</span></p>
+<p class="font-claude-response-body break-words whitespace-normal">Normark은 <strong>습격(raid)</strong> 을 반복합니다. "데몬 <code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]">v</code>를 친다"는 것은 <strong><code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]">v</code>와, <code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]">v</code>의 명령을 직간접으로 받는 모든 부하 데몬(= <code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]">v</code>의 서브트리 전체)</strong> 을 한꺼번에 친다는 뜻입니다. 이 습격의 <strong>체감 난이도</strong>는, 그 서브트리 안의 데몬들 중 <strong>가장 크게 버틴 놈의 저항력</strong>으로 정해집니다.</p>
+<p class="font-claude-response-body break-words whitespace-normal">또한 전투 중에 부하 데몬이 죽고 교체되거나 레벨이 올랐다는 등의&nbsp;<strong>첩보</strong>가 들어와, 특정 데몬의 능력치 <code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]">(a, b)</code>가 통째로 바뀌기도 합니다.</p>
+<p class="font-claude-response-body break-words whitespace-normal">Normark를 도와, 각 습격의 체감 난이도를 계산해 주세요.</p></div><h3>입력</h3><div class="boj-content"><li class="font-claude-response-body whitespace-normal break-words pl-2">첫 줄: 데몬의 수 <code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]">N</code>. 데몬은 1번부터 N번까지 번호가 붙어 있고, <strong>1번이 Extreme Demon(루트)</strong> 입니다.</li>
+<li class="font-claude-response-body whitespace-normal break-words pl-2">둘째 줄: <code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]">N-1</code>개의 정수 <code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]">p_2 p_3 … p_N</code>. <code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]">p_i</code>는 i번 데몬의 직속 상관(부모)입니다. 이 정보는 항상 1번을 루트로 하는 올바른 트리를 이룹니다.</li>
+<li class="font-claude-response-body whitespace-normal break-words pl-2">이어서 <code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]">N</code>개의 줄: i번째 줄에 i번 데몬의 초기 능력치 <code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]">a_i b_i</code>.</li>
+<li class="font-claude-response-body whitespace-normal break-words pl-2">다음 줄: 연산의 수 <code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]">Q</code>.</li>
+<li class="font-claude-response-body whitespace-normal break-words pl-2">이어서 <code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]">Q</code>개의 줄, 각각 다음 둘 중 하나입니다.
+<ul class="[li_&amp;]:mb-0 [li_&amp;]:mt-1 [li_&amp;]:gap-1 [&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc flex flex-col gap-1 pl-8 mb-3">
+<li class="font-claude-response-body whitespace-normal break-words pl-2"><code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]">1 j a b</code> : j번 데몬의 능력치를 <code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]">(a, b)</code>로 <strong>교체</strong>한다.</li>
+<li class="font-claude-response-body whitespace-normal break-words pl-2"><code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]">2 v x</code> : 데몬 <code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]">v</code>를 <strong>습격</strong>한다. 이 습격의 체감 난이도를 출력해야 한다.</li></ul></li>
+<h3>제한</h3><div><li class="font-claude-response-body whitespace-normal break-words pl-2"><code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]">2 ≤ N ≤ 200000</code></li>
+<li class="font-claude-response-body whitespace-normal break-words pl-2"><code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]">1 ≤ Q ≤ 200000</code></li>
+<li class="font-claude-response-body whitespace-normal break-words pl-2">모든 능력치/세기: <code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]">-1000000 ≤ a, b, x ≤ 1000000</code></li></div>
+</div><h3>출력</h3><div class="boj-content"><code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]">2 v x</code> 연산이 등장할 때마다, 해당 습격의 체감 난이도를 한 줄에 하나씩, 들어온 순서대로 출력합니다.<h3>서브태스크</h3>
+<table><thead>
+  <tr>
+    <th>번호</th>
+    <th>점수</th>
+    <th style="text-align: left;">제한 조건</th>
+  </tr></thead>
+<tbody>
+  <tr>
+    <td>1</td>
+    <td>15</td>
+    <td style="text-align: left;">2 ≤ N ≤ 20, 1 ≤ Q ≤ 20</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td>19</td>
+    <td style="text-align: left;">2 ≤ N ≤ 1000, 1 ≤ Q ≤ 1000</td></tr>
+  <tr>
+    <td>3</td>
+    <td>69</td>
+    <td style="text-align: left;">2 ≤ N ≤ 200000, 1 ≤ Q ≤ 1000</td></tr>
+  <tr>
+    <td>4</td>
+    <td>42</td>
+    <td style="text-align: left;">1번 쿼리는 주어지지 않는다.</td></tr>
+  <tr>
+    <td>5</td>
+    <td>55</td>
+    <td style="text-align: left;">추가 제약 조건이 없다.</td>
+  </tr>
+</tbody>
+</table></div><div class="sample-section"><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">5
+1 1 2 2
+1 0
+-1 10
+2 -3
+0 7
+3 -5
+5
+2 1 0
+2 2 5
+1 4 4 4
+2 2 5
+2 1 -10</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">9
+16
+32
+19</pre></div></div><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">2
+1
+2 0
+-3 1
+2
+2 2 100
+2 1 1</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">-302
+2</pre></div></div></div><div class="problem-source" style="margin-top: 24px; padding: 10px 14px; border-radius: 6px; font-size: 13px;"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 만든 사람</div><div>광주과학고등학교 · <a href="https://woojoon.today/users/3612">3612 정영록</a></div><div style="margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--border);"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 수정한 사람</div><div style="display: flex; flex-direction: column; gap: 4px;"><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"><strong>2</strong></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 12. 04. 16:25 · <a href="https://woojoon.today/users/3612" style="color: inherit;">3612 정영록</a></span></div></div></div></div><hr><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap;"><h3 style="margin: 0px; cursor: pointer; user-select: none;">▸ 전체 제출 현황</h3><span class="muted" style="font-size: 13px;">시도 <b>1</b>명 · 성공 <b>1</b>명 · 제출 <b>9</b>건 · AC <b>8</b>건</span></div></div>
+</div>
+</body>
+</html>

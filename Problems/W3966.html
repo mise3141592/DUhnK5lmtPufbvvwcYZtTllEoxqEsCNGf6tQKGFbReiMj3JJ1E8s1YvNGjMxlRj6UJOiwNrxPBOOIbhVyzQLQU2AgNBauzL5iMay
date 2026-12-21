@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="https://woojoon.today/">
+<link rel="stylesheet" href="https://woojoon.today/assets/index-8us7ZMJe.css">
+</head>
+<body>
+<div class="container">
+<div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Silver III" style="background: rgb(67, 95, 122);">실버 3</span><h2 title="아이템 인벤토리" style="margin: 0px;">#3966번 · 아이템 인벤토리</h2></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 999ms · 메모리 제한 250MB</span></div><hr><h3>문제</h3><div class="boj-content"><div>게임 캐릭터의 아이템을 관리하는 `Inventory` 클래스를 작성하세요.</div><div><br></div><div>각 아이템은 `Item` 클래스로 표현합니다.</div><div><br></div><div>`Item`은 다음 정보를 가집니다.</div><div><br></div><div>- 이름 `name`</div><div>- 가격 `price`</div><div>- 수량 `count`</div><div><br></div><div>`Inventory`는 여러 개의 `Item` 객체를 관리합니다.</div><div><br></div><div>다음 메서드를 구현하세요.</div><div><br></div><div>### `add_item(name, price, count)`</div><div><br></div><div>아이템을 추가합니다.</div><div><br></div><div>이미 같은 이름의 아이템이 있다면 새 객체를 만들지 않고 기존 아이템의 수량을 증가시킵니다.</div><div><br></div><div>### `remove_item(name, count)`</div><div><br></div><div>해당 아이템의 수량을 `count`만큼 감소시킵니다.</div><div><br></div><div>수량이 부족하다면 아무것도 하지 않습니다.</div><div><br></div><div>### `total_price()`</div><div><br></div><div>인벤토리에 있는 모든 아이템의 가격 합계를 반환합니다.</div><div><br></div><div>가격 합계는 각 아이템의 `price × count`를 모두 더한 값입니다.</div><div><br></div><div>### `show()`</div><div><br></div><div>아이템을 이름순으로 정렬하여 출력합니다.</div><div><br></div><div>각 줄에 다음 형식으로 출력합니다.</div><div><br></div><div>`이름 가격 수량`</div></div><h3>입력</h3><div class="boj-content"><div>첫째 줄에 명령의 수 `N`이 주어집니다.</div><div><br></div><div>다음 N개의 줄에 명령이 주어집니다.</div><div><br></div><div>아이템 추가:&nbsp;<span style="color: var(--text);">`add 이름 가격 수량`</span></div><div>아이템 제거:&nbsp;<span style="color: var(--text);">`remove 이름 수량`</span></div><div>현재 인벤토리의 총 가격:&nbsp;<span style="color: var(--text);">`total`</span></div><div>현재 인벤토리 출력:&nbsp;<span style="color: var(--text);">`show`</span></div><div><span style="color: var(--text);"><br></span></div><div><div style=""><br></div><div style="">## 제한</div><div style=""><br></div><div style="">- `1 ≤ N ≤ 100`</div><div style="">- 가격은 1 이상 100000 이하</div><div style="">- 수량은 1 이상 1000 이하</div><div style="">- 아이템 이름에는 공백이 없습니다.</div></div></div><h3>출력</h3><div class="boj-content"><div>`total` 명령이 주어지면 현재 인벤토리의 총 가격을 출력합니다.</div><div><br></div><div>`show` 명령이 주어지면 모든 아이템을 이름순으로 출력합니다.</div></div><div class="sample-section"><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">37
+remove Potion 262
+add Ring 61899 668
+add Bow 12303 500
+add Helmet 56724 623
+total
+add Ring 34909 739
+total
+remove Potion 924
+add Sword 3336 666
+remove Helmet 703
+add Helmet 95139 30
+remove Ring 962
+remove Bow 354
+add Bow 99739 471
+show
+show
+add Boots 84187 103
+add Apple 15846 761
+add Boots 55327 520
+total
+remove Apple 291
+remove Ring 867
+show
+add Sword 62945 249
+total
+add Shield 48120 562
+show
+total
+total
+add Boots 14147 798
+add Helmet 48566 502
+total
+remove Apple 721
+total
+remove Gem 404
+remove Shield 515
+add Sword 26152 553
+</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">82839084
+128582445
+Bow 12303 617
+Helmet 56724 653
+Ring 61899 445
+Sword 3336 666
+Bow 12303 617
+Helmet 56724 653
+Ring 61899 445
+Sword 3336 666
+138905861
+Apple 15846 470
+Boots 84187 623
+Bow 12303 617
+Helmet 56724 653
+Ring 61899 445
+Sword 3336 666
+135125339
+Apple 15846 470
+Boots 84187 623
+Bow 12303 617
+Helmet 56724 653
+Ring 61899 445
+Shield 48120 562
+Sword 3336 915
+162168779
+162168779
+257825453
+257825453
+</pre></div></div><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">27
+add Armor 22163 754
+total
+show
+add Bow 79535 37
+remove Shield 442
+remove Boots 973
+add Ring 65807 275
+show
+show
+add Armor 49810 434
+show
+remove Boots 182
+add Sword 23164 333
+add Boots 66877 369
+show
+remove Shield 916
+add Helmet 96260 538
+show
+total
+total
+add Ring 21127 978
+total
+total
+remove Boots 256
+remove Ring 513
+remove Armor 678
+show
+</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">16710902
+Armor 22163 754
+Armor 22163 754
+Bow 79535 37
+Ring 65807 275
+Armor 22163 754
+Bow 79535 37
+Ring 65807 275
+Armor 22163 1188
+Bow 79535 37
+Ring 65807 275
+Armor 22163 1188
+Boots 66877 369
+Bow 79535 37
+Ring 65807 275
+Sword 23164 333
+Armor 22163 1188
+Boots 66877 369
+Bow 79535 37
+Helmet 96260 538
+Ring 65807 275
+Sword 23164 333
+131548469
+131548469
+195907715
+195907715
+Armor 22163 510
+Boots 66877 113
+Bow 79535 37
+Helmet 96260 538
+Ring 65807 740
+Sword 23164 333
+</pre></div></div></div><div class="problem-source" style="margin-top: 24px; padding: 10px 14px; border-radius: 6px; font-size: 13px;"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 만든 사람</div><div>광주과학고등학교 · <a href="https://woojoon.today/users/1112">1112 이진헌</a></div><div style="margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--border);"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 수정한 사람</div><div style="display: flex; flex-direction: column; gap: 4px;"><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"><strong>테케 대수정</strong></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 08. 20. 21:35 · <a href="https://woojoon.today/users/1112" style="color: inherit;">1112 이진헌</a></span></div></div></div></div><hr><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap;"><h3 style="margin: 0px; cursor: pointer; user-select: none;">▸ 전체 제출 현황</h3><span class="muted" style="font-size: 13px;">시도 <b>5</b>명 · 성공 <b>5</b>명 · 제출 <b>25</b>건 · AC <b>5</b>건</span></div></div>
+</div>
+</body>
+</html>

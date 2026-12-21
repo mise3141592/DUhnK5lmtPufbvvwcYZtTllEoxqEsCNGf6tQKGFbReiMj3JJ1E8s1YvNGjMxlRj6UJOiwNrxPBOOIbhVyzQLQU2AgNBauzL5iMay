@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="https://woojoon.today/">
+<link rel="stylesheet" href="https://woojoon.today/assets/index-8us7ZMJe.css">
+</head>
+<body>
+<div class="container">
+<div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Silver IV" style="background: rgb(67, 95, 122);">실버 4</span><h2 title="온도 조절기" style="margin: 0px;">#4005번 · 온도 조절기</h2></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 1초 · 메모리 제한 256MB</span></div><hr><h3>문제</h3><div class="boj-content"><p data-start="216" data-end="238" class="PDq2pG_selectionAnchorContainer">스마트 온도 조절기를 클래스로 구현하자.<span aria-hidden="true" class="PDq2pG_selectionAnchor"></span></p>
+<p data-start="240" data-end="273"><code data-start="240" data-end="252">Thermostat</code> 클래스는 현재 설정 온도를 저장한다.</p>
+<p data-start="275" data-end="290">다음 조건을 만족해야 한다.</p>
+<ul data-start="292" data-end="490">
+<li data-start="292" data-end="330">
+<code data-start="294" data-end="307">temperature</code>는 <code data-start="309" data-end="320">@property</code>를 통해 접근한다.
+</li>
+<li data-start="331" data-end="357">
+온도를 변경할 때는 setter를 사용한다.
+</li>
+<li data-start="358" data-end="389">
+설정 가능한 온도는 <code data-start="371" data-end="375">10</code> 이상 <code data-start="379" data-end="383">30</code> 이하이다.
+</li>
+<li data-start="390" data-end="426">
+범위를 벗어난 온도를 설정하려고 하면 온도를 변경하지 않는다.
+</li>
+<li data-start="427" data-end="458">
+<code data-start="429" data-end="441">increase()</code> 메서드는 온도를 1도 올린다.
+</li>
+<li data-start="459" data-end="490">
+<code data-start="461" data-end="473">decrease()</code> 메서드는 온도를 1도 내린다.
+</li>
+</ul>
+<p data-start="492" data-end="529">초기 온도를 입력받고 여러 명령을 수행한 뒤 최종 온도를 출력하라.</p></div><h3>입력</h3><div class="boj-content"><p data-start="528" data-end="561" class="PDq2pG_selectionAnchorContainer">첫째 줄에 초기 온도 <code data-start="540" data-end="543">T</code>와 명령 개수 <code data-start="551" data-end="554">N</code>이 주어진다.<span aria-hidden="true" class="PDq2pG_selectionAnchor"></span></p><p data-start="563" data-end="584" class="">다음 <code data-start="566" data-end="569">N</code>개의 줄에 명령이 주어진다.</p><p data-start="539" data-end="561" class="PDq2pG_selectionAnchorContainer">
+
+</p><ul data-start="586" data-end="687">
+<li data-start="586" data-end="611">
+<code data-start="588" data-end="595">set X</code>: 온도를 <code data-start="601" data-end="604">X</code>로 설정한다.
+</li>
+<li data-start="612" data-end="638">
+<code data-start="614" data-end="624">increase</code>: 온도를 1 증가시킨다.
+</li>
+<li data-start="639" data-end="665">
+<code data-start="641" data-end="651">decrease</code>: 온도를 1 감소시킨다.
+</li>
+<li data-start="666" data-end="687">
+<code data-start="668" data-end="673">get</code>: 현재 온도를 출력한다.</li></ul><div><h3 data-start="754" data-end="760" class="PDq2pG_selectionAnchorContainer">제한<span aria-hidden="true" class="PDq2pG_selectionAnchor"></span></h3>
+<ul data-start="762" data-end="823">
+<li data-start="737" data-end="752"><code data-start="739" data-end="752">10 ≤ T ≤ 30</code><span aria-hidden="true" class="PDq2pG_selectionAnchor"></span>
+</li>
+<li data-start="753" data-end="767">
+<code data-start="755" data-end="767">5 ≤ N ≤ 50</code>
+</li>
+<li data-start="768" data-end="782">
+<code data-start="770" data-end="782">5 ≤ X ≤ 35</code></li></ul></div></div><h3>출력</h3><div class="boj-content"><code data-start="722" data-end="727">get</code> 명령이 주어질 때마다 현재 온도를 출력한다.</div><div class="sample-section"><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">11 12
+set 16
+increase
+decrease
+decrease
+increase
+set 23
+increase
+get
+get
+decrease
+get
+decrease
+</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">24
+24
+23
+</pre></div></div><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">23 2
+increase
+get</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">24</pre></div></div></div><div class="problem-source" style="margin-top: 24px; padding: 10px 14px; border-radius: 6px; font-size: 13px;"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 만든 사람</div><div>광주과학고등학교 · <a href="https://woojoon.today/users/1112">1112 이진헌</a></div><div style="margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--border);"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 수정한 사람</div><div style="display: flex; flex-direction: column; gap: 4px;"><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"><strong>태그 수정</strong></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 08. 23. 16:16 · <a href="https://woojoon.today/users/1112" style="color: inherit;">1112 이진헌</a></span></div><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"><strong>테케오류</strong></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 08. 22. 22:22 · <a href="https://woojoon.today/users/3612" style="color: inherit;">3612 정영록</a></span></div></div></div></div><hr><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap;"><h3 style="margin: 0px; cursor: pointer; user-select: none;">▸ 전체 제출 현황</h3><span class="muted" style="font-size: 13px;">시도 <b>3</b>명 · 성공 <b>3</b>명 · 제출 <b>11</b>건 · AC <b>4</b>건</span></div></div>
+</div>
+</body>
+</html>

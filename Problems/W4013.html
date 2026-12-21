@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="https://woojoon.today/">
+<link rel="stylesheet" href="https://woojoon.today/assets/index-8us7ZMJe.css">
+</head>
+<body>
+<div class="container">
+<div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Silver II" style="background: rgb(67, 95, 122);">실버 2</span><h2 title="게임 캐릭터 스탯" style="margin: 0px;">#4013번 · 게임 캐릭터 스탯</h2></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 1초 · 메모리 제한 256MB</span></div><hr><h3>문제</h3><div class="boj-content"><p data-start="6754" data-end="6789" class="PDq2pG_selectionAnchorContainer">게임 캐릭터를 나타내는 <code data-start="6767" data-end="6778">Character</code> 클래스를 작성하자.<span aria-hidden="true" class="PDq2pG_selectionAnchor"></span></p>
+<p data-start="6791" data-end="6813">캐릭터는 이름, 레벨, 경험치를 가진다.</p>
+<p data-start="6815" data-end="6851">경험치 <code data-start="6819" data-end="6824">exp</code>는 <code data-start="6826" data-end="6837">@property</code>를 이용해 관리해야 한다.</p>
+<p data-start="6853" data-end="6886">캐릭터는 처음에 <strong data-start="6862" data-end="6878">레벨 1, 경험치 0</strong>으로 시작한다.</p>
+<p data-start="6888" data-end="6918">경험치가 100 이상이 되면 자동으로 레벨이 증가한다.</p>
+<p data-start="6920" data-end="6931">규칙은 다음과 같다.</p>
+<ul data-start="6933" data-end="7081">
+<li data-start="6933" data-end="6960">
+경험치가 100 이상이면 레벨이 1 증가한다.
+</li>
+<li data-start="6961" data-end="6986">
+레벨업할 때마다 경험치에서 100을 뺀다.
+</li>
+<li data-start="6987" data-end="7026">
+한 번에 200 이상의 경험치를 얻으면 여러 번 레벨업할 수 있다.
+</li>
+<li data-start="7027" data-end="7045">
+경험치는 음수가 될 수 없다.</li>
+</ul>
+<p data-start="7083" data-end="7132">예를 들어 이름이 <code data-start="7093" data-end="7100">Alice</code>, 레벨이 3, 경험치가 40이라면 다음과 같이 출력한다.</p><p data-start="7083" data-end="7132"><span style="background-color: rgb(241, 243, 245); color: rgb(199, 37, 78); font-family: D2Coding, &quot;Fira Code&quot;, Consolas, Menlo, &quot;Courier New&quot;, monospace; font-size: 13px;">Alice Lv.3 EXP:40</span></p></div><h3>입력</h3><div class="boj-content"><p data-start="7172" data-end="7191" class="PDq2pG_selectionAnchorContainer">첫째 줄에 캐릭터 이름이 주어진다.<span aria-hidden="true" class="PDq2pG_selectionAnchor"></span></p>
+<p data-start="7193" data-end="7215">둘째 줄에 명령 개수 <code data-start="7205" data-end="7208">N</code>이 주어진다.</p>
+<p data-start="7217" data-end="7238">다음 <code data-start="7220" data-end="7223">N</code>개의 줄에 명령이 주어진다.</p>
+<ul data-start="7240" data-end="7291">
+<li data-start="7240" data-end="7266">
+<code data-start="7242" data-end="7249">exp X</code> : 경험치 <code data-start="7256" data-end="7259">X</code>를 획득한다.
+</li>
+<li data-start="7267" data-end="7291">
+<code data-start="7269" data-end="7275">show</code> : 캐릭터 정보를 출력한다.</li></ul><div><h2 data-start="7334" data-end="7339" class="PDq2pG_selectionAnchorContainer"><span style="font-size: 16px;">제한</span><span aria-hidden="true" class="PDq2pG_selectionAnchor"></span></h2>
+<ul data-start="7341" data-end="7396">
+<li data-start="7341" data-end="7364">
+이름의 길이는 1 이상 20 이하이다.
+</li>
+<li data-start="7365" data-end="7380">
+<code data-start="7367" data-end="7380">10 ≤ N ≤ 50</code>
+</li>
+<li data-start="7381" data-end="7396">
+<code data-start="7383" data-end="7396">1 ≤ X ≤ 500</code></li></ul></div></div><h3>출력</h3><div class="boj-content"><code data-start="7300" data-end="7306">show</code> 명령이 주어질 때마다 캐릭터 정보를 출력한다.</div><div class="sample-section"><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">WooJoon
+5
+show
+exp 48
+show
+exp 365
+show</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">WooJoon Lv.1 EXP:0
+WooJoon Lv.1 EXP:48
+WooJoon Lv.5 EXP:13</pre></div></div></div><div class="problem-source" style="margin-top: 24px; padding: 10px 14px; border-radius: 6px; font-size: 13px;"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 만든 사람</div><div>광주과학고등학교 · <a href="https://woojoon.today/users/1112">1112 이진헌</a></div></div><hr><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap;"><h3 style="margin: 0px; cursor: pointer; user-select: none;">▸ 전체 제출 현황</h3><span class="muted" style="font-size: 13px;">시도 <b>1</b>명 · 성공 <b>1</b>명 · 제출 <b>1</b>건 · AC <b>1</b>건</span></div></div>
+</div>
+</body>
+</html>

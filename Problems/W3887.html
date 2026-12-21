@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="https://woojoon.today/">
+<link rel="stylesheet" href="https://woojoon.today/assets/index-8us7ZMJe.css">
+</head>
+<body>
+<div class="container">
+<div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Diamond II" style="background: rgb(0, 180, 252);">다이아몬드 2</span><h2 title="중간고사 4번 - Glungus Adventures ③ (123점)" style="margin: 0px;">Exam_1-D3 · 중간고사 4번 - Glungus Adventures ③ (123점)</h2></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 6.7초 · 메모리 제한 512MB</span></div><hr><h3>문제</h3><div class="boj-content"><img src="https://woojoon.today/static/images/upload_b25a3eddb6391dba850e.png" alt="" style="max-width:67%"><div><span style="color: rgb(202, 138, 4); font-weight: bold;">Glungus</span>: 감히 내 성에 들어오다니 겁도 없구나! 여기에 들어온 대가를 치러라!</div><div>Glungus는 Nexus를 죽이기 위해 가시기둥과 대포 등 온갖 함정들을 작동시켰다.</div><div><span style="color: rgb(225, 29, 72); font-weight: bold;">Nexus</span>: 이거 다 슈퍼 마리오 게임에서 보던 건데? 이 정도면 쉽게 피할 수 있지</div><div>개빡친 Glungus는 수류탄 등 다른 함정들도 작동시켰다.</div><div><div><span style="color: rgb(202, 138, 4); font-weight: bold;">Glungus</span>: Fire in the hole!</div></div><div><div><span style="color: rgb(225, 29, 72); font-weight: bold;">Nexus</span>: 하하하 에임 개쓰레기네</div></div><div><span style="color: rgb(202, 138, 4); font-weight: bold;">Glungus</span>: 뭐야? 분명히 정확히 조준했는데? 어떻게 이렇게 잘 피하는 거지?</div><div><br></div><div>Glungus의 성은 m*n의 격자 형태로 되어 있다. Nexus는 UFO를 타고 상하좌우로 1초에 한 칸씩 자유롭게 움직일 수 있으며 처음 t=0에 맨 왼쪽 위 (0, 0)에 있다. Nexus는 UFO를 타고 있기 때문에 가만히 있을 수 없다. Nexus의 목표는 함정을 돌파하여 맨 오른쪽 아래 (n-1, m-1)까지 안전하게 이동하는 것이다. Glungus는 Nexus가 이동하는 것을 방해하기 위해 가시기둥 함정 k개를 설치한다. 각각의 함정은 t=i부터 t=f까지의 시간(경계 포함) 동안 x1≤x<span style="color: var(--text);">≤x2 and y1</span><span style="color: var(--text);">≤y</span><span style="color: var(--text);">≤y2인 공간을 차지한다. <span style="font-weight: bold;">두 개 이상의 함정이 같은 영역을 공유할 수도 있으며 이 경우에도 각각의 함정이 독립적으로 작동함에 유의하자. </span>Nexus는 슈퍼 마리오 게임을 많이 해 봤기 때문에 모든 함정의 정보를 완벽히 기억하고 있다. Nexus는 가시기둥이 차지하는 영역에 닿으면 죽기 때문에 지나갈 수 없다. <span style="font-weight: bold;">x축의 양의 방향이 아래쪽, y축의 양의 방향이 오른쪽임에 주의하자.</span></span></div></div><h3>입력</h3><div class="boj-content"><div>첫 번째 줄에 n,m이 주어진다. m은 성의 가로 길이, n은 성의 세로 길이를 의미한다. (2 ≤ m, n ≤ 1000)</div><div>두 번째 줄에 함정의 개수 k가 주어진다. (1 ≤ k ≤ 100000)</div><div>세 번째 줄부터 k개의 줄에 걸쳐서 각각의 함정의 i, f, x1, y1, x2, y2가 주어진다. (0 ≤ i ≤ f ≤ <span style="font-weight: bold;">10<sup>9</sup></span>, 0 ≤ x1 ≤ x2 ≤ n-1, 0 ≤ y1 ≤ y2 ≤ m-1)</div></div><h3>출력</h3><div class="boj-content">Nexus가&nbsp;(n-1, m-1)까지 이동하는 데 걸리는 최단 시간을 구하여 출력한다. 만약 불가능하다면 -1을 출력한다.<h3>서브태스크</h3>
+<table><thead>
+  <tr>
+    <th>번호</th>
+    <th>점수</th>
+    <th style="text-align: left;">제한 조건</th>
+  </tr></thead>
+<tbody>
+  <tr>
+    <td>1</td>
+    <td>5</td>
+    <td style="text-align: left;">①번 문제를 해결한다.</td></tr><tr><td>2</td>
+    <td>12</td>
+    <td style="text-align: left;">②번 문제를 해결한다.</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td>123</td>
+    <td style="text-align: left;">③<span style="background-color: rgb(250, 251, 252);">번 문제를 해결한다.</span></td></tr><tr><td>4</td>
+    <td>22</td>
+    <td style="text-align: left;">④번 문제를 해결한다.</td></tr><tr><td>5</td>
+    <td>38</td>
+    <td style="text-align: left;">⑤번 문제를 해결한다.</td>
+  </tr>
+</tbody>
+</table></div><div class="sample-section"><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">3 3
+1
+1 67 0 1 2 1
+</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">70</pre></div></div><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">3 3
+1
+1 100 0 0 2 2</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">-1</pre></div></div><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 3</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">3 2
+20
+1 1 0 1 2 1
+2 2 0 0 2 0
+3 3 0 1 2 1
+4 4 0 0 2 0
+5 5 0 1 2 1
+6 6 0 0 2 0
+7 7 0 1 2 1
+8 8 0 0 2 0
+9 9 0 1 2 1
+10 10 0 0 2 0
+11 11 0 1 2 1
+12 12 0 0 2 0
+13 13 0 1 2 1
+14 14 0 0 2 0
+15 15 0 1 2 1
+16 16 0 0 2 0
+17 17 0 1 2 1
+18 18 0 0 2 0
+19 19 0 1 2 1
+20 20 0 0 2 0
+</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 3</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">21
+</pre></div></div><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 4</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">3 3
+1
+1 1000000000 0 1 2 1
+</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 4</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">1000000002
+</pre></div></div></div><div class="problem-source" style="margin-top: 24px; padding: 10px 14px; border-radius: 6px; font-size: 13px;"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 만든 사람</div><div>광주과학고등학교 · <a href="https://woojoon.today/users/3612">3612 정영록</a></div><div style="margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--border);"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 수정한 사람</div><div style="display: flex; flex-direction: column; gap: 4px;"><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"><strong>1</strong></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 11. 10. 22:24 · <a href="https://woojoon.today/users/3612" style="color: inherit;">3612 정영록</a></span></div></div></div></div><hr><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap;"><h3 style="margin: 0px; cursor: pointer; user-select: none;">▸ 전체 제출 현황</h3><span class="muted" style="font-size: 13px;">시도 <b>1</b>명 · 성공 <b>1</b>명 · 제출 <b>11</b>건 · AC <b>5</b>건</span></div></div>
+</div>
+</body>
+</html>
