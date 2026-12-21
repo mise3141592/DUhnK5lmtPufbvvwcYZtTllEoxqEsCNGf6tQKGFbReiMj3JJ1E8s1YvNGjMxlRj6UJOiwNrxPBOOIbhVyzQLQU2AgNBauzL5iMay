@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="https://woojoon.today/">
+<link rel="stylesheet" href="https://woojoon.today/assets/index-8us7ZMJe.css">
+</head>
+<body>
+<div class="container">
+<div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Diamond II" style="background: rgb(0, 180, 252);">다이아몬드 2</span><h2 title="엘베" style="margin: 0px;">MSPC_L · 엘베</h2></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 5초 · 메모리 제한 1024MB</span></div><hr><h3>문제</h3><p>N층짜리 빌딩에 엘베가 있다. 엘베는 0초에 1층에서 출발하고 1초에 1층씩 이동하거나 정지할 수 있다. 로봇은 매우 가볍기 때문에 엘베의 동시 탑승 인원 수 제한은 없다. 로봇은 총 M대이고 i번 로봇은 반드시 t_i초에 1층에서 버튼을 누르고 e_i층에서 내리려고 한다. i번 로봇이 버튼을 누르고 엘베가 1층까지 도착한 후 엘베에 타서 목표한 층까지 도착하기까지 걸리는 시간을 x_i라고 하자. 이때 max(x_i) 의 최솟값을 구하는 프로그램을 작성하여라.</p><h3>입력</h3><p>첫째 줄에 N과 M이 주어진다. (2 ≤ N ≤ 10^9, 1 ≤ M ≤ 400000) 둘째 줄부터 M개에 줄에 걸쳐 i번 로봇의 t_i, e_i가 주어진다. (0 ≤ t_i ≤ 10^9, 1 ≤ e_i ≤ N)</p><h3>출력</h3><p>max(x_i) 의 최솟값을 출력한다.</p><h3>서브태스크</h3><div class="boj-content"><table><thead><tr><th>번호</th><th>배점</th><th style="text-align:left">제한 조건</th></tr></thead><tbody><tr><td>1</td><td>10</td><td style="text-align:left"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mn>1</mn><mo>≤</mo><mi>M</mi><mo>≤</mo><mn>10</mn></math></td></tr><tr><td>2</td><td>27</td><td style="text-align:left"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mn>1</mn><mo>≤</mo><mi>M</mi><mo>≤</mo><mn>200</mn></math></td></tr><tr><td>3</td><td>59</td><td style="text-align:left"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mn>1</mn><mo>≤</mo><mi>M</mi><mo>≤</mo><mn>2000</mn></math></td></tr><tr><td>4</td><td>81</td><td style="text-align:left"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mn>1</mn><mo>≤</mo><mi>M</mi><mo>≤</mo><mn>50000</mn></math></td></tr><tr><td>5</td><td>73</td><td style="text-align:left">추가 제약 조건이 없다.</td></tr></tbody></table></div><div class="sample-section"><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">10 3
+0 5
+2 7
+5 2</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">9</pre></div></div><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">8 6
+2 2
+2 8
+7 2
+14 4
+16 5
+17 5</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">10</pre></div></div></div><div class="problem-source" style="margin-top: 24px; padding: 10px 14px; border-radius: 6px; font-size: 13px;"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 만든 사람</div><div>광주과학고등학교 · <a href="https://woojoon.today/users/3612">3612 정영록</a></div><div style="margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--border);"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 수정한 사람</div><div style="display: flex; flex-direction: column; gap: 4px;"><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"><strong>s</strong></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 11. 15. 20:42 · <a href="https://woojoon.today/users/3612" style="color: inherit;">3612 정영록</a></span></div></div></div></div><hr><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap;"><h3 style="margin: 0px; cursor: pointer; user-select: none;">▸ 전체 제출 현황</h3><span class="muted" style="font-size: 13px;">시도 <b>1</b>명 · 성공 <b>1</b>명 · 제출 <b>11</b>건 · AC <b>1</b>건</span></div></div>
+</div>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="https://woojoon.today/">
+<link rel="stylesheet" href="https://woojoon.today/assets/index-8us7ZMJe.css">
+</head>
+<body>
+<div class="container">
+<div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Bronze III" style="background: rgb(173, 86, 0);">브론즈 3</span><h2 title="[연습 세션] Guess the number (Easy) (인터랙티브 문제 튜토리얼)" style="margin: 0px;">MSPC2_PB · [연습 세션] Guess the number (Easy) (인터랙티브 문제 튜토리얼)</h2><span title="인터랙티브 — 채점 프로그램과 실시간으로 입출력을 주고받으며 푸는 문제입니다. 출력 후 반드시 flush 하세요." style="display: inline-flex; align-items: center; gap: 4px; border-radius: 4px; font-weight: 700; line-height: 1.4; white-space: nowrap; background: rgb(13, 148, 136); color: rgb(255, 255, 255); padding: 3px 9px; font-size: 12px;">인터랙티브</span></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 1초 · 메모리 제한 256MB</span></div><hr><h3>문제</h3><div class="boj-content"><p>채점기는 정수 하나를 떠올리고 있다.&nbsp;채점기가 생각하고 있는 정수는 100이하의 양의 정수이다.&nbsp;그 정수를 <span style="font-weight: bold;">99번</span>의 질문 안에 맞춰야 한다. 이 문제의 채점기는 <span style="font-weight: bold;">적응하지 않는다</span>.</p><h3>인터랙션</h3><p><code>? A</code>: 그 정수가 A인지 질문한다. 채점기는 그 정수가 A이면 1 아니면 0을 응답한다.<code>! N</code>: 그 정수 N을 추측한다.&nbsp;<code>! N</code>는 질문으로 세지 않는다.</p><p></p><h3>노트</h3><p><b>중요:</b>&nbsp;매 출력 후 반드시 출력 버퍼를 비우세요(flush).<br>- Python:&nbsp;<code>print(x, flush=True)</code><br>- C++:&nbsp;<code>cout &lt;&lt; x &lt;&lt; endl;</code>&nbsp;(endl 이 flush 함) 또는&nbsp;<code>cout &lt;&lt; x &lt;&lt; " "; cout.flush();</code></p><h3>인터랙션 예시</h3><div>입출력이 어떤 방식으로 이루어지는지 이해를 돕기 위해 의도적으로 줄 간격을 조절한 것으로, 실제 입출력과는 다르다. 예제는 채점기가 떠올리고 있는 수가 5인 경우이다.<div style="width: 100% !important; min-width: 600px !important; display: block !important; clear: both;">
+  <table class="vjudge_sample" style="width: 100% !important; min-width: 600px !important; table-layout: fixed !important; border-collapse: collapse !important;">
+  <thead>
+    <tr>
+      <th style="width: 50% !important; padding: 5px 10px !important; text-align: justify !important;">예제 입력 1</th>
+      <th style="width: 50% !important; padding: 5px 10px !important; text-align: justify !important;">예제 출력 1</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="padding: 12px !important; text-align: justify !important; vertical-align: top !important;">
+        <pre style="all: unset !important; display: block !important; font-family: Consolas !important; white-space: pre !important; text-align: justify !important;"><br></pre><pre style="all: unset !important; display: block !important; font-family: Consolas !important; white-space: pre !important; text-align: justify !important;">​0
+
+0
+
+1
+<br></pre>
+      </td>
+      <td style="padding: 12px !important; text-align: justify !important; vertical-align: top !important;">
+        <pre style="all: unset !important; display: block !important; font-family: Consolas !important; white-space: pre !important; text-align: justify !important;">? 4
+
+? 3
+
+? 5
+
+! 5</pre>
+      </td>
+    </tr>
+  </tbody>
+  </table><p><span style="color: var(--text);">상호작용 문제의 입출력 예제는 일반적인 문제와 달리 둘을 동시에 읽어야 한다. 위의 예제는 다음과 같이 해석된다.</span></p><ul><li><span style="font-weight: normal;"><code>? 4</code>을 출력한다.</span></li><li><span style="font-weight: normal;"><code>0</code>을 입력받는다.</span></li><li><span style="font-weight: normal;"><code>? 3</code>을 출력한다.</span></li><li><span style="font-weight: normal;"><code>0</code>을 입력받는다.</span></li><li><span style="font-weight: normal;"><code>? 5</code>을 출력한다.</span></li><li><span style="font-weight: normal;"><code>1</code>을 입력받는다.</span></li><li><span style="font-weight: normal;"><code>! 5</code>을 출력한다.</span></li></ul><p><span style="font-weight: normal;">꼭&nbsp;<code>? 4</code>을 첫 번째로 출력할 필요는 없고,&nbsp;<code>? 7</code>같은 다른 질문도 가능하다. 마찬가지로 첫 입력이 꼭&nbsp;<code>0</code>이라는 보장은 없다.&nbsp;</span></p><h3>노트</h3><p></p><p><span style="color: rgb(255,0,0);">상호작용 문제는 채점 방식이 복잡하기 때문에, 문제에 주어진 규약을 지키지 않았을 때 "틀렸습니다"가 아닌 다른 결과가 나올 수도 있음에 유의하자.</span></p><p>표준 출력을 flush해야 하는 이유</p><p>콘솔 혹은 파일 입출력은 사칙연산이나 값을 대입하는 등의 기본적인 연산에 비해 상대적으로 느린 작업이다. 따라서 많은 프로그래밍 언어의 기본 출력 기능은 출력을 요청받은 값들을 한 공간에 쌓아두고, 적당한 때에 한꺼번에 출력되도록 한다. 이 공간을 버퍼(buffer)라고 부른다.</p><p>그러나 이 문제에서는 채점기가 프로그램의 출력을 실시간으로 확인해야 답변을 줄 수 있다. 따라서 버퍼를 직접 비우는 작업이 필요하고, 이 작업을 flush라고 한다.</p><p>이 문제는 예제를 포함하여 100개의 테스트케이스를 사용한다.</p><p>상호작용 문제의 채점기는&nbsp;적응하는 (adaptive)&nbsp;채점기와&nbsp;적응하지 않는 (non-adaptive)&nbsp;채점기로 나뉜다. 둘의 구분은 다음과 같다.</p><ul><li>적응하는&nbsp;채점기는 사용자의 질문에 맞춰서 문제의 값을 (모순이 일어나지 않는 선에서) 조정한다. 예를 들어, 만약 이 문제가 적응하는 채점기를 쓴다면, 채점기는 사용자가 질문하거나 A+B를 출력할 때 그에 맞춰서 A와 B의 값을 결정할 것이다. 그렇다고 해서&nbsp;<code>? A 1</code>과&nbsp;<code>? A 2</code>에 모두 "예"라고 답하는 등의 모순적인 답변은 하지 않는다.</li><li>적응하지 않는&nbsp;채점기는 채점을 시작할 때 문제의 값을 미리 정해 놓는다. 예를 들어, 이 문제의 채점기는 A와 B의 값을 바로 정해 놓고, 사용자가 질문할 때도 맨 처음에 정해 놓은 값에 따라 답변한다.</li></ul><h3>첨부파일</h3><ul><li><a href="https://drive.google.com/file/d/1gBs2Q9vJUPWfrTebfojzAf-peL_PT2s7/view?usp=sharing">인터랙터 (py)</a></li><li><a href="https://github.com/mise3141592/Interactive-Simulator/tree/main">인터랙티브 문제 시뮬레이터</a></li></ul></div></div></div><div class="problem-source" style="margin-top: 24px; padding: 10px 14px; border-radius: 6px; font-size: 13px;"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 만든 사람</div><div>광주과학고등학교 · <a href="https://woojoon.today/users/3612">3612 정영록</a></div><div style="margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--border);"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 수정한 사람</div><div style="display: flex; flex-direction: column; gap: 4px;"><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"><strong>1</strong></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 12. 04. 11:28 · <a href="https://woojoon.today/users/3612" style="color: inherit;">3612 정영록</a></span></div></div></div></div><hr><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap;"><h3 style="margin: 0px; cursor: pointer; user-select: none;">▸ 전체 제출 현황</h3><span class="muted" style="font-size: 13px;">시도 <b>2</b>명 · 성공 <b>2</b>명 · 제출 <b>17</b>건 · AC <b>3</b>건</span></div></div>
+</div>
+</body>
+</html>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="https://woojoon.today/">
+<link rel="stylesheet" href="https://woojoon.today/assets/index-8us7ZMJe.css">
+</head>
+<body>
+<div class="container">
+<div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Silver III" style="background: rgb(67, 95, 122);">실버 3</span><h2 title="[필독] 인터랙티브 문제 풀이 가이드" style="margin: 0px;">Notice_1 · [필독] 인터랙티브 문제 풀이 가이드</h2><span title="인터랙티브 — 채점 프로그램과 실시간으로 입출력을 주고받으며 푸는 문제입니다. 출력 후 반드시 flush 하세요." style="display: inline-flex; align-items: center; gap: 4px; border-radius: 4px; font-weight: 700; line-height: 1.4; white-space: nowrap; background: rgb(13, 148, 136); color: rgb(255, 255, 255); padding: 3px 9px; font-size: 12px;">인터랙티브</span></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 1초 · 메모리 제한 256MB</span></div><hr><h3>문제</h3><div class="boj-content"><div class="content">
+        <div class="ttypography"><p프로그래밍 대회(코드포스를="" 포함해)에="" 참가하다="" 보면="" <em="">우준에서 인터랙티브 문제를 만날 때가 있다.<p></p><p>이런 문제에서는 프로그램에 주어지는 입력이 미리 정해져 있지 않고, 여러분의 풀이에 맞춰 만들어질 수 있다. 출제진은 특별한 프로그램인 <em>인터랙터</em>를 준비한다. 인터랙터의 출력은 여러분의 프로그램 입력으로 전달되고, 여러분의 프로그램 출력은 인터랙터의 입력으로 전달된다. 다시 말해, 여러분의 프로그램과 인터랙터는 데이터를 주고받으며 ‘대화 기록’을 바탕으로 출력할 내용을 결정할 수 있다.</p><p>인터랙티브 문제를 풀 때는 데이터를 출력해도 그 내용이 내부 버퍼에 잠시 저장되어 인터랙터에 바로 전달되지 않을 수 있다는 점을 꼭 기억해야 한다. 이를 방지하려면 데이터를 출력할 때마다 <code>flush</code> 연산을 해야 한다. 대부분의 언어 표준 라이브러리에는 <code>flush</code> 연산이 있다. 예를 들어 C++에서는 <code>fflush(stdout)</code> 또는 <code>cout &lt;&lt; x &lt;&lt; endl</code>을 사용할 수 있다(출력에 <code>scanf/printf</code>를 쓰는지, <code>cout</code>을 쓰는지에 따라 다름). Python에서는 <code>print(x, flush=True)</code>를 사용할 수 있다.</p><p>인터랙티브 문제에는 다음과 같은 특징이 있다.</p> <ul>   <li>인터랙티브 문제의 입출력은 일반 문제보다 훨씬 느리다.</li>   <li>인터랙터가 필요하므로 인터랙티브 문제의 풀이를 수동으로 테스트하기가 보통 더 어렵다.</li>   <li>‘디버깅하기’ 탭은 해당 문제의 인터랙터를 알지 못하기 때문에, 풀이를 완전히 테스트할 수 없다.</li>   <li>C++에서 cout으로 endl을 출력하면 자동으로 flush 연산이 수행된다.</li> </ul><p>다음 인터랙티브 문제를 살펴보자. <a href="https://codeforces.com/gym/101021/problem/1">여기</a>에서 직접 풀어 볼 수도 있다.</p><h2>문제</h2><p>Guess the number</p><h3>문제 설명</h3><p>숨겨진 숫자 하나를 인터랙션을 통해 맞혀야 한다. 숨겨진 숫자는 항상 <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mn>1</mn></math> 이상 <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mn>1</mn><mrow data-mjx-texclass="ORD"><mo> </mo></mrow><mn>000</mn><mrow data-mjx-texclass="ORD"><mo> </mo></mrow><mn>000</mn></math> 이하의 정수이다.</p><p>채점 시스템에 질문을 할 수 있다. 각 질문은 <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mn>1</mn></math>부터 <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mn>1</mn><mrow data-mjx-texclass="ORD"><mo> </mo></mrow><mn>000</mn><mrow data-mjx-texclass="ORD"><mo> </mo></mrow><mn>000</mn></math>까지의 정수 하나로 나타낸다. 질문을 출력할 때마다 출력 스트림을 flush해야 한다. 채점 프로그램은 다음 두 가지 응답 중 하나를 보낸다.</p> <ul>   <li>숨겨진 숫자가 질의한 정수보다 작으면 문자열 <code>&lt;</code>;</li>   <li>숨겨진 숫자가 질의한 정수 이상이면 문자열 <code>&gt;=</code>.</li> </ul><p>숨겨진 숫자를 맞혔다고 판단하면 문자열 <code>! x</code>를 출력한다. 여기서 <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>x</mi></math>는 정답을 나타낸다. 그 이후 출력 스트림을 flush한 직후 프로그램을 <strong>즉시 종료</strong>해야 하며, 그렇지 않으면 예기치 못한 채점 결과를 받을 수 있다.</p><p>채점 시스템에 할 수 있는 질문은 최대 <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mn>25</mn></math>번이다(정답 출력은 횟수에 포함하지 않음).</p><h3>입력</h3><p>질의에 대한 응답은 표준 입력에서 읽는다.</p><p>입력에는 질의에 대한 응답인 문자열 <code>&lt;</code>와 <code>&gt;=</code>가 들어온다. <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>i</mi></math>번째 문자열은 여러분이 한 <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>i</mi></math>번째 질의에 대한 응답이다. 숫자를 맞혔다면 <code>! x</code>를 출력한다. 여기서 <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>x</mi></math>는 정답이며, 출력 후 프로그램을 종료해야 한다.</p><p>채점 시스템은 여러분의 프로그램이 질의를 출력하고 <code>flush</code> 연산을 수행한 뒤에야 해당 질의의 응답을 읽을 수 있도록 한다.</p><h3>출력</h3><p>질의를 하려면 표준 출력을 사용한다.</p><p>프로그램은 질의로 정수 <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>x</mi><mi>i</mi></msub></math> (<math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mn>1</mn><mrow data-mjx-texclass="ORD"><mo> </mo></mrow><mo>≤</mo><mrow data-mjx-texclass="ORD"><mo> </mo></mrow><msub><mi>x</mi><mi>i</mi></msub><mrow data-mjx-texclass="ORD"><mo> </mo></mrow><mo>≤</mo><mrow data-mjx-texclass="ORD"><mo> </mo></mrow><msup><mn>10</mn><mn>6</mn></msup></math>)를 한 줄에 하나씩 출력해야 한다. 각 줄을 출력한 뒤에는 <code>flush</code> 연산을 수행해야 한다.</p><p>각 값 <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>x</mi><mi>i</mi></msub></math>는 채점 시스템에 보내는 질문이다. 출력 스트림을 flush하면 해당 질의의 응답이 입력으로 주어진다. 숫자 <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>x</mi></math>를 맞혔다면 문자열 <code>! x</code>를 출력하세요. 여기서 <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>x</mi></math>는 정답이며, 출력 후 프로그램을 종료해야 한다.</p><h3>인터랙션 예시</h3><div>입출력이 어떤 방식으로 이루어지는지 이해를 돕기 위해 의도적으로 줄 간격을 조절한 것으로, 실제 입출력과는 다르다. 예제는 채점기가 떠올리고 있는 수가 <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mn>67</mn></math>인 경우이다.<div style="width: 100% !important; min-width: 600px !important; display: block !important; clear: both;">
+  <table class="vjudge_sample" style="width: 100% !important; min-width: 600px !important; table-layout: fixed !important; border-collapse: collapse !important;">
+  <thead>
+    <tr>
+      <th style="width: 50% !important; padding: 5px 10px !important; text-align: justify !important;">예제 입력 1</th>
+      <th style="width: 50% !important; padding: 5px 10px !important; text-align: justify !important;">예제 출력 1</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="padding: 12px !important; text-align: justify !important; vertical-align: top !important;">
+        <pre style="all: unset !important; display: block !important; font-family: Consolas !important; white-space: pre !important; text-align: justify !important;"><br></pre><pre style="all: unset !important; display: block !important; font-family: Consolas !important; white-space: pre !important; text-align: justify !important;">​&lt;
+
+&gt;=
+
+&gt;<br></pre>
+      </td>
+      <td style="padding: 12px !important; text-align: justify !important; vertical-align: top !important;">
+        <pre style="all: unset !important; display: block !important; font-family: Consolas !important; white-space: pre !important; text-align: justify !important;">385
+
+67
+
+68
+
+! 67</pre>
+      </td>
+    </tr>
+  </tbody>
+  </table>
+</div><div style="clear: both; width: 100%; min-width: 600px !important;"><p>상호작용 문제의 입출력 예제는 일반적인 문제와 달리 둘을 동시에 읽어야 한다. 위의 예제는 다음과 같이 해석된다.</p><ul><li><code>385</code>을 출력한다.</li><li><code>&lt;</code>을 입력받는다.</li><li><code>67</code>을 출력한다.</li><li><code>&gt;=</code>을 입력받는다.</li><li><code>68</code>을 출력한다.</li><li><code>&lt;</code>을 입력받는다.</li><li><code>! 67</code>을 출력한다.</li></ul><p>꼭&nbsp;<code>385</code>을 첫 번째로 출력할 필요는 없고,&nbsp;<code>777</code>같은 다른 질문도 가능하다. 마찬가지로 첫 입력이 꼭&nbsp;<code>&lt;</code>이라는 보장은 없다.&nbsp;</p></div></div><h2>풀이</h2><p>이 문제는 이분 탐색으로 풀 수 있다. 다음은 C++ 풀이 예시이다. <span style="font-weight: bold; color: rgb(255,0,0);">느려터진 파이썬 대신 C++을 사용하면 실행 시간을 크게 단축할 수 있다.</span></p> <pre>#include &lt;bits/stdc++.h&gt;
+using namespace std;
+int main(){
+    int l=1;
+    int r=1000000;
+    while (l!=r){
+        int mid=(l+r+1)/2;
+        cout&lt;&lt;mid&lt;&lt;endl;
+        string response;
+        cin&gt;&gt;response;
+        if (response=="&lt;"){
+            r=mid-1;
+        }else{
+            l=mid;
+        }
+    }
+    cout&lt;&lt;"! "&lt;&lt;l&lt;&lt;endl;
+    return 0;
+}
+</pre><p>다음은 파이썬 풀이 예시이다.</p><pre>l,r=1,1000000
+while l!=r:
+    mid=(l+r+1)//2
+    print(mid,flush=True)
+    response=input()
+    if response=="&lt;":r=mid-1
+    else:l=mid
+print(f"! {l}")</pre> 코드를 그대로 제출하면 정답을 받는다! <span style="font-weight: bold;">이 코드의 원리를 이해하고</span>&nbsp;여러분 스타일로 옮겨 적도록 하자. 이 문제와 비슷한 문제는 <a href="http://10.122.0.73:8080/problems/3006">여기</a> 있다. 파이썬 인터랙터가 있으니 아래 시뮬레이터 사용법을 익혀 보도록 하자.<p></p></p프로그래밍></div>
+<h2>인터랙터</h2>
+위와 같은 인터랙티브 문제에서 여러분의 프로그램의 출력을 받아 그에 맞는 입력을 전달하는 프로그램을 인터랙터라고 한다. 인터랙터는 파이썬 또는 C++로 작성할 수 있으며, 빠른 실행을 위해 C++ 인터랙터 사용을 권장한다. 인터랙터가 파이썬으로 주어진 경우 <a href="https://github.com/mise3141592/Interactive-Simulator/tree/main">인터랙티브 문제 시뮬레이터</a>를 사용하여 여러분의 프로그램을 테스트할 수 있다. 아래는 위 문제의 C++ 인터랙터이다.<pre>#include "testlib.h"
+#include &lt;iostream&gt;
+#include &lt;string&gt;
+using namespace std;
+int main(int argc, char* argv[]) {
+    registerInteraction(argc, argv);
+    int secret = inf.readInt(1, 1000000, "secret");
+    int queries = 0;
+    const int max_queries = 25;
+    while (true) {
+        string token = ouf.readToken();
+        if (token == "!") {
+            int answer = ouf.readInt(1, 1000000, "answer");
+            if (answer == secret) {
+                quitf(_ok, "Correct! Guessed the number %d in %d queries.", secret, queries);
+            } else {
+                quitf(_wa, "Wrong answer: expected %d, but participant guessed %d", secret, answer);
+            }
+        } 
+        else {
+            int guess = stoi(token);
+            queries++;
+            if (queries &gt; max_queries) {
+                quitf(_wa, "Too many queries used (%d &gt; %d)", queries, max_queries);
+            }
+            if (secret &lt; guess) {
+                cout &lt;&lt; "&lt;" &lt;&lt; endl;
+            } else {
+                cout &lt;&lt; "&gt;=" &lt;&lt; endl;
+            }
+        }
+    }
+    return 0;
+}</pre></div></div><div class="problem-source" style="margin-top: 24px; padding: 10px 14px; border-radius: 6px; font-size: 13px;"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 만든 사람</div><div>Gym · <a href="https://codeforces.com/gym/101021/problem/1" target="_blank" rel="noreferrer">codeforces.com/gym/101021/problem/1</a></div><div style="margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--border);"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 수정한 사람</div><div style="display: flex; flex-direction: column; gap: 4px;"><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"><strong>`</strong></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 11. 11. 10:58 · <a href="https://woojoon.today/users/3612" style="color: inherit;">3612 정영록</a></span></div></div></div></div><hr><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap;"><h3 style="margin: 0px; cursor: pointer; user-select: none;">▸ 전체 제출 현황</h3><span class="muted" style="font-size: 13px;">시도 <b>7</b>명 · 성공 <b>7</b>명 · 제출 <b>24</b>건 · AC <b>15</b>건</span></div></div>
+</div>
+</body>
+</html>

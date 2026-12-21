@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="https://woojoon.today/">
+<link rel="stylesheet" href="https://woojoon.today/assets/index-8us7ZMJe.css">
+</head>
+<body>
+<div class="container">
+<div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Diamond V" style="background: rgb(0, 180, 252);">다이아몬드 5</span><h2 title="폭탄 대소동 둣교봇 (Hard)" style="margin: 0px;">FLY_D2 · 폭탄 대소동 둣교봇 (Hard)</h2><span title="스페셜저지 — 정답이 여러 개일 수 있는 문제입니다. 출력이 조건을 만족하면 정답으로 인정됩니다." style="display: inline-flex; align-items: center; gap: 4px; border-radius: 4px; font-weight: 700; line-height: 1.4; white-space: nowrap; background: rgb(124, 58, 237); color: rgb(255, 255, 255); padding: 3px 9px; font-size: 12px;">스페셜저지</span></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 10초 (추가 시간 없음) · 메모리 제한 256MB</span></div><hr><h3>문제</h3><div class="boj-content"><div><big><span style="color: rgb(255, 0, 0); font-weight: bold;">이 문제는 <a href="http://10.122.0.73:8080/problems/11983">FLY_D1번 문제</a>에서 시간 제한과 메모리 제한을 줄인 버전으로 문제 내용에서 차이는 없다.</span></big></div><div><span style="color: var(--text);">폭탄 대소동 둣교봇은 카드를 사용한 재미있는 게임이다. 게임 방법은 아래와 같다. (출처: 나무위키)</span></div><ol><li>두 명의 플레이어들은 파랑, 빨강 중 자신의 색을 정하고 12장으로 이루어진 해당 색의 폭탄 카드의 순열을 갖는다. (예:&nbsp;1, 3, 7, 2, 6, 10, 12, 9, 11, 8, 4, 5)<br></li><li>폭탄 카드의 순열 중 맨 위의 4장만 손에 든다. (예: 위 순열이 주어질 때 플레이어는 1, 3, 7, 2번을 손에 들고 있어야 한다.)</li><li>성공 카드와 폭발 카드는 가운데 다섯 장의 폭탄 카드가 들어갈 수 있는 간격으로 벌려 배치한다.</li><li>가위바위보를 통해 내려놓을 순서를 정한다.</li><li>자신의 차례가 되면 손에 들고 있는 폭탄카드 중 한 장을 골라 내려놓는다. 카드를 내려놓을 때에는 성공카드의 오른쪽으로 줄의 세우듯 차례대로 놓는다.</li><li>이때부터 폭탄 카드들이 능력이 폭탄 카드의 고유 능력에 따라 카드의 위치를 재배치한다.<br></li><li><span>폭탄 카드를 내려놓은 뒤에는 자신의 카드 순열에서 다음 폭탄 카드를 1장 가져온다. 더 이상 가져올 카드가 없는 경우를 제외하고는 손에 항상 4장의 카드를 들고 있어야 한다. (예: 첫 번째 차례에 1번 카드를 놓은 후 다음 카드인 6번을 새로 가져온다.)</span></li><li>게임 진행 도중 성공 카드와 폭발 카드 사이에 폭발 카드가 5장 채워지고, 마지막 카드의 능력이 발휘되고 나면 해체 과정이 시작된다. 성공 카드에 가까운&nbsp;두 장의 폭탄 카드는 해체에 성공하여 "성공 카드"위에 쌓이고 폭발 카드에 가까운 한 장의 폭탄 카드는 "폭발 카드"위에 쌓인다. 남은 두 장의 카드는 대기열에 남는다.</li><li>모든 플레이어가 12장의 폭탄 카드를 손에서 내려 놓으면 게임이 종료되고, "성공 카드"에 더 많이 쌓인 카드 색깔의 플레이어가 승리한다. 만약 "성공 카드"에 쌓인 카드 수가 같다면 무승부이다.</li></ol>
+각 카드의 고유 능력은 아래와 같다. 각 플레이어의 차례마다(위 5-6번 과정) 아래와 같은 동작을 순서대로 수행해야 한다.<div>1. 폭탄 카드를 내려 놓는다.
+<br>
+2. 그 폭탄 카드의 능력을 수행한다.
+<br>
+3. 놓여 있는 카드 중 반복능력 카드의 능력을 수행한다.&nbsp;&nbsp;&nbsp;&nbsp;
+<h3>1번</h3>앞으로 한 칸 이동한다. 계속 반복하는 능력이 있으므로 새 폭탄이 들어올 때마다 계속해서 앞으로
+이동한다.
+<br>
+하지만, 1번 폭탄이 두 개가 나오게 되면(3번 카드가 1번을 복제한 경우 포함) 해체 대기줄에 나와 있는 카드들은 전부 폭발한다.
+<br>
+<table>
+  <tbody>
+    <tr>
+      <td><strong>성공</strong></td>
+      <td>4</td>
+      <td>10</td>
+      <td><strong>1</strong></td>
+      <td></td>
+      <td></td>
+      <td><strong>폭발</strong></td>
+    </tr>
+  </tbody>
+</table>
+예를 들어, 이 상황이라면,
+<br>
+<table>
+  <tbody>
+    <tr>
+      <td><strong>성공</strong></td>
+      <td>4</td>
+      <td><strong>1</strong></td>
+      <td>10</td>
+      <td></td>
+      <td></td>
+      <td><strong>폭발</strong></td>
+    </tr>
+  </tbody>
+</table>
+이렇게 전진하게 된다.
+<br>
+<table>
+  <tbody>
+    <tr>
+      <td><strong>성공</strong></td>
+      <td>10</td>
+      <td>8</td>
+      <td>4</td>
+      <td><strong>1</strong></td>
+      <td></td>
+      <td><strong>폭발</strong></td>
+    </tr>
+  </tbody>
+</table>
+여기서 이렇게 새 카드가 나와 뒤로 밀리게 되더라도(8번의 능력 사용)<br>
+<table>
+  <tbody>
+    <tr>
+      <td><strong>성공</strong></td>
+      <td>10</td>
+      <td>8</td>
+      <td><strong>1</strong></td>
+      <td>4</td>
+      <td></td>
+      <td><strong>폭발</strong></td>
+    </tr>
+  </tbody>
+</table>
+이렇게 다시 앞으로 한 칸 이동하게 된다.<br><h3>2번</h3>한 칸 또는 두 칸 중 선택하여 앞으로 간다.
+<br>
+<table>
+  <tbody>
+    <tr>
+      <td><strong>성공</strong></td>
+      <td>6</td>
+      <td>9</td>
+      <td><strong>2</strong></td>
+      <td></td>
+      <td></td>
+      <td><strong>폭발</strong></td>
+    </tr>
+  </tbody>
+</table>
+이 상황에서 2번이 능력을 사용하면, 다음과 같이 된다.
+<br>
+<table>
+  <tbody>
+    <tr>
+      <td><strong>성공</strong></td>
+      <td>6</td>
+      <td><strong>2</strong></td>
+      <td>9</td>
+      <td></td>
+      <td></td>
+      <td><strong>폭발</strong></td>
+    </tr>
+  </tbody>
+</table>
+한 칸을 뛰어넘었을 경우
+<br>
+<table>
+  <tbody>
+    <tr>
+      <td><strong>성공</strong></td>
+      <td><strong>2</strong></td>
+      <td>6</td>
+      <td>9</td>
+      <td></td>
+      <td></td>
+      <td><strong>폭발</strong></td>
+    </tr>
+  </tbody>
+</table>
+두 칸을 뛰어넘었을 경우</div><div>
+또한, 10번 카드의 전진을 막을 수 있다.<br>
+10번 카드의 카운터 카드이자. 생존력이 좋은 편인 카드이다.(적어도 마지막 1칸은 잘 안 걸려서이다.)<br><h3>3번</h3>해체 대기줄에 있는 다른 카드의 능력을 복제하여 그 카드의 능력을 수행한다. 복제할 카드가 없는 경우를 제외하면 반드시 해야 한다. 예를 들어, 3번 카드가
+2번을 복제한다면 그 3번 카드는 일시적으로 2번 카드가 되는 것이다.<br>
+단, 이 복제 능력은
+<strong>한 번만</strong>
+사용할 수 있으며, 사용이 끝나면 능력이 없는 3번으로 되돌아오게 된다. 따라서 혼자서는 아무 능력이 없는 6번을 복제하면 안
+된다. 8번을 복제했을 때 이 카드는 3번으로 처리해야 한다.<br><h3>4번</h3>앞에 있는 폭탄들 중, 6번을 제외한 4보다 숫자가 큰 폭탄들을 모두 뛰어 넘을 수 있다. 3번이 이 카드를 복제했을 때에도 마찬가지로 4보다 큰 폭탄을 뛰어 넘는다.<br>
+<table>
+  <tbody>
+    <tr>
+      <td><strong>성공</strong></td>
+      <td>2</td>
+      <td>12</td>
+      <td>7</td>
+      <td><strong>4</strong></td>
+      <td></td>
+      <td><strong>폭발</strong></td>
+    </tr>
+  </tbody>
+</table>
+이 상황에서 4번이 능력을 사용하면
+<br>
+<table>
+  <tbody>
+    <tr>
+      <td><strong>성공</strong></td>
+      <td>2</td>
+      <td><strong>4</strong></td>
+      <td>12</td>
+      <td>7</td>
+      <td></td>
+      <td><strong>폭발</strong></td>
+    </tr>
+  </tbody>
+</table>
+이렇게 전진할 수 있는 것이다.<br>
+1~3번, 그리고 다른 4번은 뛰어넘을 수 없다.&nbsp;&nbsp;&nbsp;&nbsp;
+<h3>5번</h3>자신과 같은 색이 나올 때까지 모두 뛰어 넘을 수 있다.
+<br>
+<table>
+  <tbody>
+    <tr>
+      <td><strong>성공</strong></td>
+      <td><span style="color: rgb(225, 29, 72);">3</span></td>
+      <td><span style="color: rgb(37, 99, 235);">11</span></td>
+      <td><span style="color: rgb(225, 29, 72);">9</span></td>
+      <td><span style="color: rgb(225, 29, 72);">12</span></td>
+      <td><strong style="color: rgb(37, 99, 235);">5</strong></td>
+      <td><strong>폭발</strong></td>
+    </tr>
+  </tbody>
+</table>
+여기서 맨 뒤의 파란색 5번이 능력을 사용한다고 하자, 그러면
+<br>
+<table>
+  <tbody>
+    <tr>
+      <td><strong>성공</strong></td>
+      <td><span style="color: rgb(225, 29, 72);">3</span></td>
+      <td><span style="color: rgb(37, 99, 235);">11</span></td>
+      <td><strong style="color: rgb(37, 99, 235);">5</strong></td>
+      <td><span style="color: rgb(225, 29, 72);">9</span></td>
+      <td><span style="color: rgb(225, 29, 72);">12</span></td>
+      <td><strong>폭발</strong></td>
+    </tr>
+  </tbody>
+</table>
+이렇게 앞에 있는 빨간색 카드를 뛰어 넘어 같은 파란색 카드 바로 뒤로 이동할 수 있는 것이다.<br>
+유일하게 능력이 색깔과 관련된 카드이다.<br><h3>6번</h3>4번과 9번 폭탄을 막을 수 있다. 반복하는 카드이기 때문에 4번과 9번은 절대 6번을 앞지르지 못한다.<br><h3>7번</h3>해체 대기줄에 7번 폭탄이 2개가 놓이는 즉시 그 폭탄 2개는 성공카드 위로 쌓이게 된다.(3번 카드가 7번을 복제한 경우 포함)<br><h3>8번</h3>나와 있는 카드들을 번호가 큰 순서대로
+<strong>전면 재배치</strong>
+한다.
+<br>
+<table>
+  <tbody>
+    <tr>
+      <td><strong>성공</strong></td>
+      <td>3</td>
+      <td>9</td>
+      <td>5</td>
+      <td><strong>8</strong></td>
+      <td></td>
+      <td><strong>폭발</strong></td>
+    </tr>
+  </tbody>
+</table>
+이 상황에서 8번이 능력을 발휘하면
+<br>
+<table>
+  <tbody>
+    <tr>
+      <td><strong>성공</strong></td>
+      <td>9</td>
+      <td><strong>8</strong></td>
+      <td>5</td>
+      <td>3</td>
+      <td></td>
+      <td><strong>폭발</strong></td>
+    </tr>
+  </tbody>
+</table>
+이렇게 순서가 바뀐다.<br>
+이때, 숫자가 같은 카드가 있다면 이전에 앞에 있었던 것을 앞에 놓는다.<br>
+8은 번호가 큰 편이기 때문에 재배치할 경우 앞에 오게 될 가능성이 높다. 또한 자신의 카운터인 9번 폭탄을 자신보다 앞으로
+보내기 때문에 9번에게 폭파당하지 않는다. 또, 1의 카운터카드이다.<br><h3>9번</h3>앞에 있는 폭탄들 중 숫자가 9보다 작은 번호의 폭탄들을 뒤의 것부터 순서대로 폭발시킨다. 3번이 이 카드를 복제했을 때에도 9보다 작은 폭탄을 폭발시킨다. 폭발시키는 도중 9보다 크거나 같은 번호, 또는 6번이 있다면 폭발을 멈춘다.&nbsp;<br>
+<table>
+  <tbody>
+    <tr>
+      <td><strong>성공</strong></td>
+      <td>10</td>
+      <td>1</td>
+      <td>7</td>
+      <td><strong>9</strong></td>
+      <td></td>
+      <td><strong>폭발</strong></td>
+    </tr>
+  </tbody>
+</table>
+예를 들어, 여기서 9번이 능력을 사용하면,
+<br>
+<table>
+  <tbody>
+    <tr>
+      <td><strong>성공</strong></td>
+      <td>10</td>
+      <td>1</td>
+      <td><strong>9</strong></td>
+      <td></td>
+      <td></td>
+      <td><strong>폭발</strong></td>
+    </tr>
+  </tbody>
+</table>
+먼저 9번 바로 앞에 있던 7번이 폭발한다. 7은 9보다 작기 때문.
+<br>
+<table>
+  <tbody>
+    <tr>
+      <td>
+        <strong>성공</strong>
+        '
+      </td>
+      <td>10</td>
+      <td><strong>9</strong></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td><strong>폭발</strong></td>
+    </tr>
+  </tbody>
+</table>
+또, 앞의 1번도 9보다 작은 번호이니 폭발한다. 반면 앞의 10번은 9보다 큰 번호이니 폭발시키지 못하며, 여기서 9번의 능력이
+끝나게 된다.<br><h3>10번</h3><strong>맨 앞</strong>
+으로 갈 수 있는, 매우 강력한 카드이다. 그러니까 다음과 같이 맨 뒤에 있더라도.
+<table>
+  <tbody>
+    <tr>
+      <td><strong>성공</strong></td>
+      <td>6</td>
+      <td>12</td>
+      <td>4</td>
+      <td>7</td>
+      <td><strong>10</strong></td>
+      <td><strong>폭발</strong></td>
+    </tr>
+  </tbody>
+</table>
+10번이 능력을 발휘한다면,
+<table>
+  <tbody>
+    <tr>
+      <td><strong>성공</strong></td>
+      <td><strong>10</strong></td>
+      <td>6</td>
+      <td>12</td>
+      <td>4</td>
+      <td>7</td>
+      <td><strong>폭발</strong></td>
+    </tr>
+  </tbody>
+</table>
+이렇게 맨 앞으로 갈 수 있는 것이다.<br>
+그러나,
+<strong>2번 폭탄은 넘어가지 못한다.</strong>
+즉 다음과 같은 상황이면<table>
+  <tbody>
+    <tr>
+      <td><strong>성공</strong></td>
+      <td>2</td>
+      <td>9</td>
+      <td>2</td>
+      <td>5</td>
+      <td><strong>10</strong></td>
+      <td><strong>폭발</strong></td>
+    </tr>
+  </tbody>
+</table><table>
+  <tbody>
+    <tr>
+      <td><strong>성공</strong></td>
+      <td>2</td>
+      <td>9</td>
+      <td>2</td>
+      <td><strong>10</strong></td>
+      <td>5</td>
+      <td><strong>폭발</strong></td>
+    </tr>
+  </tbody>
+</table>맨 뒤에 있는 2번 바로 뒤까지밖에 갈 수 없는 것이다. 다만 2번 폭탄이 여러 개이면 맨 앞의 2번 뒤로 이동한다.<br>
+2의 상위호환이지만, 2가 10의 카운터이다. 가장 해체가 잘 되는 카드로 잘 이용하자.<br><h3>11번</h3>해체 대기줄에 있는 카드들 중, 짝수 카드를
+<strong>전부</strong>
+폭발시킨다. 중간에 홀수가 있어도 건너뛰고 폭발시키기에 가장 광역 폭발 능력을 가졌다.
+<br>
+<table>
+  <tbody>
+    <tr>
+      <td><strong>성공</strong></td>
+      <td>2</td>
+      <td>5</td>
+      <td>12</td>
+      <td><strong>11</strong></td>
+      <td></td>
+      <td><strong>폭발</strong></td>
+    </tr>
+  </tbody>
+</table>
+여기서 11번이 능력을 발동하면
+<br>
+<table>
+  <tbody>
+    <tr>
+      <td><strong>성공</strong></td>
+      <td>5</td>
+      <td><strong>11</strong></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td><strong>폭발</strong></td>
+    </tr>
+  </tbody>
+</table>
+이렇게 2, 12번이 폭발하게 된다.<br><h3>12번</h3>놓인 폭탄들 중 하나를 지목해 폭발시킨다. 가장 먼저 놓였을 때는 자신을 지목해야 한다. 모든 카드의
+카운터이다.
+<del>독재자</del><br></div><p>라티아스와 라티오스는 폭탄 대소동 둣교봇을 하려고 한다. 두 플레이어의 폭탄 카드 순열이 주어졌을 때, 누가 이기는지 구하여라. 두 플레이어가 최적의 방법으로 게임을 진행하고 서로의 폭탄 카드 순열을 알고 있다고 가정하자. 게임은 라티아스가 먼저 시작한다.</p></div><h3>입력</h3><div class="boj-content">첫째 줄에 라티아스의 폭탄 카드 순열이 주어진다.<div>둘째 줄에 라티오스의 폭탄 카드 순열이 주어진다.</div></div><h3>출력</h3><div class="boj-content"><div>두 플레이어가 최적의 방법으로 게임을 진행했을 때 라티아스가 이기면 <code>Latias</code> 또는 <code>First</code>, 라티오스가 이기면 <code>Latios</code> 또는 <code>Second</code>, 무승부이면 <code>Tie</code>를 출력한다.</div></div><div class="sample-section"><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">1 3 7 2 6 10 12 9 11 8 4 5
+7 6 2 9 3 12 4 11 10 8 1 5</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">Tie</pre></div></div><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">1 3 5 6 2 4 7 8 9 10 11 12
+10 12 11 9 1 2 3 4 5 6 7 8
+</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">Latias
+</pre></div></div><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 3</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">5 2 3 4 1 6 7 8 9 10 11 12
+9 4 11 10 12 8 7 2 3 5 1 6
+</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 3</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">Latios
+</pre></div></div></div><div class="problem-source" style="margin-top: 24px; padding: 10px 14px; border-radius: 6px; font-size: 13px;"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 만든 사람</div><div>광주과학고등학교 · <a href="https://woojoon.today/users/3612">3612 정영록</a></div><div style="margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--border);"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 수정한 사람</div><div style="display: flex; flex-direction: column; gap: 4px;"><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"><strong>`</strong></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 12. 14. 18:14 · <a href="https://woojoon.today/users/3612" style="color: inherit;">3612 정영록</a></span></div></div></div></div><hr><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap;"><h3 style="margin: 0px; cursor: pointer; user-select: none;">▸ 전체 제출 현황</h3><span class="muted" style="font-size: 13px;">시도 <b>1</b>명 · 성공 <b>1</b>명 · 제출 <b>7</b>건 · AC <b>2</b>건</span></div></div>
+</div>
+</body>
+</html>

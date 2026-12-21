@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="https://woojoon.today/">
+<link rel="stylesheet" href="https://woojoon.today/assets/index-8us7ZMJe.css">
+</head>
+<body>
+<div class="container">
+<div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Bronze III" style="background: rgb(173, 86, 0);">브론즈 3</span><h2 title="영록이의 C++교실 12교시" style="margin: 0px;">Cpp_12 · 영록이의 C++교실 12교시</h2></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 1초 · 메모리 제한 256MB</span></div><hr><h3>문제</h3><div class="boj-content">오늘은 함수라고 하는 것을 배워 보겠다. 첫 시간에 배운 main함수와 같은 방법으로 적으면 된다. 이때 return하는 값의 자료형과 매개변수의 자료형을 분명하게 해야 한다. 아래는 정수 n을 받아 그 2배를 돌려주는 함수의 예시이다. main함수에서는&nbsp;<code style="background-color: rgba(127, 127, 127, 0.15); border-radius: 3px;">timesTwo(3)</code>과 같이 활용할 수 있다.<div><pre style="border-color: rgb(215, 219, 224); border-style: solid; border-width: 0.8px; border-image: none 100% / 1 / 0 stretch;"><iostream>int timesTwo(int n){
+    return n*2;
+}</iostream></pre></div><div>미니미니: return하는 값이 없으면 어떻게 해야 하나요?</div><div>그때는 int timesTwo를 void timesTwo로 바꾸면 된다. 매개변수가 없을 때에는 main 함수처럼 () 안을 비워 놓으면 된다.</div><div>이 함수 내부에서는 main 함수 내 지역 변수들을 사용할 수 없다. 사용하고 싶을 때에는 변수들을 main 외부에 정의하면 된다.</div><div><pre style="border-color: rgb(215, 219, 224); border-style: solid; border-width: 0.8px; border-image: none 100% / 1 / 0 stretch;">#include &lt;bits/stdc++.h&gt;<iostream>
+using namespace std;
+<span style="color: rgb(225, 29, 72);">int a;</span>
+int myFunction(int n){
+    (...)
+}
+int main(){
+    (...)
+}
+</iostream></pre></div><div>매개변수 이름 앞에 &amp;를 붙이면 이 함수를 실행할 때 변수값을 직접 바꿀 수 있다! 아래는 n을 2배로 만드는 함수의 예시이다.</div><div><pre style="border-color: rgb(215, 219, 224); border-style: solid; border-width: 0.8px; border-image: none 100% / 1 / 0 stretch;">void timesTwoVoid(int &amp;n){
+    n*=2;
+}</pre></div><div>이거를 main 함수 내부에서 변수 x를 정의한 뒤&nbsp; <code style="background:rgba(127,127,127,0.15);padding:1px 5px;border-radius:3px">timesTwoVoid(x);</code> 와 같<span style="color: var(--text);">이 실행하면 </span><code style="background-color: rgba(127, 127, 127, 0.15); border-radius: 3px;">x*=2;</code><span style="color: var(--text);">와 같은 효과를 얻을 수 있다.</span></div></div><h3>입력</h3><div class="boj-content">두 개의 함수 bigPI와 swap을 구현하여라. <span style="font-weight: bold;">함수만 제출하여라.</span><div><code style="background:rgba(127,127,127,0.15);padding:1px 5px;border-radius:3px">long long bigPI(vector&lt;int&gt; A)</code>: 벡터 A의 모든 원소의 곱을 반환한다.</div><div><code style="background:rgba(127,127,127,0.15);padding:1px 5px;border-radius:3px">void swap(int &amp;a, int &amp;b)</code>: 파이썬의&nbsp;<code style="background-color: rgba(127, 127, 127, 0.15); border-radius: 3px;">a, b = b, a</code><span style="color: var(--text);"> (a, b에 저장된 값을 바꾸기)를 수행한다. C++에서는 이와 같이 하면 안 되며 cup이라는 새로운 변수를 사용해야 한다. cup을 안 쓰고 구현하는 용자도 있다.</span></div><h3>제한</h3>● 1 ≤ n ≤ 100<div>● -10<sup>9</sup> ≤ x, y, A[i] ≤ 10<sup>9</sup></div><div>●&nbsp;<span style="color: var(--text);">-10</span><sup style="color: var(--text);">18</sup><span style="color: var(--text);">&nbsp;</span><span style="color: var(--text);">≤</span><span style="color: var(--text);">&nbsp;</span><span style="color: var(--text);">A[0]*A[1]*...*A[n] ≤ 10</span><sup style="color: var(--text);">18</sup></div><div><h3>채점 드라이버</h3><h4>입력 형식</h4><div><pre style="border-color: rgb(215, 219, 224); border-style: solid; border-width: 0.8px; border-image: none 100% / 1 / 0 stretch;">n
+A[0] A[1] ... A[n]
+x y</pre></div><div><h4>출력 형식</h4></div><div><pre style="border-color: rgb(215, 219, 224); border-style: solid; border-width: 0.8px; border-image: none 100% / 1 / 0 stretch;">A[0]*A[1]*...*A[n]
+x′ y′</pre><h4>코드</h4><div class="sample-block" style="margin-top: 12px;"><div class="sample-header"><span class="sample-title">채점 드라이버</span><button type="button" class="sample-copy" title="채점 드라이버를 복사합니다. 디버깅할 때 내 코드 맨 아래에 붙여 넣으세요.">복사</button></div><pre class="driver-code" data-copy-ready="1">#include &lt;bits/stdc++.h&gt;
+using namespace std;
+int main(){
+    int n,x,y;
+    cin&gt;&gt;n;
+    vector&lt;int&gt; A(n);
+    for (int i=0;i&lt;n;i++){cin&gt;&gt;A[i];}
+    cin&gt;&gt;x&gt;&gt;y;
+    cout&lt;&lt;bigPI(A)&lt;&lt;"\n";
+    swap(x,y);
+    cout&lt;&lt;x&lt;&lt;" "&lt;&lt;y&lt;&lt;"\n";
+    return 0;
+}
+</pre></div></div></div></div><div class="sample-section"><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">4
+1 2 3 4
+6 7</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">24
+7 6</pre></div></div></div><div class="problem-source" style="margin-top: 24px; padding: 10px 14px; border-radius: 6px; font-size: 13px;"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 만든 사람</div><div>광주과학고등학교 · <a href="https://woojoon.today/users/3612">3612 정영록</a></div><div style="margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--border);"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 수정한 사람</div><div style="display: flex; flex-direction: column; gap: 4px;"><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"><strong>1</strong></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 11. 10. 22:40 · <a href="https://woojoon.today/users/3612" style="color: inherit;">3612 정영록</a></span></div></div></div></div><hr><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap;"><h3 style="margin: 0px; cursor: pointer; user-select: none;">▸ 전체 제출 현황</h3><span class="muted" style="font-size: 13px;">시도 <b>2</b>명 · 성공 <b>2</b>명 · 제출 <b>4</b>건 · AC <b>4</b>건</span></div></div>
+</div>
+</body>
+</html>

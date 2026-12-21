@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="https://woojoon.today/">
+<link rel="stylesheet" href="https://woojoon.today/assets/index-8us7ZMJe.css">
+</head>
+<body>
+<div class="container">
+<div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Bronze IV" style="background: rgb(173, 86, 0);">브론즈 4</span><h2 title="영록이의 C++교실 13교시" style="margin: 0px;">Cpp_13 · 영록이의 C++교실 13교시</h2></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 1초 · 메모리 제한 256MB</span></div><hr><h3>문제</h3><div class="boj-content">오늘은 랜덤함수에 대해 알아보자. 먼저 랜덤함수를 사용하기 전에는 아래와 같이 랜덤 수 생성기를 정의해야 한다.<div><pre style="border-color: rgb(215, 219, 224); border-style: solid; border-width: 0.8px; border-image: none 100% / 1 / 0 stretch;"><iostream>random_device rd;
+mt19937 gen(rd()); // 시드를 설정하지 않음</iostream></pre></div><div>랜덤 수 생성기의 시드를 설정하려면 아래와 같이 정의하면 된다.</div><div><pre style="border-color: rgb(215, 219, 224); border-style: solid; border-width: 0.8px; border-image: none 100% / 1 / 0 stretch;"><iostream>mt19937 gen(67); // 시드를 67로 설정함</iostream></pre></div><div>그런 다음 균등 분포 정수 생성기, 균등 분포 실수 생성기, 정규 분포 실수 생성기를 정의해야 한다.</div><div>슬라임: 파이썬에서는 <code style="background:rgba(127,127,127,0.15);padding:1px 5px;border-radius:3px">random.randint</code>만 쓰면 되는데 왜 이렇게 복잡해요?</div><div>파이썬을 만든 사람이 최대한 직관적으로 만들어서 그런 거란다. 그치만 토 나올 정도로 느리지.</div><div><code style="background:rgba(127,127,127,0.15);padding:1px 5px;border-radius:3px">uniform_int_distribution&lt;&gt; dis(1, 10);</code>&nbsp;(균등 분포 정수 생성기 dis 정의하기, 1부터 10까지)</div><div><code style="background-color: rgba(127, 127, 127, 0.15); border-radius: 3px;">uniform_real_distribution&lt;&gt; dis(1, 10);</code>&nbsp;(균등 분포 실수 생성기 dis 정의하기, 1부터 10까지)</div><div><code style="background-color: rgba(127, 127, 127, 0.15); border-radius: 3px;">normal_distribution&lt;&gt; dis(50, 10);</code>&nbsp;(정규 분포 실수 생성기 dis 정의하기, 평균 50 표준 편차 10)</div><div>이제 난수를 생성하려면 <code style="background:rgba(127,127,127,0.15);padding:1px 5px;border-radius:3px">int random_value = dis(gen);</code>과 같이 하면 된다.</div><h3>대회 공지</h3><div>슬라임: 곧 있을 전국코딩능력평가에는 어떤 문제가 나오나요?</div><div>공지에 의하면 아래 문제들이 나온다고 한다. 아직 문제 제목밖에 모르고 난이도 같은 거는 추후 공개 예정이라고 한다. K번은 인터랙티브 문제이니 주의해서 풀도록 하자. 수학을 잘하는 너희들이라면 대회에서 10문제는 풀 수 있겠지? 언제나처럼 대회 시간은 <span style="font-weight: bold;">5시간</span>이고, <span style="font-weight: bold;">3인 1조</span>로 문제를 풀어야 한다.</div>
+
+<table style="width: auto; margin: 10px 0px; border-color: rgb(215, 219, 224); border-style: solid; border-width: 0.8px; border-image: none 100% / 1 / 0 stretch;"><thead><tr><th style="padding: 6px 10px; border-width: 0.8px; border-style: solid; border-color: rgb(215, 219, 224); border-image: none 100% / 1 / 0 stretch;">번호</th><th style="padding: 6px 10px; border-width: 0.8px; border-style: solid; border-color: rgb(215, 219, 224); border-image: none 100% / 1 / 0 stretch;">티어</th><th style="padding: 6px 10px; border-width: 0.8px; border-style: solid; border-color: rgb(215, 219, 224); border-image: none 100% / 1 / 0 stretch;">문제 제목</th></tr></thead><tbody><tr><td style="padding: 6px 10px; border-width: 0.8px; border-style: solid; border-color: rgb(215, 219, 224); border-image: none 100% / 1 / 0 stretch;">A</td><td style="padding: 6px 10px; border-width: 0.8px; border-style: solid; border-color: rgb(215, 219, 224); border-image: none 100% / 1 / 0 stretch;"><img src="https://storage.googleapis.com/gcs-boj-onlinejudgeimages-production/tier/p26.svg" alt="" style="max-width: 20px; height: auto; margin: 0px 0px; font-size: 15px; background-color: rgb(255, 255, 255);"></td><td style="padding: 6px 10px; border-width: 0.8px; border-style: solid; border-color: rgb(215, 219, 224); border-image: none 100% / 1 / 0 stretch;"><a href="http://10.122.0.73:8080/problems/6943">간단한 문제</a></td></tr><tr><td style="padding: 6px 10px; border-width: 0.8px; border-style: solid; border-color: rgb(215, 219, 224); border-image: none 100% / 1 / 0 stretch;">B</td><td style="padding: 6px 10px; border-width: 0.8px; border-style: solid; border-color: rgb(215, 219, 224); border-image: none 100% / 1 / 0 stretch;"><img src="https://storage.googleapis.com/gcs-boj-onlinejudgeimages-production/tier/p14.svg" alt="" style="max-width: 20px; height: auto; margin: 0px 0px; font-size: 15px;"></td><td style="padding: 6px 10px; border-width: 0.8px; border-style: solid; border-color: rgb(215, 219, 224); border-image: none 100% / 1 / 0 stretch;"><a href="http://10.122.0.73:8080/problems/6945">둣교봇의 이동</a></td></tr><tr><td style="padding: 6px 10px; border-width: 0.8px; border-style: solid; border-color: rgb(215, 219, 224); border-image: none 100% / 1 / 0 stretch;">C</td><td style="padding: 6px 10px; border-width: 0.8px; border-style: solid; border-color: rgb(215, 219, 224); border-image: none 100% / 1 / 0 stretch;"><img src="https://storage.googleapis.com/gcs-boj-onlinejudgeimages-production/tier/p21.svg" alt="" style="max-width: 20px; height: auto; margin: 0px 0px; font-size: 15px;"></td><td style="padding: 6px 10px; border-width: 0.8px; border-style: solid; border-color: rgb(215, 219, 224); border-image: none 100% / 1 / 0 stretch;"><a href="http://10.122.0.73:8080/problems/6947">슬라임의 모험</a></td></tr><tr><td style="padding: 6px 10px; border-width: 0.8px; border-style: solid; border-color: rgb(215, 219, 224); border-image: none 100% / 1 / 0 stretch;">D</td><td style="padding: 6px 10px; border-width: 0.8px; border-style: solid; border-color: rgb(215, 219, 224); border-image: none 100% / 1 / 0 stretch;"><img src="https://storage.googleapis.com/gcs-boj-onlinejudgeimages-production/tier/p24.svg" alt="" style="max-width: 20px; height: auto; margin: 0px 0px; font-size: 15px; background-color: rgb(255, 255, 255);"></td><td style="padding: 6px 10px; border-width: 0.8px; border-style: solid; border-color: rgb(215, 219, 224); border-image: none 100% / 1 / 0 stretch;"><a href="http://10.122.0.73:8080/problems/6948">Artic UNO</a></td></tr><tr><td style="padding: 6px 10px; border-width: 0.8px; border-style: solid; border-color: rgb(215, 219, 224); border-image: none 100% / 1 / 0 stretch;">E</td><td style="padding: 6px 10px; border-width: 0.8px; border-style: solid; border-color: rgb(215, 219, 224); border-image: none 100% / 1 / 0 stretch;"><img src="https://storage.googleapis.com/gcs-boj-onlinejudgeimages-production/tier/p22.svg" alt="" style="max-width: 20px; height: auto; margin: 0px 0px; font-size: 15px; background-color: rgb(255, 255, 255);"></td><td style="padding: 6px 10px; border-width: 0.8px; border-style: solid; border-color: rgb(215, 219, 224); border-image: none 100% / 1 / 0 stretch;"><a href="http://10.122.0.73:8080/problems/6950">Aeternus</a></td></tr><tr><td style="padding: 6px 10px; border-width: 0.8px; border-style: solid; border-color: rgb(215, 219, 224); border-image: none 100% / 1 / 0 stretch;">F</td><td style="padding: 6px 10px; border-width: 0.8px; border-style: solid; border-color: rgb(215, 219, 224); border-image: none 100% / 1 / 0 stretch;"><img src="https://storage.googleapis.com/gcs-boj-onlinejudgeimages-production/tier/p18.svg" alt="" style="max-width: 20px; height: auto; margin: 0px 0px; font-size: 15px; background-color: rgb(255, 255, 255);"></td><td style="padding: 6px 10px; border-width: 0.8px; border-style: solid; border-color: rgb(215, 219, 224); border-image: none 100% / 1 / 0 stretch;"><a href="http://10.122.0.73:8080/problems/7255">FREEDOM DiVE↓ 2</a></td></tr><tr><td style="padding: 6px 10px; border-width: 0.8px; border-style: solid; border-color: rgb(215, 219, 224); border-image: none 100% / 1 / 0 stretch;">G</td><td style="padding: 6px 10px; border-width: 0.8px; border-style: solid; border-color: rgb(215, 219, 224); border-image: none 100% / 1 / 0 stretch;"><img src="https://storage.googleapis.com/gcs-boj-onlinejudgeimages-production/tier/p20.svg" alt="" style="max-width: 20px; height: auto; margin: 0px 0px; font-size: 15px; background-color: rgb(255, 255, 255);"></td><td style="padding: 6px 10px; border-width: 0.8px; border-style: solid; border-color: rgb(215, 219, 224); border-image: none 100% / 1 / 0 stretch;"><a href="http://10.122.0.73:8080/problems/7285">소블</a>&nbsp;<div data-v-e249779e="" style="font-family: &quot;Pretendard JP&quot;, Pretendard, -apple-system, BlinkMacSystemFont, &quot;Apple SD Gothic Neo&quot;, &quot;Noto Sans KR&quot;, &quot;Noto Sans CJK KR&quot;, NanumBarunGothic, Roboto, &quot;Segoe UI&quot;, &quot;Malgun Gothic&quot;, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, sans-serif, emoji; font-size: 15px; display: inline-block; width: 84px; margin: 1px; border-radius: 5px; background-color: rgb(91, 192, 222); text-align: center; color: rgb(255, 255, 255);"><span class="KWCci-fJ" data-v-e249779e="" style="font-size: 0.925889em;">스페셜 저지</span></div></td></tr><tr><td style="padding: 6px 10px; border-width: 0.8px; border-style: solid; border-color: rgb(215, 219, 224); border-image: none 100% / 1 / 0 stretch;">H</td><td style="padding: 6px 10px; border-width: 0.8px; border-style: solid; border-color: rgb(215, 219, 224); border-image: none 100% / 1 / 0 stretch;"><img src="https://storage.googleapis.com/gcs-boj-onlinejudgeimages-production/tier/p08.svg" alt="" style="max-width: 20px; height: auto; margin: 0px 0px; font-size: 15px;"></td><td style="padding: 6px 10px; border-width: 0.8px; border-style: solid; border-color: rgb(215, 219, 224); border-image: none 100% / 1 / 0 stretch;"><a href="http://10.122.0.73:8080/problems/7486">거저 주는 문제</a></td></tr><tr><td style="padding: 6px 10px; border-width: 0.8px; border-style: solid; border-color: rgb(215, 219, 224); border-image: none 100% / 1 / 0 stretch;">I</td><td style="padding: 6px 10px; border-width: 0.8px; border-style: solid; border-color: rgb(215, 219, 224); border-image: none 100% / 1 / 0 stretch;"><img src="https://storage.googleapis.com/gcs-boj-onlinejudgeimages-production/tier/p26.svg" alt="" style="max-width: 20px; height: auto; margin: 0px 0px; font-size: 15px; background-color: rgb(255, 255, 255);"></td><td style="padding: 6px 10px; border-width: 0.8px; border-style: solid; border-color: rgb(215, 219, 224); border-image: none 100% / 1 / 0 stretch;"><a href="http://10.122.0.73:8080/problems/7668">엄마 몰래 먹기</a>&nbsp;<div data-v-e249779e="" style="font-family: &quot;Pretendard JP&quot;, Pretendard, -apple-system, BlinkMacSystemFont, &quot;Apple SD Gothic Neo&quot;, &quot;Noto Sans KR&quot;, &quot;Noto Sans CJK KR&quot;, NanumBarunGothic, Roboto, &quot;Segoe UI&quot;, &quot;Malgun Gothic&quot;, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, sans-serif, emoji; font-size: 15px; display: inline-block; width: 84px; margin: 1px; border-radius: 5px; background-color: rgb(91, 192, 222); text-align: center; color: rgb(255, 255, 255);"><span class="KWCci-fJ" data-v-e249779e="" style="font-size: 0.925889em;">스페셜 저지</span></div></td></tr><tr><td style="padding: 6px 10px; border-width: 0.8px; border-style: solid; border-color: rgb(215, 219, 224); border-image: none 100% / 1 / 0 stretch;">J</td><td style="padding: 6px 10px; border-width: 0.8px; border-style: solid; border-color: rgb(215, 219, 224); border-image: none 100% / 1 / 0 stretch;"><img src="https://storage.googleapis.com/gcs-boj-onlinejudgeimages-production/tier/p15.svg" alt="" style="max-width: 20px; height: auto; margin: 0px 0px; font-size: 15px; background-color: rgb(255, 255, 255);"></td><td style="padding: 6px 10px; border-width: 0.8px; border-style: solid; border-color: rgb(215, 219, 224); border-image: none 100% / 1 / 0 stretch;"><a href="http://10.122.0.73:8080/problems/8000">뽀잉 수리논술학원</a>&nbsp;<div data-v-e249779e="" style="font-family: &quot;Pretendard JP&quot;, Pretendard, -apple-system, BlinkMacSystemFont, &quot;Apple SD Gothic Neo&quot;, &quot;Noto Sans KR&quot;, &quot;Noto Sans CJK KR&quot;, NanumBarunGothic, Roboto, &quot;Segoe UI&quot;, &quot;Malgun Gothic&quot;, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, sans-serif, emoji; font-size: 15px; display: inline-block; width: 84px; margin: 1px; border-radius: 5px; background-color: rgb(91, 192, 222); text-align: center; color: rgb(255, 255, 255);"><span class="KWCci-fJ" data-v-e249779e="" style="font-size: 0.925889em;">스페셜 저지</span></div></td></tr><tr><td style="padding: 6px 10px; border-width: 0.8px; border-style: solid; border-color: rgb(215, 219, 224); border-image: none 100% / 1 / 0 stretch;">K</td><td style="padding: 6px 10px; border-width: 0.8px; border-style: solid; border-color: rgb(215, 219, 224); border-image: none 100% / 1 / 0 stretch;"><img src="https://storage.googleapis.com/gcs-boj-onlinejudgeimages-production/tier/p13.svg" alt="" style="max-width: 20px; height: auto; margin: 0px 0px; font-size: 15px; background-color: rgb(255, 255, 255);"></td><td style="padding: 6px 10px; border-width: 0.8px; border-style: solid; border-color: rgb(215, 219, 224); border-image: none 100% / 1 / 0 stretch;"><a href="http://10.122.0.73:8080/problems/8003">엔드 요새</a>&nbsp;<div data-v-e249779e="" style="font-family: &quot;Pretendard JP&quot;, Pretendard, -apple-system, BlinkMacSystemFont, &quot;Apple SD Gothic Neo&quot;, &quot;Noto Sans KR&quot;, &quot;Noto Sans CJK KR&quot;, NanumBarunGothic, Roboto, &quot;Segoe UI&quot;, &quot;Malgun Gothic&quot;, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, sans-serif, emoji; font-size: 15px; display: inline-block; width: 80px; margin: 1px; border-radius: 5px; background-color: rgb(39, 215, 231); text-align: center; color: rgb(255, 255, 255);"><span class="KWCci-fJ" data-v-e249779e="" style="font-size: 0.925889em;">인터랙티브</span></div></td></tr><tr><td style="padding: 6px 10px; border-width: 0.8px; border-style: solid; border-color: rgb(215, 219, 224); border-image: none 100% / 1 / 0 stretch;">L</td><td style="padding: 6px 10px; border-width: 0.8px; border-style: solid; border-color: rgb(215, 219, 224); border-image: none 100% / 1 / 0 stretch;"><img src="https://storage.googleapis.com/gcs-boj-onlinejudgeimages-production/tier/p22.svg" alt="" style="max-width: 20px; height: auto; margin: 0px 0px; font-size: 15px; background-color: rgb(255, 255, 255);"></td><td style="padding: 6px 10px; border-width: 0.8px; border-style: solid; border-color: rgb(215, 219, 224); border-image: none 100% / 1 / 0 stretch;"><a href="http://10.122.0.73:8080/problems/8004">둣교 리스트</a></td></tr></tbody></table>
+</div><h3>입력</h3><div class="boj-content">첫째 줄에 시드 s가 주어진다. (1 ≤ s ≤ 10<sup>9</sup>)</div><h3>출력</h3><div class="boj-content">1부터 10<sup>9</sup>까지 균등분포로 정수를 생성하는 생성기를 만든다. 그 뒤 난수를 100개 생성하여 순서대로 예제와 같은 형식으로 출력한다.</div><div class="sample-section"><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">67
+</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">751424027
+858856606
+951352941
+685892584
+621009580
+331591817
+59997925
+790330177
+386277786
+148433875
+213149854
+756135291
+932506646
+918811185
+722818294
+829258822
+46895308
+514893168
+821310856
+186137511
+591869500
+252071508
+315076693
+529879815
+187838023
+579636229
+350319906
+997027487
+257242808
+756775090
+11114116
+307416869
+409588514
+209448570
+412254446
+841701513
+43188772
+704831637
+955008796
+474024456
+397677283
+529658386
+674125059
+232812916
+186491173
+308604951
+575723303
+551977843
+708475634
+268924463
+953424557
+349593882
+601924809
+56193347
+402251564
+802641606
+354930199
+980758894
+814163486
+889400882
+297641862
+96912303
+544614329
+332007785
+963082216
+912936400
+183395479
+42408249
+727997340
+730352184
+733240062
+46139984
+92147783
+969586389
+871917319
+370543540
+706944238
+382819160
+273930704
+397973725
+249045063
+774523779
+304972375
+945124471
+138851993
+438986673
+975114860
+297607010
+8411906
+691862130
+894471798
+842384647
+354204180
+318587876
+927035338
+530778087
+400487667
+852363502
+455268334
+447447212
+</pre></div></div></div><div class="problem-source" style="margin-top: 24px; padding: 10px 14px; border-radius: 6px; font-size: 13px;"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 만든 사람</div><div>광주과학고등학교 · <a href="https://woojoon.today/users/3612">3612 정영록</a></div><div style="margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--border);"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 수정한 사람</div><div style="display: flex; flex-direction: column; gap: 4px;"><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"><strong>`</strong></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 12. 15. 20:08 · <a href="https://woojoon.today/users/3612" style="color: inherit;">3612 정영록</a></span></div></div></div></div><hr><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap;"><h3 style="margin: 0px; cursor: pointer; user-select: none;">▸ 전체 제출 현황</h3><span class="muted" style="font-size: 13px;">시도 <b>2</b>명 · 성공 <b>2</b>명 · 제출 <b>4</b>건 · AC <b>3</b>건</span></div></div>
+</div>
+</body>
+</html>

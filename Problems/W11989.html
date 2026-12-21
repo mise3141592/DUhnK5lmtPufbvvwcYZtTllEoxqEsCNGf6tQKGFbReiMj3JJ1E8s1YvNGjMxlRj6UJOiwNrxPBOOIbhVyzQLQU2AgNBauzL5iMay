@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="https://woojoon.today/">
+<link rel="stylesheet" href="https://woojoon.today/assets/index-8us7ZMJe.css">
+</head>
+<body>
+<div class="container">
+<div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Platinum V" style="background: rgb(39, 226, 164);">플래티넘 5</span><h2 title="그래서 셀레시아 또 배신하는 거임?" style="margin: 0px;">FLY_F · 그래서 셀레시아 또 배신하는 거임?</h2><span title="인터랙티브 — 채점 프로그램과 실시간으로 입출력을 주고받으며 푸는 문제입니다. 출력 후 반드시 flush 하세요." style="display: inline-flex; align-items: center; gap: 4px; border-radius: 4px; font-weight: 700; line-height: 1.4; white-space: nowrap; background: rgb(13, 148, 136); color: rgb(255, 255, 255); padding: 3px 9px; font-size: 12px;">인터랙티브</span></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 1초 · 메모리 제한 128MB</span></div><hr><h3>문제</h3><div class="boj-content"><p style="text-align: center;"><img src="https://woojoon.today/static/images/upload_67f6eb8aaba3eb34c262.png" alt="" style="max-width:50%"></p><p style="text-align: center;"></p>커비는 <a href="https://ko.minecraft.wiki/w/The_Sift">The Sift</a>에서 모험하기 위한 동반자를 구하려고 한다. <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>N</mi></math>명의 에피린처럼 생긴 녀석이 일렬로 놓여 있고, 왼쪽부터 <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mn>1</mn></math>번, <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mn>2</mn></math>번, ..., <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>N</mi></math>번까지 순서대로 번호가 매겨져 있으며, 커비는 이 중에서 진짜 에피린을 가려내고자 한다. 일렬로 놓여 있는 <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>N</mi></math>명은 각각 진짜 에피린, 마버로아, 셀레시아 중 하나이다. 진짜 에피린이 여러 명 있을 수도 있다. 진짜 에피린은 항상 "참말 모드"이고, 마버로아는 항상 "거짓말 모드"이고, 셀레시아는 각 질문마다 50% 확률로 "참말 모드"와 "거짓말 모드" 중 하나를 선택하여 대답한다. 커비는 구간 <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mo stretchy="false">[</mo><mi>i</mi><mo>,</mo><mi>j</mi><mo stretchy="false">]</mo></math>에 있는 모두에게 각각 아래와 같은 질문을 할 수 있다.<ul><li><code>? 1 i j x</code>: 당신은 <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>x</mi></math>입니까? (<math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mn>1</mn><mo>≤</mo><mi>i</mi><mo>≤</mo><mi>j</mi><mo>≤</mo><mi>N</mi></math>, <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>x</mi></math>는 <code>T</code>(에피린) 또는 <code>F</code>(마버로아))</li><li><code>? 2 i j</code>: 당신은 지금, 직전에 대답할 때와 같은 모드로 대답하고 있습니까? (<math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mn>1</mn><mo>≤</mo><mi>i</mi><mo>≤</mo><mi>j</mi><mo>≤</mo><mi>N</mi></math>, 구간 <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mo stretchy="false">[</mo><mi>i</mi><mo>,</mo><mi>j</mi><mo stretchy="false">]</mo></math>에 있는 녀석 중 하나라도 질문에 대답한 적이 없다면&nbsp;<span style="color: rgb(221, 65, 36);">틀렸습니다</span>를 받는다.)<br></li></ul>커비는 질문을 한 뒤 "예"라고 답한 녀석의 수만 알아낼 수 있다. 커비는 질문을 최대 <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mn>86</mn></math>번(<math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mn>86</mn></math>은 별의 커비 게임을 만든 HAL(ハル) 연구소를 고로아와세로 읽었을 때의 값이다.) 하여 진짜 에피린과 마버로아의 번호를 알아내려고 한다. 여러분이 커비를 도와주자!
+<h3>인터랙션</h3>
+<p>먼저 첫째 줄에 <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>N</mi></math>이 주어진다. (<math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mn>1</mn><mo>≤</mo><mi>N</mi><mo>≤</mo><mn>1000000</mn></math>)</p><p>그 뒤 여러분은 문제 설명에 나온 것과 같은 질문을 최대 <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mn>100</mn></math>번 하여 에피린과 마버로아의 번호를 알아내야 한다. 질문을 통해 에피린과 마버로아의 번호를 알아냈으면 아래와 같이 출력하고, 프로그램을 정상 종료한다. 모든 에피린과 마버로아의 위치를 알아낼 필요는 없다. <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>N</mi></math>명 중 에피린과 마버로아가 각각 적어도 <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mn>1</mn></math>명 있다는 것이 보장된다.</p><ul><li><code>! a b</code>: <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>a</mi></math>번은 에피린이고, <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>b</mi></math>번은 마버로아이다.&nbsp;(<math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mn>1</mn><mo>≤</mo><mi>a</mi><mo>,</mo><mi>b</mi><mo>≤</mo><mi>N</mi></math>)</li></ul><h3>인터랙션 예시</h3>입출력이 어떤 방식으로 이루어지는지 이해를 돕기 위해 의도적으로 줄 간격을 조절한 것으로, 실제 입출력과는 다르다. 예제는 <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mn>6</mn></math>명이 순서대로 셀레시아, 에피린, 마버로아, 마버로아,&nbsp;셀레시아,&nbsp;셀레시아인 경우이다.<div style="width: 100% !important; min-width: 600px !important; display: block !important; clear: both;">
+  <table class="vjudge_sample" style="width: 100% !important; min-width: 600px !important; table-layout: fixed !important; border-collapse: collapse !important;">
+  <thead>
+    <tr>
+      <th style="width: 50% !important; padding: 5px 10px !important; text-align: justify !important;">예제 입력 1</th>
+      <th style="width: 50% !important; padding: 5px 10px !important; text-align: justify !important;">예제 출력 1</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="padding: 12px !important; text-align: justify !important; vertical-align: top !important;">
+        <pre style="all: unset !important; display: block !important; font-family: Consolas !important; white-space: pre !important; text-align: justify !important;">6</pre><pre style="all: unset !important; display: block !important; font-family: Consolas !important; white-space: pre !important; text-align: justify !important;"><br></pre><pre style="all: unset !important; display: block !important; font-family: Consolas !important; white-space: pre !important; text-align: justify !important;">3
+
+0
+
+1</pre>
+      </td>
+      <td style="padding: 12px !important; text-align: justify !important; vertical-align: top !important;">
+        <pre style="all: unset !important; display: block !important; font-family: Consolas !important; white-space: pre !important; text-align: justify !important;"><br></pre><pre style="all: unset !important; display: block !important; font-family: Consolas !important; white-space: pre !important; text-align: justify !important;">? 1 1 6 T
+
+? 1 1 6 F
+
+? 2 2 4
+
+</pre><pre style="all: unset !important; display: block !important; font-family: Consolas !important; white-space: pre !important; text-align: justify !important;">! 2 3</pre>
+      </td>
+    </tr>
+  </tbody>
+  </table>
+</div>
+<h3>주의사항</h3>
+<p><strong>질문을 출력한 이후 반드시 표준 출력 버퍼를 flush해야 한다.</strong> 언어별로 표준 출력 버퍼를
+flush하는 방법은 다음과 같다.</p>
+<ul>
+<li>Python: <code>print(x, flush=True)</code> 또는 <code>sys.stdout.flush()</code></li>
+<li>C++: <code>std::cout &lt;&lt; x &lt;&lt; std::endl;</code> 또는 <code>std::cout.flush();</code></li>
+<li>Java: <code>System.out.flush()</code></li>
+<li>Rust: <code>io::stdout().flush().unwrap();</code></li></ul></div><div class="problem-source" style="margin-top: 24px; padding: 10px 14px; border-radius: 6px; font-size: 13px;"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 만든 사람</div><div>광주과학고등학교 · <a href="https://woojoon.today/users/3612">3612 정영록</a></div><div style="margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--border);"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 수정한 사람</div><div style="display: flex; flex-direction: column; gap: 4px;"><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"><strong>1</strong></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 12. 04. 15:52 · <a href="https://woojoon.today/users/3612" style="color: inherit;">3612 정영록</a></span></div></div></div></div><hr><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap;"><h3 style="margin: 0px; cursor: pointer; user-select: none;">▸ 전체 제출 현황</h3><span class="muted" style="font-size: 13px;">시도 <b>1</b>명 · 성공 <b>1</b>명 · 제출 <b>3</b>건 · AC <b>3</b>건</span></div></div>
+</div>
+</body>
+</html>

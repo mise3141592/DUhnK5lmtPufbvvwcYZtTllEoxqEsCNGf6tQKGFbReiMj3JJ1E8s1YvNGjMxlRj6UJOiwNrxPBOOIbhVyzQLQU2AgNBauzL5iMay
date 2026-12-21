@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="https://woojoon.today/">
+<link rel="stylesheet" href="https://woojoon.today/assets/index-8us7ZMJe.css">
+</head>
+<body>
+<div class="container">
+<div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Platinum IV" style="background: rgb(39, 226, 164);">플래티넘 4</span><h2 title="▄▄▄█▀▀▀▀██▄▄▄ ▀▀█▄▄" style="margin: 0px;">#8089번 · ▄▄▄█▀▀▀▀██▄▄▄ ▀▀█▄▄</h2></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 1초 · 메모리 제한 512MB</span></div><hr><h3>문제</h3><div class="boj-content">수직선 위에 <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>N</mi></math>개의 선분 <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mo stretchy="false">[</mo><msub><mi>a</mi><mn>1</mn></msub><mo>,</mo><msub><mi>b</mi><mn>1</mn></msub><mo stretchy="false">]</mo></math>, <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mo stretchy="false">[</mo><msub><mi>a</mi><mn>2</mn></msub><mo>,</mo><msub><mi>b</mi><mn>2</mn></msub><mo stretchy="false">]</mo></math>, <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mo>…</mo></math>, <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mo stretchy="false">[</mo><msub><mi>a</mi><mi>n</mi></msub><mo>,</mo><msub><mi>b</mi><mi>n</mi></msub><mo stretchy="false">]</mo></math>이 있다. (<math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>a</mi><mi>i</mi></msub><mo>≤</mo><msub><mi>b</mi><mi>i</mi></msub></math>) 모든 선분은 양 끝 점을 포함한다. 두 개 이상의 선분이 겹쳐 있을 수도 있다. 이때 다음 쿼리 <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>M</mi></math>개를 수행하는 프로그램을 작성하여라.<br><code style="background-color: rgba(127, 127, 127, 0.15); border-radius: 3px;">i j</code>: 구간 <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mo stretchy="false">[</mo><mi>i</mi><mo>,</mo><mi>j</mi><mo stretchy="false">]</mo></math> (<math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>i</mi><mo>≤</mo><mi>j</mi></math>)를 덮는 데 필요한 선분의 최소 개수를 출력한다. 불가능하면 <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mo>−</mo><mn>1</mn></math>을 출력한다.</div><h3>입력</h3><div class="boj-content">입력은 아래와 같이 주어진다.<pre>N
+a<sub>1</sub> b<sub>1</sub>
+a<sub>2</sub> b<sub>2</sub>
+⋮
+a<sub>n</sub> b<sub>n</sub>
+M
+Query<sub>0</sub>
+Query<sub>1</sub>
+⋮
+Query<sub>M</sub>
+</pre></div><h3>출력</h3><div class="boj-content"><div>각각의 쿼리마다 정답을 한 줄에 하나씩 출력한다.</div><h3>제한</h3><ul><li><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mn>1</mn><mo>≤</mo><mi>N</mi><mo>,</mo><mi>M</mi><mo>≤</mo><msup><mn>10</mn><mn>5</mn></msup></math><br></li><li><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mn>1</mn><mo>≤</mo><msub><mi>a</mi><mi>i</mi></msub><mo>,</mo><msub><mi>b</mi><mi>i</mi></msub><mo>,</mo><mi>i</mi><mo>,</mo><mi>j</mi><mo>≤</mo><msup><mn>10</mn><mn>9</mn></msup></math></li></ul></div><h3>서브태스크</h3><div class="boj-content"><table><thead><tr><th>번호</th><th>배점</th><th style="text-align:left">제한 조건</th></tr></thead><tbody><tr><td>1</td><td>10</td><td style="text-align:left"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mn>1</mn><mo>≤</mo><mi>N</mi><mo>,</mo><mi>M</mi><mo>≤</mo><mn>20</mn></math></td></tr><tr><td>2</td><td>15</td><td style="text-align:left"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mn>1</mn><mo>≤</mo><mi>N</mi><mo>,</mo><mi>M</mi><mo>≤</mo><mn>300</mn></math></td></tr><tr><td>3</td><td>35</td><td style="text-align:left"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mn>1</mn><mo>≤</mo><mi>N</mi><mo>,</mo><mi>M</mi><mo>≤</mo><mn>1000</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mn>1</mn><mo>≤</mo><msub><mi>a</mi><mi>i</mi></msub><mo>,</mo><msub><mi>b</mi><mi>i</mi></msub><mo>,</mo><mi>i</mi><mo>,</mo><mi>j</mi><mo>≤</mo><msup><mn>10</mn><mn>5</mn></msup></math></td></tr><tr><td>4</td><td>30</td><td style="text-align:left"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mn>1</mn><mo>≤</mo><mi>N</mi><mo>,</mo><mi>M</mi><mo>≤</mo><mn>1000</mn></math></td></tr><tr><td>5</td><td>40</td><td style="text-align:left"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mn>1</mn><mo>≤</mo><msub><mi>a</mi><mi>i</mi></msub><mo>,</mo><msub><mi>b</mi><mi>i</mi></msub><mo>,</mo><mi>i</mi><mo>,</mo><mi>j</mi><mo>≤</mo><msup><mn>10</mn><mn>6</mn></msup></math></td></tr><tr><td>6</td><td>70</td><td style="text-align:left">추가 제약 조건이 없다.</td></tr></tbody></table></div><div class="sample-section"><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">3
+1 3
+3 4
+5 6
+4
+1 3
+1 2
+1 4
+2 6</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">1
+1
+2
+-1</pre></div></div><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">1
+67 67
+2
+67 67
+67 68</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">1
+-1
+</pre></div></div></div><div class="problem-source" style="margin-top: 24px; padding: 10px 14px; border-radius: 6px; font-size: 13px;"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 만든 사람</div><div>광주과학고등학교 · <a href="https://woojoon.today/users/3612">3612 정영록</a></div><div style="margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--border);"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 수정한 사람</div><div style="display: flex; flex-direction: column; gap: 4px;"><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"><strong>1</strong></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 11. 12. 21:50 · <a href="https://woojoon.today/users/3612" style="color: inherit;">3612 정영록</a></span></div></div></div></div><hr><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap;"><h3 style="margin: 0px; cursor: pointer; user-select: none;">▸ 전체 제출 현황</h3><span class="muted" style="font-size: 13px;">시도 <b>4</b>명 · 성공 <b>2</b>명 · 제출 <b>43</b>건 · AC <b>10</b>건</span></div></div>
+</div>
+</body>
+</html>
