@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="https://woojoon.today/">
+<link rel="stylesheet" href="https://woojoon.today/assets/index-8us7ZMJe.css">
+</head>
+<body>
+<div class="container">
+<div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Bronze IV" style="background: rgb(173, 86, 0);">브론즈 4</span><h2 title="짜스의 휴식" style="margin: 0px;">#3034번 · 짜스의 휴식</h2></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 1초 · 메모리 제한 256MB</span></div><hr><h3>문제</h3><p>고양이 짜스는 <s>주인을 닮아서인지</s> 굉장히 까다로운 고양이입니다.
+식빵 굽는 것을 굉장히 좋아하는 짜스는 휴식을 취할 때면 꼭 몸을 웅크리고 식빵을 굽습니다. 앞서 언급했듯 짜스는 굉장히 까다롭기 때문에 식빵을 구울 자리를 고를 때 다음과 같은 엄격한 조건을 만족해야 합니다.</p>
+<ol>
+<li>짜스는 2 × 2 격자만큼 자리를 차지합니다.</li>
+<li>N × M 크기의 방바닥 전체 중, 자신이 차지할 구역(2 × 2)의 온도의 평균이 가장 높은 곳을 선택합니다.</li>
+<li>만약 온도의 평균이 최대가 되는 구역이 여러 군데라면, 가장 행 번호(y 좌표)가 작은 곳을 선택합니다. 행 번호도 같다면 열 번호(x 좌표)가 작은 곳을 선택합니다.</li>
+</ol>
+<p>짜스가 보다 수월하게 식빵을 구울 수 있도록, 짜스가 선택할 2 × 2 구역의 좌측 상단 꼭짓점의 좌표와 그 구역의 온도의 합을 구해주는 프로그램을 작성해 주세요! 격자의 좌측 상단 좌표는 (1, 1) 이어야 짜스가 겨우 알아듣는다고 합니다. 모두들 짜스를 도와주세요~!!!</p><h3>입력</h3><p>첫째 줄에 방바닥의 세로 크기 N과 가로 크기 M이 주어집니다. (2 이상, 100 이하)
+둘째 줄부터 N개의 줄에 걸쳐 방바닥의 각 칸별 온도 정수 T가 M개씩 공백을 두고 주어집니다. (-10 이상, 40 이하)</p><h3>출력</h3><p>첫째 줄에 짜스가 식빵을 굽기 위해 선택한 구역의 좌측 상단 좌표(행, 열)와 그 구역의 온도의 평균을 내림하여 공백을 두고 출력합니다.</p><div class="sample-section"><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">3 5
+10 20 20 10 5
+10 30 30 10 5
+5 10 10 20 20</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">1 2 25</pre></div></div></div><div class="problem-source" style="margin-top: 24px; padding: 10px 14px; border-radius: 6px; font-size: 13px;"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 만든 사람</div><div>광주과학고등학교 · <a href="https://woojoon.today/users/1607">1607 백서아</a></div><div style="margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--border);"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 수정한 사람</div><div style="display: flex; flex-direction: column; gap: 4px;"><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 05. 31. 11:11 · <a href="https://woojoon.today/users/3612" style="color: inherit;">3612 정영록</a></span></div><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 05. 28. 21:32 · <a href="https://woojoon.today/users/1112" style="color: inherit;">1112 이진헌</a></span></div><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 05. 27. 15:36 · <a href="https://woojoon.today/users/1607" style="color: inherit;">1607 백서아</a></span></div></div></div></div><hr><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap;"><h3 style="margin: 0px; cursor: pointer; user-select: none;">▸ 전체 제출 현황</h3><span class="muted" style="font-size: 13px;">시도 <b>8</b>명 · 성공 <b>8</b>명 · 제출 <b>22</b>건 · AC <b>9</b>건</span></div></div>
+</div>
+</body>
+</html>

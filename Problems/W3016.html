@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="https://woojoon.today/">
+<link rel="stylesheet" href="https://woojoon.today/assets/index-8us7ZMJe.css">
+</head>
+<body>
+<div class="container">
+<div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Diamond I" style="background: rgb(0, 180, 252);">다이아몬드 1</span><h2 title="배틀트리 (**이거 맞추면 내가 매점 쏜다! 열심히 풀어보도록.**)" style="margin: 0px;">#3016번 · 배틀트리 (**이거 맞추면 내가 매점 쏜다! 열심히 풀어보도록.**)</h2><span title="인터랙티브 — 채점 프로그램과 실시간으로 입출력을 주고받으며 푸는 문제입니다. 출력 후 반드시 flush 하세요." style="display: inline-flex; align-items: center; gap: 4px; border-radius: 4px; font-weight: 700; line-height: 1.4; white-space: nowrap; background: rgb(13, 148, 136); color: rgb(255, 255, 255); padding: 3px 9px; font-size: 12px;">인터랙티브</span></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 10초 · 메모리 제한 1024MB</span></div><hr><h3>문제</h3><div class="boj-content"><p>당신의 목표는 주어진 포켓몬 파티를 활용하여 배틀트리의 NPC를 상대로 50번의 배틀을 모두 승리(AC)하는 프로그램을 작성하는 것입니다.</p>
+<p>배틀 룰은 <b>싱글배틀</b>이며, 아래 제공된 6마리의 포켓몬 중 <b>3마리를 선택</b>하여 팀을 구성해야 합니다. 이 포켓몬들은 출제자의 7세대 및 어나더레드 파티를 기반으로 변형된 데이터입니다.</p>
+
+<h3>제한</h3>
+<ul>
+    <li>부가효과가 확률적으로 발동되는 공격 기술(예: 냉동빔의 10% 얼음 확률)이 정상 작동합니다.</li>
+    <li>풀죽음, 혼란 등 모든 상태이상과 대타출동, 방어, 앙코르, 날씨, 필드, 장판(스락 등), 트릭룸, 타입 변화 기술이 출현할 수 있습니다.</li>
+    <li>필중기가 아닌 모든 기술은 명중률에 의해 빗나갈 수 있습니다. 명중률 100인 기술과 필중기는 다릅니다.</li>
+    <li>포켓몬의 특성, 지닌물건(도구)의 효과, <b>메가진화</b>, <b>Z기술</b>이 모두 구현되어 있습니다.</li>
+    <li>단, 주어진 정보 외에 추가적인 정보에 의존하는 효과(헤롱헤롱과 같이 성별에 의존하는 기술 등)와 잠재파워는 등장하지 않습니다.</li>
+    <li>8세대 이후에 추가된 기술/특성과 다이맥스, 테라스탈 시스템은 등장하지 않습니다. 8, 9세대에서 삭제된 기술이 등장할 수 있습니다.</li>
+    <li>기술이 급소에 맞을 수도 있습니다.</li>
+    <li>상대 포켓몬은 첨부된 배틀트리 스프레드시트 풀에서 랜덤으로 결정되며, 사전에 공개되지 않습니다. 네임드 NPC는 등장하지 않습니다. (모든 상대 포켓몬은 7세대 이하임이 보장됨)</li>
+    <li>모든 포켓몬의 레벨은 <b>50</b>이며, 개체치는 <b>6V</b>로 가정합니다.</li>
+</ul>
+
+
+<h3>배틀팀 정보</h3>
+<table border="1" cellpadding="5" cellspacing="0">
+    <thead>
+        <tr bgcolor="#eeeeee">
+            <th>이름</th>
+            <th>타입</th>
+            <th>성격</th>
+            <th>노력치</th>
+            <th>지닌물건</th>
+            <th>특성 (메가진화 시)</th>
+            <th>기술 배치 (Z기술)</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><b>누리레느</b></td>
+            <td>물 / 페어리</td>
+            <td>조심</td>
+            <td>H252 C252 B4</td>
+            <td>누리레느Z</td>
+            <td>급류</td>
+            <td>물거품아리아 (바다의심포니) / 문포스 / 아쿠아제트 / 냉동빔</td>
+        </tr>
+        <tr>
+            <td><b>카푸나비나</b></td>
+            <td>에스퍼 / 페어리</td>
+            <td>조심</td>
+            <td>C252 S252 H4</td>
+            <td>구애스카프</td>
+            <td>사이코메이커</td>
+            <td>사이코키네시스 / 문포스 / 섀도볼 / 기합구슬</td>
+        </tr>
+        <tr>
+            <td><b>메타그로스</b></td>
+            <td>강철 / 에스퍼</td>
+            <td>명랑</td>
+            <td>A252 S252 H4</td>
+            <td>메타그로스나이트</td>
+            <td>클리어바디<br>(단단한발톱)</td>
+            <td>아이언헤드 / 지진 / 사념의박치기 / 냉동펀치</td>
+        </tr>
+        <tr>
+            <td><b>폴리곤2</b></td>
+            <td>노말</td>
+            <td>차분</td>
+            <td>H252 D252 B4</td>
+            <td>진화의휘석</td>
+            <td>다운로드</td>
+            <td>방전 / 냉동빔 / HP회복 / 맹독</td>
+        </tr>
+        <tr>
+            <td><b>한카리아스</b></td>
+            <td>드래곤 / 땅</td>
+            <td>명랑</td>
+            <td>A252 S252 D4</td>
+            <td>기합의띠</td>
+            <td>까칠한피부<br>(모래의힘)</td>
+            <td>역린 / 지진 / 칼춤 / 아이언헤드</td>
+        </tr>
+        <tr>
+            <td><b>윈디</b></td>
+            <td>불꽃</td>
+            <td>고집</td>
+            <td>A252 S252 H4</td>
+            <td>생명의구슬</td>
+            <td>위협</td>
+            <td>신속 / 플레어드라이브 / 와일드볼트 / 인파이트</td>
+        </tr>
+    </tbody>
+</table>
+<h3>인터랙션 규칙</h3>
+<p>배틀 프로그램과의 인터랙션은 <b>초기화 -&gt; 행동 선택 -&gt; 턴 진행</b>의 루프 과정으로 이루어집니다.</p>
+
+<h4>1. 초기화 (Initialization)</h4>
+<ul>
+    <li>프로그램 시작 시 먼저 <code>Team A B C</code> 형식을 출력하여 출전할 3마리의 포켓몬을 설정합니다.</li>
+    <li>그 후 <code>Go P</code>를 출력하여 선봉 포켓몬을 내보냅니다.</li>
+    <li>이후 시스템으로부터 <code>You sent out (선봉)</code>, <code>Foe sent out (상대 선봉)</code> 메시지가 입력되며 배틀이 시작됩니다.</li>
+</ul>
+
+<h4>2. 행동 선택 (Action Selection)</h4>
+<ul>
+    <li>현재 포켓몬들의 실제 스피드와 관계없이, 플레이어가 언제나 먼저 행동 명령을 출력해야 합니다.</li>
+    <li>행동 명령을 출력하고 나면, 상대방 NPC의 행동이 입력으로 들어옵니다. (상대의 행동은 플레이어의 이번 턴 선택에 영향을 받지 않습니다.)</li>
+</ul>
+
+<h4>3. 턴 진행 (Turn Progress)</h4>
+<ul>
+    <li>기술의 우선도가 높은 포켓몬이 먼저 행동하며, 우선도가 같으면 현재 스피드가 더 빠른 포켓몬이 먼저 공격합니다. 행동별 우선도는 포켓몬스터 본가 작품을 따릅니다.</li>
+    <li>그 후 게임 내에서 발생하는 메시지들이 줄바꿈(<code>\n</code>) 단위로 입력됩니다.</li>
+</ul></div><h3>입력</h3><div class="boj-content"><h4>기본 행동 및 상태 안내</h4>
+<ul>
+    <li><code>Use X</code> / <code>Mega</code> / <code>Change P</code> : 상대 포켓몬이 선언한 행동을 나타냅니다.</li>
+    <li><code>You cant use X</code>: 구애류 아이템이나 앙코르, 사슬묶기 등으로 인해 해당 기술 사용이 불가함을 알립니다. <code>You can use X</code> 명령어가 입력될 때까지 기술 사용 불가 효과는 유지됩니다.</li>
+    <li><code>You can use X</code>: 앙코르, 사슬묶기 등 일시적 효과가 끝나거나 구애류 아이템을 가진 포켓몬이 교체 후 다시 나올 때 기술 사용 불가 효과가 해제되었음을 알립니다.</li>
+    <li><code>You used X</code> / <code>Foe used X</code> : 플레이어 또는 상대가 실제로 기술을 사용했음을 알립니다.</li>
+    <li><code>You sent out P</code> / <code>Foe sent out P</code> : 포켓몬이 배틀 필드에 출전했음을 알립니다. 알로라 리전폼 포켓몬은 <code>나인테일A</code>와 같이 A를 붙여서 구별하고 로토무의 폼은 <code>W로토무</code>와 같이 구별합니다. H는 히트, W는 워시, S는 스핀, F는 프로스트, C는 커트로토무를 나타냅니다. 춤추새는 <code>춤추새이글</code>과 같이 폼을 구분합니다.</li>
+    <li><code>You used Mega</code> / <code>Foe used Mega</code> : 실제로 메가진화가 실행되었음을 알립니다.</li>
+    <li><code>You HP A/B, Foe HP C/D</code> : 포켓몬의 체력 변화가 있는 행동 직후의 현재 체력 상황을 표시합니다. (현재 체력이 0이 되어도 표시됩니다.)</li>
+    <li><code>Turn end</code> : 초기화 과정 또는 턴 진행 과정이 끝났음을 의미합니다. 이 메시지를 받으면 즉시 행동 선택 단계로 돌아가서 자신의 행동을 출력해야 합니다. 턴이 끝났을 때 승패가 결정되었다면 입력되지 않습니다.</li>
+</ul>
+
+<h4>판정 및 결과 관련</h4>
+<ul>
+    <li><code>Missed</code> : 기술이 명중률 혹은 회피율에 의해 빗나갔을 때 입력됩니다.</li>
+    <li><code>Failed</code> : 기술의 사용 조건이 맞지 않거나, 상태이상(몸저림, 잠듦 등)에 의해 기술이 실패했을 때 입력됩니다. (※ 타입 상성에 의해 기술이 무효화된 경우에는 입력되지 않습니다.)</li>
+    <li><code>Your pokemon fainted</code> : 아군 포켓몬이 기절했습니다. <b>이 메시지를 받으면 즉시 <code>Go P</code> 명령을 출력하여 다음 포켓몬을 내보내야 합니다.</b> 대기 포켓몬이 없다면 곧바로 <code>Defeat</code>가 입력됩니다.</li>
+    <li><code>Foes pokemon fainted</code> : 상대 포켓몬이 기절했습니다. 상대의 남은 포켓몬이 있다면 즉시 <code>Foe sent out P</code>가 연속해서 입력되며, 없다면 <code>Victory</code>가 입력됩니다.</li>
+    <li><code>Victory</code> : 플레이어가 해당 배틀에서 승리했습니다. <b>이 메시지를 받으면 프로그램을 즉시 안전하게 종료(return 0)해야 합니다.</b> 그렇지 않으면 런타임 에러가 발생합니다.</li>
+    <li><code>Defeat</code> : 플레이어가 패배했습니다. <b>이 메시지를 받으면 프로그램을 즉시 종료해야 합니다.</b></li>
+    <li><code>Error</code> : 잘못된 명령을 출력했을 때 전달됩니다. (예: 기절한 포켓몬에게 교체 명령을 내린 경우 등) <b>이 메시지를 받으면 프로그램을 즉시 종료해야 합니다.</b></li>
+</ul>
+
+<h4>랭크 업/다운 및 상태이상</h4>
+<ul>
+    <li><code>Your/Foes pokemon rank [능력] [랭크]</code> : 포켓몬의 능력치 랭크가 변화합니다. 랭크 변화에 따른 능력의 실수치 변화는 포켓몬스터 본가 작품을 따릅니다.
+        <ul>
+            <li><b>능력 종류:</b> A(공격), B(방어), C(특공), D(특방), S(스피드), 명(명중률), 회(회피율), 급(급소율)</li>
+            <li><b>랭크 변화폭 범위:</b> -6 부터 +12 까지의 정수 (상승 시에도 '+' 부호가 그대로 표기됩니다. 예: <code>A +2</code>)</li>
+        </ul>
+    </li>
+    <li><code>Your/Foes pokemon status [상태이상]</code> : 포켓몬이 상태이상에 걸립니다. 상태이상의 효과와 중첩 여부는 포켓몬스터 본가 작품을 따릅니다.
+        <ul>
+            <li><b>상태이상 종류:</b> PSN(독), TOX(맹독), PAR(마비), BRN(화상), SLP(잠듦), FRZ(얼음), CNF(혼란), FLI(풀죽음), BND(조이기)</li>
+        </ul>
+    </li>
+    <li><code>Your/Foes pokemon damaged by status [상태이상]</code> : 상태이상에 의해 턴 종료 시 데미지를 입었음을 나타냅니다.</li>
+    <li><code>Your/Foes pokemon heal [상태이상]</code> : 포켓몬의 해당 상태이상이 치유됩니다.</li>
+</ul>
+
+<h4>필드 및 환경 변화</h4>
+<ul>
+    <li><code>Environment [환경] start / end</code> : 날씨, 필드, 특수 룸 효과가 시작되거나 종료됩니다. 날씨, 필드, 룸의 중첩 여부는 포켓몬스터 본가 작품을 따릅니다.
+        <ul>
+            <li><b>환경 종류:</b> sunny(쾌청), rain(비), sandstorm(모래바람), hail(싸라기눈), ET(일렉트릭필드), GT(그래스필드), MT(미스트필드), PT(사이코필드), MR(매직룸), WR(원더룸), GR(중력), TR(트릭룸)</li>
+        </ul>
+    </li>
+    <li><code>Your/Foes pokemon damaged by environment[환경]</code> : 싸라기눈이나 모래바람 등 환경 요소에 의해 턴 종료 시 데미지를 입었음을 나타냅니다.</li>
+</ul></div><h3>출력</h3><div class="boj-content"><ul>
+    <li><code>Team A B C</code> : 6마리 중 배틀에 참여할 3마리의 포켓몬을 골라 팀을 구성합니다.</li>
+    <li><code>Go P</code> : 선두 포켓몬을 내보내거나, 아군 포켓몬이 기절했을 때 다음 포켓몬을 교체 출전시킬 때 사용합니다.</li>
+    <li><code>Use X</code> : 현재 나와 있는 포켓몬이 X 기술을 사용합니다. Z기술도 이와 같은 명령어를 사용하지만 배틀 중 1번만 사용할 수 있습니다. (구애시리즈, 앙코르, 역린의 기술 고정 효과 등으로 사용할 수 없는 기술을 지정하면 <b>WA</b> 처리됩니다.)</li>
+    <li><code>Change P</code> : 현재 포켓몬을 팀 내의 다른 포켓몬 P와 교체합니다. (P가 이미 기절했거나 현재 배틀 중인 포켓몬이면 <b>WA</b> 처리됩니다.)</li>
+    <li><code>Mega</code> : 현재 포켓몬을 메가진화시킵니다. 메가진화가 가능한 포켓몬이 메가스톤을 들고 있어야 하며, 불가능할 경우 <b>WA</b> 처리됩니다. <b>※ 중요:</b> 이 명령을 출력한 직후, 같은 턴에 행동할 기술 명령(<code>Use X</code> 등)을 <b>한 번 더 연속해서 출력</b>해야 합니다.</li>
+</ul>
+<p><b>※ 중요:</b> 모든 명령을 출력한 후에는 반드시 출력 버퍼를 flush해야 합니다.</p>
+<ul>
+    <li>Python: <code>print(x, flush=True)</code></li>
+    <li>C++: <code>std::cout &lt;&lt; x &lt;&lt; std::endl;</code> (endl이 자동으로 버퍼를 flush합니다.)</li>
+</ul>
+<h3>인터랙션 예시</h3>
+<p>※ 플레이어의 <b>출력 명령은 파란색(<font color="#0066cc">■</font>)</b>, 시스템의 <b>입력 정보는 빨간색(<font color="#cc0033">■</font>)</b>으로 구분되어 있습니다.</p>
+
+<pre style="font-size: 14px;"><font color="#0066cc"><b>[출력]</b> Team 메타그로스 폴리곤2 한카리아스</font>
+<font color="#0066cc"><b>[출력]</b> Go 메타그로스</font>
+<font color="#cc0033"><b>[입력]</b> You sent out 메타그로스</font>
+<font color="#cc0033"><b>[입력]</b> Foe sent out 페로코체</font>
+<font color="#cc0033"><b>[입력]</b> Turn end</font>
+
+<font color="#0066cc"><b>[출력]</b> Mega</font>
+<font color="#0066cc"><b>[출력]</b> Use 사념의박치기</font>
+<font color="#cc0033"><b>[입력]</b> Use 무릎차기</font>
+
+<font color="#cc0033"><b>[입력]</b> You used Mega</font>
+<font color="#cc0033"><b>[입력]</b> Foe used 무릎차기</font>
+<font color="#cc0033"><b>[입력]</b> You HP 49/100, Foe HP 67/67</font>
+<font color="#cc0033"><b>[입력]</b> You used 사념의박치기</font>
+<font color="#cc0033"><b>[입력]</b> You HP 49/100, Foe HP 0/67</font>
+<font color="#cc0033"><b>[입력]</b> Foes pokemon fainted</font>
+<font color="#cc0033"><b>[입력]</b> Foe sent out 팬텀</font>
+<font color="#cc0033"><b>[입력]</b> Turn end</font>
+
+<font color="#0066cc"><b>[출력]</b> Change 폴리곤2</font>
+<font color="#cc0033"><b>[입력]</b> Mega</font>
+<font color="#cc0033"><b>[입력]</b> Use 섀도볼</font>
+
+<font color="#cc0033"><b>[입력]</b> You sent out 폴리곤2</font>
+<font color="#cc0033"><b>[입력]</b> Foe used Mega</font>
+<font color="#cc0033"><b>[입력]</b> Foe used 섀도볼</font>
+<font color="#cc0033"><b>[입력]</b> You HP 89/89, Foe HP 69/69</font>
+<font color="#cc0033"><b>[입력]</b> Turn end</font>
+
+<font color="#0066cc"><b>[출력]</b> Use 냉동빔</font>
+<font color="#cc0033"><b>[입력]</b> Use 기합구슬</font>
+
+<font color="#cc0033"><b>[입력]</b> Foe used 기합구슬</font>
+<font color="#cc0033"><b>[입력]</b> Missed</font>
+<font color="#cc0033"><b>[입력]</b> You HP 89/89, Foe HP 69/69</font>
+<font color="#cc0033"><b>[입력]</b> You used 냉동빔</font>
+<font color="#cc0033"><b>[입력]</b> You HP 89/89, Foe HP 49/69</font>
+<font color="#cc0033"><b>[입력]</b> Turn end</font>
+
+<font color="#0066cc"><b>[출력]</b> Use 냉동빔</font>
+<font color="#cc0033"><b>[입력]</b> Use 기합구슬</font>
+
+<font color="#cc0033"><b>[입력]</b> Foe used 기합구슬</font>
+<font color="#cc0033"><b>[입력]</b> You HP 20/89, Foe HP 38/69</font>
+<font color="#cc0033"><b>[입력]</b> You used 냉동빔</font>
+<font color="#cc0033"><b>[입력]</b> You HP 89/89, Foe HP 29/69</font>
+<font color="#cc0033"><b>[입력]</b> Foes pokemon status FRZ</font>
+<font color="#cc0033"><b>[입력]</b> Turn end</font>
+
+<font color="#0066cc"><b>[출력]</b> Use 냉동빔</font>
+<font color="#cc0033"><b>[입력]</b> Use 오물폭탄</font>
+
+<font color="#cc0033"><b>[입력]</b> Foe used 오물폭탄</font>
+<font color="#cc0033"><b>[입력]</b> Failed</font>
+<font color="#cc0033"><b>[입력]</b> You used 냉동빔</font>
+<font color="#cc0033"><b>[입력]</b> You HP 89/89, Foe HP 9/69</font>
+<font color="#cc0033"><b>[입력]</b> Turn end</font>
+
+<font color="#0066cc"><b>[출력]</b> Use HP회복</font>
+<font color="#cc0033"><b>[입력]</b> Use 기합구슬</font>
+
+<font color="#cc0033"><b>[입력]</b> Foes pokemon heal FRZ</font>
+<font color="#cc0033"><b>[입력]</b> Foe used 기합구슬</font>
+<font color="#cc0033"><b>[입력]</b> You HP 2/89, Foe HP 9/69</font>
+<font color="#cc0033"><b>[입력]</b> Your pokemon rank D -1</font>
+<font color="#cc0033"><b>[입력]</b> You used HP회복</font>
+<font color="#cc0033"><b>[입력]</b> You HP 46/89, Foe HP 9/69</font>
+<font color="#cc0033"><b>[입력]</b> Turn end</font>
+
+<font color="#0066cc"><b>[출력]</b> Use 냉동빔</font>
+<font color="#cc0033"><b>[입력]</b> Use 기합구슬</font>
+
+<font color="#cc0033"><b>[입력]</b> Foe used 기합구슬</font>
+<font color="#cc0033"><b>[입력]</b> You HP 0/89, Foe HP 9/69</font>
+<font color="#cc0033"><b>[입력]</b> Your pokemon fainted</font>
+<font color="#0066cc"><b>[출력]</b> Go 한카리아스</font>
+<font color="#cc0033"><b>[입력]</b> You sent out 한카리아스</font>
+<font color="#cc0033"><b>[입력]</b> Turn end</font>
+
+<font color="#0066cc"><b>[출력]</b> Use 칼춤</font>
+<font color="#cc0033"><b>[입력]</b> Change 눈설왕</font>
+
+<font color="#cc0033"><b>[입력]</b> Foe sent out 눈설왕</font>
+<font color="#cc0033"><b>[입력]</b> Environment hail start</font>
+<font color="#cc0033"><b>[입력]</b> You used 칼춤</font>
+<font color="#cc0033"><b>[입력]</b> Your pokemon rank A +2</font>
+<font color="#cc0033"><b>[입력]</b> Your pokemon damaged by environment hail</font>
+<font color="#cc0033"><b>[입력]</b> You HP 91/97, Foe HP 88/88</font>
+<font color="#cc0033"><b>[입력]</b> Turn end</font>
+
+... (배틀 지속) ...
+
+<font color="#cc0033"><b>[입력]</b> Environment hail end</font>
+<font color="#cc0033"><b>[입력]</b> Turn end</font>
+
+<font color="#0066cc"><b>[출력]</b> Use 아이언헤드</font>
+<font color="#cc0033"><b>[입력]</b> Use 눈보라</font>
+
+<font color="#cc0033"><b>[입력]</b> You used 아이언헤드</font>
+<font color="#cc0033"><b>[입력]</b> You HP 30/97, Foe HP 0/88</font>
+<font color="#cc0033"><b>[입력]</b> Foes pokemon fainted</font>
+<font color="#cc0033"><b>[입력]</b> Victory</font>
+<i>(프로그램 정상 종료)</i>
+</pre>
+<h3>첨부파일</h3>
+<ul>
+<li><a href="https://drive.google.com/file/d/11lJcHQ35O0kYPY0STM3_3ad-SxgES0GD/view?usp=sharing">NPC가 사용하는 포켓몬 리스트</a></li>
+<li><a href="https://drive.google.com/file/d/10Sv68Yet_gf3T3H_sKFksxU_bg05ZDIM/view?usp=drive_link">포켓몬의 타입과 종족값</a></li>
+<li><a href="https://namu.wiki/w/%ED%8F%AC%EC%BC%93%EB%AA%AC%EC%8A%A4%ED%84%B0/%ED%83%80%EC%9E%85#s-5.3">타입의 상성</a></li>
+</ul></div><div class="problem-source" style="margin-top: 24px; padding: 10px 14px; border-radius: 6px; font-size: 13px;"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 만든 사람</div><div>광주과학고등학교 · <a href="https://woojoon.today/users/3612">3612 정영록</a></div><div style="margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--border);"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 수정한 사람</div><div style="display: flex; flex-direction: column; gap: 4px;"><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"><strong>`</strong></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 11. 03. 22:01 · <a href="https://woojoon.today/users/3612" style="color: inherit;">3612 정영록</a></span></div></div></div></div><hr><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap;"><h3 style="margin: 0px; cursor: pointer; user-select: none;">▸ 전체 제출 현황</h3><span class="muted" style="font-size: 13px;">시도 <b>8</b>명 · 성공 <b>4</b>명 · 제출 <b>508</b>건 · AC <b>7</b>건</span></div></div>
+</div>
+</body>
+</html>

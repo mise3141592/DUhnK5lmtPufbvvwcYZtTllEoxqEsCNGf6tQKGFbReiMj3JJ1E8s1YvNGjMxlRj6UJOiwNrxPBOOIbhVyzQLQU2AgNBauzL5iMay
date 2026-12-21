@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="https://woojoon.today/">
+<link rel="stylesheet" href="https://woojoon.today/assets/index-8us7ZMJe.css">
+</head>
+<body>
+<div class="container">
+<div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Platinum III" style="background: rgb(39, 226, 164);">플래티넘 3</span><h2 title="돌아온 떡파이어" style="margin: 0px;">15718번 · 돌아온 떡파이어</h2></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 1초 · 메모리 제한 512MB</span></div><hr><h3>문제</h3><p>떡파이어는 매일 떡국을 먹으며 살아가는 특이한 존재이다.</p>
+<p>떡파이어는 떡국을 한 그릇 먹을 때마다 나이를 1살 먹는다. 하루에 먹을 수 있는 떡국의 양에는 제한이 없지만, 하루라도 떡국을 먹지 않으면 그날 생을 마감한다.</p>
+<p>어떤 떡파이어가 <strong>0세</strong>에서 시작하여, 정확히 <strong>M번째 날</strong>에 <strong>N세</strong>로 생을 마감했다고 하자.</p>
+<p>이때 떡파이어가 생을 마감하기 전까지 나이를 먹는 과정이 몇 가지인지 구하여라.</p>
+<p>단, 경우의 수가 매우 커질 수 있으므로, 정답을 <strong>100007</strong>로 나눈 나머지를 출력해야 한다.</p>
+<h3>제한 조건</h3>
+<ul>
+  <li><strong>1 ≤ T ≤ 1000</strong></li>
+  <li><strong>0 ≤ N ≤ 10<sup>9</sup></strong></li>
+  <li><strong>1 ≤ M ≤ 10<sup>9</sup></strong></li>
+</ul>
+<h3>힌트</h3>
+<p><strong>M번째 날</strong>에 생을 마감한다는 것은, 첫째 날부터 <strong>M-1번째 날</strong>까지는 매일 떡국을 1그릇 이상 먹고, <strong>M번째 날</strong>에는 떡국을 먹지 못했다는 뜻이다.</p>
+<p>따라서 이 문제는 <strong>N</strong>을 <strong>M-1</strong>개의 양의 정수의 합으로 나타내는 경우의 수를 구하는 문제로 바꿀 수 있다.</p>
+<p>일반적인 경우 답은 <strong>C(N-1, M-2)</strong>와 관련이 있다.</p>
+<p>하지만 <strong>N</strong>과 <strong>M</strong>이 매우 크고, 나누는 수 <strong>100007</strong>은 소수가 아니므로 주의해야 한다.</p><h3>입력</h3><p>첫 번째 줄에 테스트 케이스의 수 <strong>T</strong>가 주어진다.</p>
+<p>다음 <strong>T</strong>개의 줄에는 각각 두 정수 <strong>N</strong>, <strong>M</strong>이 공백으로 구분되어 주어진다.</p><h3>출력</h3><p>각 테스트 케이스마다 떡파이어가 나이를 먹는 과정의 경우의 수를 <strong>100007</strong>로 나눈 나머지를 한 줄에 하나씩 출력한다.</p><div class="sample-section"><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">1
+5 3
+</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">4
+</pre></div></div></div><div class="problem-source" style="margin-top: 24px; padding: 10px 14px; border-radius: 6px; font-size: 13px;"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 만든 사람</div><div>백준 온라인 저지 · <a href="https://www.acmicpc.net/problem/15718" target="_blank" rel="noreferrer">15718번 문제</a></div><div style="margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--border);"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 수정한 사람</div><div style="display: flex; flex-direction: column; gap: 4px;"><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 05. 30. 10:26 · <a href="https://woojoon.today/users/3612" style="color: inherit;">3612 정영록</a></span></div><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 05. 30. 10:23 · <a href="https://woojoon.today/users/1306" style="color: inherit;">1306 류시우</a></span></div></div></div></div><hr><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap;"><h3 style="margin: 0px; cursor: pointer; user-select: none;">▸ 전체 제출 현황</h3><span class="muted" style="font-size: 13px;">시도 <b>3</b>명 · 성공 <b>3</b>명 · 제출 <b>7</b>건 · AC <b>3</b>건</span></div></div>
+</div>
+</body>
+</html>

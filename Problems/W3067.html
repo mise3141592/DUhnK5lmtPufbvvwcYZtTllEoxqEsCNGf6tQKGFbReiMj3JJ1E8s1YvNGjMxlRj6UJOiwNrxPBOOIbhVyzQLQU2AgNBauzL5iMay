@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="https://woojoon.today/">
+<link rel="stylesheet" href="https://woojoon.today/assets/index-8us7ZMJe.css">
+</head>
+<body>
+<div class="container">
+<div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Silver II" style="background: rgb(67, 95, 122);">실버 2</span><h2 title="자리 배치" style="margin: 0px;">#3067번 · 자리 배치</h2></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 1초 · 메모리 제한 256MB</span></div><hr><h3>문제</h3><p>새 학기를 맞아 초등학교 6학년 1반 담임선생님인 민지는 매일 기가 빨립니다. 예측 불허인 교실의 말썽꾸러기들이 모여 앉기만 하면 상상을 초월하는 사고를 치기 때문입니다. 결국 민지 선생님은 특단의 조치를 취하기로 했습니다. 바로 학습 효과 극대화를 위한 고정 좌석제입니다.</p>
+<p>민지 선생님은 교실의 책상을 총 n개의 의자가 들어가는 직사각형 형태로 배치하려고 합니다. 이때 교실 공간을 효율적으로 쓰기 위해 가로의 길이(W)와 세로의 길이(H)의 차이가 최소가 되도록 직사각형 모양을 결정합니다.
+만약 최소 차이를 만족하는 직사각형의 형태가 여러 개라면, 선생님은 그 중 어떤 모양으로 교실을 배치할지 아직 결정하지 못했습니다. (예를 들어 n=6이라면 차이가 1로 최소인 배치는 가로 3, 세로 2/가로 2,세로 3 두 가지가 존재합니다.)</p>
+<p>선생님은 평소 같이 붙여놓으면 싸우거나 떠드는 문제아 몇 명을 찍어두고, 그들에게는 교실의 특정 자리(행, 열)를 지정해 주었습니다. 다행히 선생님이 지정한 고정 자리는 서로 겹치지 않습니다.</p>
+<p>이때, 선택한 직사각형의 크기보다 크거나 범위(행 또는 열)를 벗어나는 자리를 배정받은 문제아가 단 한 명이라도 있다면, 그 직사각형 모양으로는 교실을 배치할 수 없으므로 배치 가능한 경우의 수는 0이 됩니다.</p>
+<p>좌측 상단이 (1,1)이며 오른쪽으로 한칸 옆이 (1,2), 한 칸 아래가 (2,1)입니다.</p>
+<p>나머지 일반 학생들은 고정 자리를 제외하고 남은 빈자리에 자유롭게 앉을 수 있습니다. 선생님이 조건을 만족하는 직사각형 모양 중 하나를 고르고, 그 교실 배치에 맞춰 모든 학생을 앉힐 수 있는 경우의 수의 총합을 구하시오.</p><h3>입력</h3><p>첫째 줄에 학급 인원의 총수 n이 주어집니다.
+이후 n개의 줄에 거쳐 학생 이름과 선생님이 지정한 좌석 번호가 공백으로 구분되어 부여됩니다.
+고정 자리가 있는 경우 : (학생 이름) (행 번호) (열 번호)
+고정 자리가 없는 경우 : (학생 이름)</p>
+<p>학생의 이름은 공백이 없는 알파벳 대소문자 또는 한글 문자열이며, 길이는 10을 넘지 않습니다.
+선생님이 지정한 고정 자리는 절대 중복되어 입력되지 않으며, 행 번호와 열 번호는 1 이상 30 이하의 자연수입니다.</p><h3>출력</h3><p>가능한 모든 교실 모양에 대해, 학생들을 올바르게 배치할 수 있는 경우의 수를 모두 더한 값을 10^9+7로 나눈 나머지를 출력합니다. 만약 어떤 모양의 직사각형에서도 문제아들의 고정 자리를 모두 포함할 수 없다면 0을 출력합니다.</p><div class="sample-section"><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">6
+짱구 3 1
+맹구
+유리
+철수
+훈이
+흰둥이</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">120</pre></div></div><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">8
+코난 4 1
+키드 1 2
+미란
+보라
+장미
+아름
+뭉치
+세모</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">720</pre></div></div></div><div class="problem-source" style="margin-top: 24px; padding: 10px 14px; border-radius: 6px; font-size: 13px;"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 만든 사람</div><div>광주과학고등학교 · <a href="https://woojoon.today/users/1607">1607 백서아</a></div><div style="margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--border);"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 수정한 사람</div><div style="display: flex; flex-direction: column; gap: 4px;"><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 05. 31. 18:00 · <a href="https://woojoon.today/users/1607" style="color: inherit;">1607 백서아</a></span></div></div></div></div><hr><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap;"><h3 style="margin: 0px; cursor: pointer; user-select: none;">▸ 전체 제출 현황</h3><span class="muted" style="font-size: 13px;">시도 <b>3</b>명 · 성공 <b>3</b>명 · 제출 <b>3</b>건 · AC <b>3</b>건</span></div></div>
+</div>
+</body>
+</html>

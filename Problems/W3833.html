@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="https://woojoon.today/">
+<link rel="stylesheet" href="https://woojoon.today/assets/index-8us7ZMJe.css">
+</head>
+<body>
+<div class="container">
+<div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Diamond III" style="background: rgb(0, 180, 252);">다이아몬드 3</span><h2 title="영록이의 수학교실 6교시" style="margin: 0px;">Math_6 · 영록이의 수학교실 6교시</h2><span title="스페셜저지 — 정답이 여러 개일 수 있는 문제입니다. 출력이 조건을 만족하면 정답으로 인정됩니다." style="display: inline-flex; align-items: center; gap: 4px; border-radius: 4px; font-weight: 700; line-height: 1.4; white-space: nowrap; background: rgb(124, 58, 237); color: rgb(255, 255, 255); padding: 3px 9px; font-size: 12px;">스페셜저지</span></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 2초 · 메모리 제한 256MB</span></div><hr><h3>문제</h3><div class="boj-content">이번 시간에는 그 유명한 물통 문제를 풀어 볼 거다. 계산기가 있으니 이 정도 문제는 풀 수 있겠지?
+<blockquote>
+a<sub>1</sub>,a<sub>2</sub>,...,a<sub>n</sub> 사이즈의 물통이 있다. 이들을 통해 정확히 mL의 물을 얻어야 할 때 어떻게 해야 할까?
+</blockquote>
+미세미세: 이건 계산기로 푸는 게 아닌 거 같은데요?<div>미니미니: 맞아요. 계산기에 이런 문제 풀어주는 기능은 없어요.<br><div><b><big>"알아." </big></b></div></div></div><h3>입력</h3><div class="boj-content">첫째 줄에 물통의 개수 n과 요구되는 물의 양 m이 주어진다. (0&nbsp;≤ n ≤ 100000, 1 ≤ m ≤ max(a<sub>i</sub>))<div>둘째 줄에&nbsp;<span style="color: var(--text);">a</span><sub style="color: var(--text);">1</sub><span style="color: var(--text);">,a</span><sub style="color: var(--text);">2</sub><span style="color: var(--text);">,...,a</span><sub style="color: var(--text);">n</sub>이 주어진다. (1<span style="color: var(--text);">&nbsp;≤&nbsp;</span><span style="color: var(--text);">a</span><sub style="color: var(--text);">i</sub><span style="color: var(--text);">&nbsp;≤ 100000</span><span style="color: var(--text);">)</span></div></div><h3>출력</h3><div class="boj-content">만약에 정확히 mL의 물을 얻는 것이 가능하면 그 방법을 아래와 같은 형식으로 아무거나 출력한다. 불가능하면 -1을 첫 번째 줄에 출력한다.<div><code style="background:rgba(127,127,127,0.15);padding:1px 5px;border-radius:3px">Fill i</code>: i번째 물통을 가득 채운다.<br></div><div><code style="background-color: rgba(127, 127, 127, 0.15); border-radius: 3px;">Pour i j</code>: i번째 물통에 있는 물을 <span style="font-weight: bold;">j번째 물통이 가득 찰 때까지 또는 i번째 물통이 완전히 빌 때까지 </span>붓는다.</div><div><code style="background-color: rgba(127, 127, 127, 0.15); border-radius: 3px;">Empty i</code>: i번째 물통을 비운다.</div><div><code style="background-color: rgba(127, 127, 127, 0.15); border-radius: 3px;">Get i</code>: i번째 물통에 정확히 mL만큼 물을 담았음을 알린다. 반드시 이 줄로 끝나야 하며 i번째 물통에 담긴 물의 양이 mL가 아니라면 WA를 받는다.&nbsp;</div></div><div class="sample-section"><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">2 4
+3 5</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">Fill 2
+Pour 2 1
+Empty 1
+Pour 2 1
+Fill 2
+Pour 2 1
+Get 2</pre></div></div><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">4 37
+10 20 30 40</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">-1</pre></div></div></div><div class="problem-source" style="margin-top: 24px; padding: 10px 14px; border-radius: 6px; font-size: 13px;"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 만든 사람</div><div>광주과학고등학교 · <a href="https://woojoon.today/users/3612">3612 정영록</a></div><div style="margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--border);"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 수정한 사람</div><div style="display: flex; flex-direction: column; gap: 4px;"><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"><strong>1</strong></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 11. 10. 22:37 · <a href="https://woojoon.today/users/3612" style="color: inherit;">3612 정영록</a></span></div></div></div></div><hr><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap;"><h3 style="margin: 0px; cursor: pointer; user-select: none;">▸ 전체 제출 현황</h3><span class="muted" style="font-size: 13px;">시도 <b>1</b>명 · 성공 <b>1</b>명 · 제출 <b>15</b>건 · AC <b>7</b>건</span></div></div>
+</div>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="https://woojoon.today/">
+<link rel="stylesheet" href="https://woojoon.today/assets/index-8us7ZMJe.css">
+</head>
+<body>
+<div class="container">
+<div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Diamond II" style="background: rgb(0, 180, 252);">다이아몬드 2</span><h2 title="Pointercrate (Realistic)" style="margin: 0px;">#3084번 · Pointercrate (Realistic)</h2><span title="스페셜저지 — 정답이 여러 개일 수 있는 문제입니다. 출력이 조건을 만족하면 정답으로 인정됩니다." style="display: inline-flex; align-items: center; gap: 4px; border-radius: 4px; font-weight: 700; line-height: 1.4; white-space: nowrap; background: rgb(124, 58, 237); color: rgb(255, 255, 255); padding: 3px 9px; font-size: 12px;">스페셜저지</span></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 600초 · 메모리 제한 4000MB</span></div><hr><h3>문제</h3><div class="boj-content"><img src="https://woojoon.today/static/images/upload_efc67b38a2a2afe4249e.png" alt="" style="max-width:100%"><img src="https://i.namu.wiki/i/drBBGH_XJsIKqdMHl3ik0Kz_7LnhE690GVLsJ8Wr-OFA6aYAMsWu5MJY_hGGzVCpZwvkmAycF35Cqvjp7QmQvc29G9yYKhG1jAoQ1OvvC_3ttBgW9RzJ8OgJX5INZ1bRvc6ZJsxnwrgss_E-LD6GBQ.png" alt="" style="max-width:100%"><br>
+<a href="https://namu.wiki/w/%EC%82%AC%EC%9A%A9%EC%9E%90:misemise#s-1.5">스몰스몰</a>은 Pointercrate의 Top N 리스트에 포함된 익스트림 데몬들을 클리어할 수 있을 정도의 실력을 갖게 되었다. 리스트에는 N개의 익스트림 데몬이 있으며, 각 익스트림 데몬 i는
+
+포럼 점수 P<sub>i</sub>와 8개의 모드 난이도 (D<sub>i1</sub>,D<sub>i2</sub>,…,D<sub>i8</sub>)를 가진다. 8개의 모드는 순서대로 큐브, 비행, 볼, UFO, 웨이브, 로봇, 거미, 스윙에 대응한다. 스몰스몰의 현재 실력 또한 (S<sub>1</sub>,S<sub>2</sub>,...,S<sub>8</sub>)로 표현한다. 모든 실력 값은 항상 양의 정수이다.<br>
+각 모드의 난이도가 높을수록 포럼 점수가 높다는 보장은 없다. 스몰스몰은 Zoink처럼 top1을 깨기보다는 자신의 실력에 맞는 맵을 깨면서 자신의 포럼 점수를 극대화하고 싶다. 같은 익데를 두 번 이상 깨면 포럼 점수가 올라가지 않기 때문에 같은 익데는 두 번 다시 깨지 않기로 했다. 하지만 스몰스몰은 곧 시험이 다가오기 때문에 총합 A어템까지만 쓸 수 있다.<br>
+스몰스몰의 현재 실력이 (S<sub>1</sub>,S<sub>2</sub>,...,S<sub>8</sub>)일 때 i번 익데를 클리어하는 데 필요한 어템 수는 max<sub>1≤j≤8</sub>⌈D<sub>ij</sub>*100000/S<sub>j</sub>⌉이다.<br>
+스몰스몰이 i번째 익데를 클리어했다면 스몰스몰의 j(1≤j≤8)번 모드 실력은 각각 D<sub>ij</sub>만큼 상승한다.<br>
+스몰스몰의 포럼 점수는 그가 깬 모든 익데의 포럼 점수의 합으로 정의하자. 이때 총 사용 어템 수가 A 이하가 되도록 익스트림 데몬들을 선택하고 클리어 순서를 효율적으로 정하여 스몰스몰이 얻게 되는 포럼 점수를 최대화할 수 있도록 도와주자.</div><h3>입력</h3><div class="boj-content">첫째 줄에 스몰스몰이 가장 좋아하는 익스트림 데몬의 id가 주어진다. 이 값은 무시해도 좋다.<br>
+첫째 줄에 N과 A가 주어진다. (1 ≤ N ≤ <b>150</b>, 1 ≤ A ≤ 10<sup>9</sup>)<br>
+두 번째 줄에 스몰스몰의 처음 실력 S<sub>01</sub>,S<sub>02</sub>,...,S<sub>08</sub>이 주어진다. (1 ≤ S<sub>0i</sub> ≤ 10<sup>9</sup>)<br>
+세 번째 줄부터 익데의 정보 P<sub>i</sub>,D<sub>i1</sub>,D<sub>i2</sub>,…,D<sub>i8</sub>이 주어진다. (1 ≤ P<sub>i</sub> ≤ 10<sup>9</sup>, 0 ≤ D<sub>ij</sub> ≤ 2*10<sup>9</sup>)<br>
+주어지는 모든 수는 음이 아닌 정수이다.</div><h3>출력</h3><div class="boj-content">첫째 줄에 스몰스몰이 A어템 이하만 사용하여 최대 포럼 점수를 얻을 때 깨야 하는 익스트림 데몬의 개수를 출력한다.
+<br>둘째 줄에 그때 스몰스몰이 깨야 하는 익스트림 데몬이 있으면 그 번호를 순서대로 출력한다. (1-base)<br>스몰스몰이 출력된 순서대로 익데를 깼을 때 출제자가 의도한 점수의 92% 이상을 얻었다면 정답으로 인정한다.<br><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRRMcn7rrzj4usj77SWjlMfnDnTuK-VvFCxg&amp;s" alt="" style="max-width:100%"></div><div class="sample-section"><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">1
+2 100000
+100 100 100 100 100 100 100 1
+999 8 7 6 5 4 3 2 1
+10 67 67 67 67 67 67 67 0</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">1
+1</pre></div></div><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">2
+4 337663
+43 175 279 224 152 170 374 226
+644 219 80 228 260 207 166 295 129
+456 256 286 76 8 128 287 281 271
+738 78 103 100 252 198 157 266 288
+656 186 193 115 236 60 189 12 129
+</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">2
+3 4</pre></div></div><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 3</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">3
+1 100
+44 179 77 441 187 12 322 442
+618 99 269 151 122 226 172 52 245
+</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 3</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">0</pre></div></div></div><div class="problem-source" style="margin-top: 24px; padding: 10px 14px; border-radius: 6px; font-size: 13px;"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 만든 사람</div><div>광주과학고등학교 · <a href="https://woojoon.today/users/3612">3612 정영록</a></div><div style="margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--border);"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 수정한 사람</div><div style="display: flex; flex-direction: column; gap: 4px;"><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"><strong>`</strong></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 12. 04. 15:08 · <a href="https://woojoon.today/users/3612" style="color: inherit;">3612 정영록</a></span></div></div></div></div><hr><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap;"><h3 style="margin: 0px; cursor: pointer; user-select: none;">▸ 전체 제출 현황</h3><span class="muted" style="font-size: 13px;">시도 <b>1</b>명 · 성공 <b>1</b>명 · 제출 <b>41</b>건 · AC <b>4</b>건</span></div></div>
+</div>
+</body>
+</html>

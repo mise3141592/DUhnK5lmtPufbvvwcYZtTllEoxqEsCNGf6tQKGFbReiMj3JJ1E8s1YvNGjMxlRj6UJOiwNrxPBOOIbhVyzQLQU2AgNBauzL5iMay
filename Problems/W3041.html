@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="https://woojoon.today/">
+<link rel="stylesheet" href="https://woojoon.today/assets/index-8us7ZMJe.css">
+</head>
+<body>
+<div class="container">
+<div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Bronze III" style="background: rgb(173, 86, 0);">브론즈 3</span><h2 title="A+B (?)" style="margin: 0px;">#3041번 · A+B (?)</h2><span title="스페셜저지 — 정답이 여러 개일 수 있는 문제입니다. 출력이 조건을 만족하면 정답으로 인정됩니다." style="display: inline-flex; align-items: center; gap: 4px; border-radius: 4px; font-weight: 700; line-height: 1.4; white-space: nowrap; background: rgb(124, 58, 237); color: rgb(255, 255, 255); padding: 3px 9px; font-size: 12px;">스페셜저지</span></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 1초 · 메모리 제한 256MB</span></div><hr><h3>문제</h3><div class="boj-content">두 정수 A와 B를 입력받은 다음, 아래를 참고하여 A+B를 출력하는 <b>아희 코드</b>를 출력하는 프로그램을 작성하시오.
+<h3>아희 문법</h3>
+<ul>
+  <li>
+    <strong>초성</strong>
+    <ul>
+      <li>
+        <strong>ㄱ 묶음</strong>
+        <ul>
+          <li>ㅇ, ㄱ, ㅋ: 아무 일도 하지 않는다. (ㅇ은 Null로 정의되어 있지만 ㄱ과 ㅋ은 아예 정의 자체가 없다.)</li>
+          <li>ㅎ: 프로그램을 종료한다. 종료 시 선택된 저장 공간에 값이 하나 이상 남아 있다면 하나만 뽑아내 운영체제에 반환하고 비어있다면 0을 반환한다.</li>
+        </ul>
+      </li>
+      <li>
+        <strong>ㄷ 묶음 - 연산</strong>
+        <ul>
+          <li>ㄷ: 덧셈</li>
+          <li>ㅌ: 뺄셈</li>
+          <li>ㄸ: 곱셈</li>
+          <li>ㄴ: 나눗셈</li>
+          <li>ㄹ: 나머지 연산 (modulo)</li>
+          <li>모두 공통적으로 저장공간에서 두 값을 뽑아낸 다음 둘을 연산한 값을 저장공간에 저장한다. 순서가 있는 연산자(ㅌ, ㄴ, ㄹ)의 경우 나중에 꺼낸 값이 연산자의 왼쪽, 먼저 꺼낸 값이 오른쪽에 온다. 만약 저장공간에 남은 값이 한 개 이하라면 진행방향을 바꾼다. 자세한 동작은 후술.</li>
+        </ul>
+      </li>
+      <li>
+        <strong>ㅁ 묶음 - 저장공간</strong>
+        <ul>
+          <li>
+            ㅁ: 뽑기. 현재 선택된 저장공간에서 자료 구조의 형태에 맞게 하나 꺼내온다.
+            <ul>
+              <li>종성으로 ㅇ이 오는 경우: 값을 숫자 형식으로 출력한다.</li>
+              <li>종성으로 ㅎ이 오는 경우: 해당하는 유니코드의 문자를 출력한다.</li>
+              <li>나머지 종성이면 뽑아내서 그냥 버린다.</li>
+            </ul>
+          </li>
+          <li>
+            ㅂ: 넣기. 현재 선택된 저장공간에 값을 하나 넣는다.
+            <ul>
+              <li>종성으로 ㅇ이 오는 경우: 값을 숫자 형식으로 입력받는다. 즉 '8'은 8로 저장된다. 공백이나 개행이 나올 때까지 숫자를 읽어들이며, 앞에 -가 존재하는 경우 음수로 취급한다.</li>
+              <li>종성으로 ㅎ이 오는 경우: 값을 문자 형식으로 입력받는다. 즉 '8'은 56(아스키 코드 기준)으로 저장된다.</li>
+              <li>나머지의 경우, 종성의 획 수가 집어넣을 값(리터럴)이 된다. 즉 받침 'ㅅ'는 2로, 받침 'ㄹ'는 5가 된다. 이때 1을 곧바로 넣을 수가 없는데, 3 - 2(받반타, 밬밧타 등)를 하면 된다. 종성이 없으면(바, 보 등) 0으로 평가한다. 전체 목록은 참고 사항 문단의 '종성별 선의 수' 참고.</li>
+            </ul>
+          </li>
+          <li>
+            ㅃ: 중복. 현재 선택된 저장공간의 종류에 따라 동작이 달라진다.
+            <ul>
+              <li>스택이라면 맨 위의 값을 그 값 위에 하나 더 집어넣는다.</li>
+              <li>큐라면 맨 앞의 값을 앞에 하나 더 덧붙인다. 뒤의 값이 아님에 주의하자.</li>
+              <li>통로라면 가장 마지막으로 보낸 값을 한 번 더 보낸다.</li>
+            </ul>
+          </li>
+          <li>
+            ㅍ: 바꿔치기.
+            <ul>
+              <li>스택이라면 맨 위 값과 그 바로 아래 값의 위치를 서로 바꾼다.</li>
+              <li>큐라면 맨 앞의 값과 그 바로 뒤 값을 바꾼다.</li>
+              <li>통로일 때의 동작은 미정.</li>
+              <li>만약 저장공간에 남은 값이 한 개 이하라면 진행방향을 바꾼다.</li>
+            </ul>
+          </li>
+        </ul>
+      </li>
+      <li>
+        <strong>ㅅ 묶음 - 제어</strong>
+        <ul>
+          <li>
+            ㅅ: 선택. 종성을 통해 상술한 자료구조에서 선택할 수 있다.
+            <ul>
+              <li>종성이 없다면(사 등) 기본으로 선택되는 스택으로 되돌아온다.</li>
+            </ul>
+          </li>
+          <li>
+            ㅆ: 이동. 지금 저장공간에서 값 하나를 뽑아내서 받침이 나타내는 저장공간에 그 값을 집어넣는다.
+            <ul>
+              <li>만약 현재 선택된 저장공간에 값이 하나도 없다면 진행방향을 바꾼다.</li>
+            </ul>
+          </li>
+          <li>ㅈ: 비교. 저장공간에서 값 두 개를 뽑아 내서 비교한다. 나중에 뽑아낸 값이 먼저 뽑아낸 값보다 더 크거나 같으면 1을, 아니면 0을 지금 저장공간에 집어넣는다.</li>
+          <li>ㅊ: 조건. 저장공간에서 값 하나를 뽑아내서 그 값이 0이 아니면 진행해야 할 방향대로, 0이면 그 반대 방향대로 간다.</li>
+        </ul>
+      </li>
+    </ul>
+  </li>
+  <li>
+    <strong>중성</strong>
+    <ul>
+      <li>ㅏ,ㅓ,ㅗ,ㅜ: 중성의 방향이 커서의 방향이다.</li>
+      <li>
+        ㅑ,ㅕ,ㅛ,ㅠ: 위와 같으나 2칸 옮긴다.
+        <ul>
+          <li>만약 끝에 다다르면 반대쪽으로 이동하되, 1칸으로 취급한다.
+        
+        <table border="1">
+          <tbody>
+            <tr>
+              <td>악</td>
+              <td>안</td>
+              <td>야</td>
+            </tr>
+          </tbody>
+        </table>
+        의 경우 '야' 에서 끝에 다다르면 첫 열로 되돌아가지만, '안'이 아닌 '악'을 실행시킨다. 따라서 '야'를 '아'로 바꿔도 결과는 같다.</li></ul>
+      </li>
+      <li>ㅣ,ㅡ,ㅢ: ㅣ는 커서가 세로 방향으로 들어오면 그대로, 가로로 돌아오면 방향을 뒤집는다. ㅡ는 그 반대다. ㅢ는 어느 방향이든 방향을 뒤집는다.</li>
+      <li>나머지 중성(ㅘㅚㅐㅙㅝㅟㅔㅞ)은 정의되지 않았다.</li>
+    </ul>
+  </li>
+  <li>
+    <strong>이외의 종성은 기능 없음.</strong>
+  </li>
+  <li>
+    <strong>한글이 아닌 모든 글자는 빈칸으로 처리된다. 즉 무시된다.</strong>
+    <ul>
+      <li>'한글'을 가(U+AC00) 이상 힣(U+D7A3) 이하로만 정의하는 구현체도 있고, ㄱ~ㅎ, ㅏ~ㅣ(U+3131 ~ U+3163)등 한글 낱자도 포함하는 구현체도 존재한다. 아희 명세에 따르면 공식적으로는 U+AC00~U+D7A3 사이의 문자만 한글로 취급한다.</li>
+    </ul>
+  </li>
+</ul>
+(출처: 나무위키)</div><h3>입력</h3><div class="boj-content">첫째 줄에 A, 둘째 줄에 B가 주어진다. (0 &lt; A, B ≤ 50000)</div><h3>출력</h3><div class="boj-content">A+B를 출력하는 <b>아희 코드</b>를 출력한다.</div><div class="sample-section"><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">6
+7</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">(13을 출력하는 아희 코드)</pre></div></div></div><div class="problem-source" style="margin-top: 24px; padding: 10px 14px; border-radius: 6px; font-size: 13px;"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 만든 사람</div><div>광주과학고등학교 · <a href="https://woojoon.today/users/3612">3612 정영록</a></div><div style="margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--border);"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 수정한 사람</div><div style="display: flex; flex-direction: column; gap: 4px;"><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 05. 28. 08:24 · <a href="https://woojoon.today/users/3612" style="color: inherit;">3612 정영록</a></span></div></div></div></div><hr><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap;"><h3 style="margin: 0px; cursor: pointer; user-select: none;">▸ 전체 제출 현황</h3><span class="muted" style="font-size: 13px;">시도 <b>2</b>명 · 성공 <b>2</b>명 · 제출 <b>9</b>건 · AC <b>6</b>건</span></div></div>
+</div>
+</body>
+</html>

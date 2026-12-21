@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="https://woojoon.today/">
+<link rel="stylesheet" href="https://woojoon.today/assets/index-8us7ZMJe.css">
+</head>
+<body>
+<div class="container">
+<div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Bronze II" style="background: rgb(173, 86, 0);">브론즈 2</span><h2 title="Demon List" style="margin: 0px;">#3061번 · Demon List</h2></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 1초 · 메모리 제한 256MB</span></div><hr><h3>문제</h3><div class="boj-content"><img src="https://woojoon.today/static/images/upload_afe605166e307b67130e.png" alt="" style="max-width:100%">
+<p>
+Geometry Dash에는 매우 어려운 난이도의 맵인 <strong>Extreme Demon</strong>이 존재한다.
+</p>
+
+<p>
+Extreme Demon 맵들의 순위를 정리한 사이트 중 하나로 <strong>Pointer Crate</strong>가 있다.
+이 문제에서는 Pointer Crate가 맵의 난이도를 정할 때,
+맵 안에 존재하는 <strong>Frame Perfect Click</strong>의 개수를 기준으로 순위를 정한다고 가정한다.
+</p>
+
+<p>
+Frame Perfect Click이란 특정 프레임에 정확히 클릭해야만 통과할 수 있는 입력을 의미한다.
+(60프레임 기준 허용프레임 1프레임)
+따라서 이 문제에서는 Frame Perfect Click의 개수가 많을수록 더 어려운 맵이라고 판단한다.
+</p>
+
+<p>
+<var>n</var>개의 Extreme Demon 맵이 주어진다.
+각 맵에는 맵의 이름과 Frame Perfect Click의 개수가 주어진다.
+</p>
+
+<p>
+맵의 순위는 다음 기준에 따라 정한다.
+</p>
+
+<ol>
+  <li>Frame Perfect Click의 개수가 많은 맵이 더 높은 순위를 가진다.</li>
+  <li>Frame Perfect Click의 개수가 같다면, 이름이 사전순으로 앞서는 맵이 더 높은 순위를 가진다.</li>
+</ol>
+
+<p>
+주어진 맵들을 순위가 높은 순서대로 정렬하여 출력하시오.
+</p>
+
+<h3> 힌트 </h3>
+<a href="https://zrr.kr/dpzvI8">https://zrr.kr/dpzvI8</a>
+<p></p></div><h3>입력</h3><div class="boj-content"><p>
+첫째 줄에 맵의 개수 <var>n</var>이 주어진다.
+</p>
+
+<p>
+다음 <var>n</var>개의 줄에는 맵의 이름 <var>s</var>와 Frame Perfect Click의 개수 <var>c</var>가 공백으로 구분되어 주어진다.
+</p>
+
+<ul>
+  <li>1 ≤ <var>n</var> ≤ 100000</li>
+  <li>맵의 이름은 알파벳 대소문자와 숫자로만 이루어져 있다.</li>
+  <li>맵의 이름의 길이는 1 이상 20 이하이다.</li>
+  <li>0 ≤ <var>c</var> ≤ 1000000000</li>
+  <li>같은 이름을 가진 맵은 주어지지 않는다.</li>
+</ul></div><h3>출력</h3><div class="boj-content"><p>
+주어진 맵들을 순위가 높은 순서대로 정렬한 뒤, 맵의 이름을 한 줄에 하나씩 출력한다.
+</p></div><div class="sample-section"><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">5
+TidalWave 120
+ThinkingSpace2 150
+Bloodbath 75
+SilentClubstep 120
+SakupenCircles 95</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">ThinkingSpace2
+SilentClubstep
+TidalWave
+SakupenCircles
+Bloodbath</pre></div></div><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">10
+Abyss 50
+Abyssal 50
+Abyss2 50
+Bloodbath 80
+Bloodlust 80
+Cataclysm 30
+CrimsonPlanet 100
+Cognition 100
+Congregation 100
+Zodiac 10</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">Cognition
+Congregation
+CrimsonPlanet
+Bloodbath
+Bloodlust
+Abyss
+Abyss2
+Abyssal
+Cataclysm
+Zodiac</pre></div></div></div><div class="problem-source" style="margin-top: 24px; padding: 10px 14px; border-radius: 6px; font-size: 13px;"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 만든 사람</div><div>광주과학고등학교 · <a href="https://woojoon.today/users/1306">1306 류시우</a></div><div style="margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--border);"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 수정한 사람</div><div style="display: flex; flex-direction: column; gap: 4px;"><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"><strong>예제오류</strong></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 05. 31. 15:43 · <a href="https://woojoon.today/users/3612" style="color: inherit;">3612 정영록</a></span></div><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 05. 31. 15:23 · <a href="https://woojoon.today/users/1306" style="color: inherit;">1306 류시우</a></span></div></div></div></div><hr><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap;"><h3 style="margin: 0px; cursor: pointer; user-select: none;">▸ 전체 제출 현황</h3><span class="muted" style="font-size: 13px;">시도 <b>5</b>명 · 성공 <b>5</b>명 · 제출 <b>10</b>건 · AC <b>5</b>건</span></div></div>
+</div>
+</body>
+</html>

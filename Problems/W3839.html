@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="https://woojoon.today/">
+<link rel="stylesheet" href="https://woojoon.today/assets/index-8us7ZMJe.css">
+</head>
+<body>
+<div class="container">
+<div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Silver IV" style="background: rgb(67, 95, 122);">실버 4</span><h2 title="진헌이의 영어교실 9교시" style="margin: 0px;">#3839번 · 진헌이의 영어교실 9교시</h2></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 1초 · 메모리 제한 256MB</span></div><hr><h3>문제</h3><div class="boj-content"><div><span style="color: var(--text);">이번 시간에는 영어로 자신의 나이를 말하는 방법을 배워볼게요!</span></div><div>
+<p data-start="308" data-end="342">영어로 '나는 (~)입니다.'를 'I am (I'm) (~) year(s) old.'이라고 표현할 수 있어요.</p><div>예시로, 제가 직접 해볼게요. Hello, every one! I'm 17 years old.</div><p data-start="308" data-end="342">이제 적용 문제를 풀어볼게요!<span style="color: var(--text); background-color: rgb(245, 246, 248);"></span></p><p data-start="308" data-end="342"><span style="font-weight: 700;">[문제]</span></p><p data-start="308" data-end="342">영어 교실에서는 학생들이 이름 말하기 게임을 진행합니다!</p>
+<p data-start="415" data-end="478">학생들은 큰 원 모양의 책상에 앉아 있으며, 맨 위에 앉은 학생부터 시작하여 시계 반대 방향으로 차례가 진행되어요.</p>
+<p data-start="480" data-end="505">첫 번째 학생은 반드시 자신의 나이를 말합니다!</p>
+<p data-start="507" data-end="591">그 이후부터는 현재 마지막으로 나이를 말한 학생의 나이의 <strong data-start="539" data-end="549">마지막 숫자</strong>와 자신의 나이의 <strong data-start="559" data-end="567">첫 숫자</strong>가 같을 때만 자신의 나이를 말할 수 있어요.</p>
+<p data-start="593" data-end="599">예를 들어,</p>
+<ul data-start="601" data-end="665">
+<li data-section-id="1e3pu32" data-start="601" data-end="618">
+이전 학생의 나이가 17이면
+</li>
+<li data-section-id="1vzxl5j" data-start="619" data-end="665">
+다음 학생은 7로 시작하는 나이(70, 72, 75, ...)를 말할 수 있어요.
+</li>
+</ul>
+<p data-start="667" data-end="693">자신의 차례에 나이를 말할 수 없다면 패스를 해요.</p>
+<p data-start="695" data-end="724">학생들은 원형으로 계속 차례를 돌며 게임을 진행하지요.</p>
+<p data-start="726" data-end="728">단,</p>
+<ul data-start="730" data-end="814">
+<li data-section-id="1nowifw" data-start="730" data-end="771">
+한 번이라도 나이를 말한 학생은 게임에서 제외되며 다시 말할 수 없어요.
+</li>
+<li data-section-id="4e36dq" data-start="772" data-end="814">
+아직 나이를 말하지 않은 학생은 이후 차례에 다시 기회를 얻을 수 있지요.
+</li>
+</ul>
+<p data-start="816" data-end="849">게임 도중 모든 학생이 나이를 말하게 되면 게임이 종료됩니다!</p>
+<p data-start="851" data-end="880">이때 마지막으로 나이를 말한 학생의 이름을 알려주세요.</p>
+<p data-start="882" data-end="943">만약 여러 바퀴를 돌아도 끝까지 나이를 말하지 못하는 학생이 존재한다면 게임은 실패한 것이니깐 선생님의 이름<span style="color: var(--text); background-color: rgb(245, 246, 248);">을 알려주세요!</span></p><p data-start="882" data-end="943">[제한]</p><p data-start="882" data-end="943">1 ≤ N ≤ 1000<br>1 ≤ 나이 ≤ 999<br>이름은 길이 1 이상 20 이하의 알파벳 대소문자로만 구성돼요.<br>이름은 서로 다 달라요.</p></div></div><h3>입력</h3><div class="boj-content"><p data-start="983" data-end="1006">첫째 줄에 학생 수 <span style="font-family: math;">n</span><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi><span style="color: var(--text); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, &quot;Helvetica Neue&quot;, Arial, &quot;Noto Sans KR&quot;, &quot;Apple SD Gothic Neo&quot;, sans-serif;">이 주어져요.</span></mi></mrow></semantics></math></span></span></p>
+<p data-start="1008" data-end="1049">다음 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi><span style="color: var(--text); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, &quot;Helvetica Neue&quot;, Arial, &quot;Noto Sans KR&quot;, &quot;Apple SD Gothic Neo&quot;, sans-serif;">n개의 줄에 학생의 이름과 나이가 공백으로 구분되어 주어져요.</span></mi></mrow></semantics></math></span></span></p></div><h3>출력</h3><div class="boj-content"><p data-start="1063" data-end="1109">모든 학생이 나이를 말할 수 있다면 마지막으로 나이를 말한 학생의 이름을 출력해주세요.</p>
+<p data-start="1111" data-end="1118">그렇지 않다면 선생님의 이름을 출력해주세요.</p></div><div class="sample-section"><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">5
+A 11
+B 12
+C 23
+D 34
+E 45</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">E</pre></div></div></div><div class="problem-source" style="margin-top: 24px; padding: 10px 14px; border-radius: 6px; font-size: 13px;"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 만든 사람</div><div>광주과학고등학교 · <a href="https://woojoon.today/users/1112">1112 이진헌</a></div><div style="margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--border);"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 수정한 사람</div><div style="display: flex; flex-direction: column; gap: 4px;"><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"><strong>오류수정</strong></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 06. 13. 22:17 · <a href="https://woojoon.today/users/3612" style="color: inherit;">3612 정영록</a></span></div><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"><strong>설명 수정</strong></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 06. 13. 20:46 · <a href="https://woojoon.today/users/1112" style="color: inherit;">1112 이진헌</a></span></div></div></div></div><hr><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap;"><h3 style="margin: 0px; cursor: pointer; user-select: none;">▸ 전체 제출 현황</h3><span class="muted" style="font-size: 13px;">시도 <b>2</b>명 · 성공 <b>2</b>명 · 제출 <b>7</b>건 · AC <b>2</b>건</span></div></div>
+</div>
+</body>
+</html>

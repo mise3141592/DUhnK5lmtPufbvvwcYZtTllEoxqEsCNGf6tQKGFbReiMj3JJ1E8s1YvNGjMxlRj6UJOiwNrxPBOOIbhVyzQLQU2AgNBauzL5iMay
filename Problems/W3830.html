@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="https://woojoon.today/">
+<link rel="stylesheet" href="https://woojoon.today/assets/index-8us7ZMJe.css">
+</head>
+<body>
+<div class="container">
+<div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Diamond V" style="background: rgb(0, 180, 252);">다이아몬드 5</span><h2 title="GOJ 148번 - 불같이 매운 샌드위치 만들기 (150점)" style="margin: 0px;">MSPC_J · GOJ 148번 - 불같이 매운 샌드위치 만들기 (150점)</h2></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 4초 · 메모리 제한 1024MB</span></div><hr><h3>문제</h3><div class="boj-content"><p style="text-align: center;"><img src="https://image2url.com/images/1764660032873-375710e5-40a3-4ea5-8abe-39532b9d8504.bmp" width="40%"><img src="https://image2url.com/images/1764660108810-50efc43f-13a3-46bc-bfa5-e08234215a24.bmp" width="40%" style="color: var(--text);"></p>보민이는 블루베리그 사천왕을 격파하고 챔피언이 되고자 한다. 첫 번째 사천왕인 하솔의 챌린지 미션은 불같이 매운 샌드위치를 만드는 것인데, N이 커서 어렵기로 악명 높다. 플레이어가 이전부터 갖고 있던 재료는 못 쓰고 주변 리그부 트레이너로부터 배틀과 교환으로 얻은 걸 써야 한다. 플레이어는 공략집을 봤기 때문에 Easy, Normal 2개, DyaD, Acu, Harder, ReTraY가 필요한 것을 알고 있다. 하지만 공략집에는 어떤 npc를 방문해야 재료를 모두 모을 수 있는지가 나와 있지 않았다. npc는 총 N명이 있다. 각각의 npc는 아래 3가지 종류 중 하나인데, 편의상 이런 종류의 NPC만 있다고 가정하자. 그림은 1,3번 종류의 NPC를 나타낸 것이다.&nbsp;<div>1. 배틀에서 플레이어가 이긴다는 조건 하에 A 식재료를 공짜로 준다. 하지만 플레이어는 배틀을 정말 잘하기 때문에 항상 이긴다. 즉 공짜로 재료를 얻을 수 있다. 한 번만 식재료를 얻을 수 있다.  입력은 1 A 형식으로 주어진다.&nbsp;</div><div>2. 플레이어가 가지고 있는 A 재료와 NPC가 가지고 있는 B 재료를 교환한다. 역방향 교환은 불가능하며 교환은 한 번만 할 수 있다. 입력은 2 A B 형식으로 주어진다.&nbsp;</div><div>3. 플레이어가 가지고 있는 A 재료와 NPC가 가지고 있는 B 재료를 교환한다. 역방향 교환도 가능하다. 즉 입력에서 A,B의 순서는 고려하지 않아도 된다. 교환은 여러 번 할 수 있다. 입력은 3 A B 형식으로 주어진다.&nbsp;</div><div>예제 입력과 같이 NPC와 요구 식재료가 주어진다. 보민이는 최소의 횟수로 NPC와 대화하여 목표 재료를 모두 모을 때 NPC와 대화한 횟수를 알고 싶다. 보민이를 도와주자.</div></div><h3>입력</h3><div class="boj-content">첫째 줄에 npc의 수 N과 목표 재료의 수 M이 주어진다. 2번째 줄에 목표 재료의 이름이 주어진다. 3번째 줄부터 NPC의 정보가 문제 설명과 같이 주어진다.</div><h3>출력</h3><div class="boj-content">최소의 횟수로 NPC와 대화하여 목표 재료를 모두 모을 때 NPC와 대화한 횟수를 출력한다.
+<h3>제한</h3><li>1 ≤ N, M ≤ 3000</li><li>총 재료의 수 ≤ 2M</li></div><h3>서브태스크</h3><div class="boj-content"><table><thead><tr><th>번호</th><th>배점</th><th style="text-align:left">제한 조건</th></tr></thead><tbody><tr><td>1</td><td>13</td><td style="text-align:left">1 ≤ N, M ≤ 10</td></tr><tr><td>2</td><td>21</td><td style="text-align:left">1 ≤ N ≤ 385, 1 ≤ M ≤ 10</td></tr><tr><td>3</td><td>67</td><td style="text-align:left">1 ≤ N, M ≤ 385</td></tr><tr><td>4</td><td>49</td><td style="text-align:left">추가 제약 조건이 없다.</td></tr></tbody></table></div><div class="sample-section"><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">14 7
+Easy Normal Normal DyaD Acu Harder ReTraY 
+1 Easy
+3 Normal Hard
+1 Hard
+1 Hard
+1 Harder
+2 Harder DyaD
+1 Extreme
+2 Extreme DyaD
+1 Acu
+1 Acu
+1 RubRub
+3 Acu Insane
+2 Insane Demon
+2 Demon ReTraY</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">13</pre></div></div></div><div class="problem-source" style="margin-top: 24px; padding: 10px 14px; border-radius: 6px; font-size: 13px;"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 만든 사람</div><div>광주과학고등학교 · <a href="https://woojoon.today/users/3612">3612 정영록</a></div><div style="margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--border);"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 수정한 사람</div><div style="display: flex; flex-direction: column; gap: 4px;"><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"><strong>1</strong></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 11. 10. 13:15 · <a href="https://woojoon.today/users/3612" style="color: inherit;">3612 정영록</a></span></div></div></div></div><hr><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap;"><h3 style="margin: 0px; cursor: pointer; user-select: none;">▸ 전체 제출 현황</h3><span class="muted" style="font-size: 13px;">시도 <b>2</b>명 · 성공 <b>2</b>명 · 제출 <b>10</b>건 · AC <b>8</b>건</span></div></div>
+</div>
+</body>
+</html>

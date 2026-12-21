@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="https://woojoon.today/">
+<link rel="stylesheet" href="https://woojoon.today/assets/index-8us7ZMJe.css">
+</head>
+<body>
+<div class="container">
+<div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Silver I" style="background: rgb(67, 95, 122);">실버 1</span><h2 title="GOJ 5번 - NLW 맵" style="margin: 0px;">#2532번 · GOJ 5번 - NLW 맵</h2></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 1초 · 메모리 제한 256MB</span></div><hr><h3>문제</h3><p>Geometry Dash에서 NLW(Non-Listworthy) 맵은 출시되고 단 한 번도 m위 안에 든 적 없는 맵이다.
+예를 들어 m=3이고 맵의 난이도가 (출시된 순서대로) 100, 200, 300, 89, 350, 120, 400, 299이면 NLW맵은 난이도가 89, 120, 299인 맵이다.
+자세히 설명하자면</p>
+<ol>
+<li>난이도가 100인 맵이 출시된다. 현재 맵 리스트는 (난이도 순서대로) [100]이다.</li>
+<li>난이도가 200, 300인 맵이 출시된다. 맵 리스트는 [300, 200, 100]이다. 이 3개의 맵은 3위 안에 한 번이라도 든 적이 있기 때문에 NLW 맵이 아니다.</li>
+<li>난이도가 89인 맵이 출시된다. 맵 리스트는 [300, 200, 100, 89]이다.
+...</li>
+<li>난이도가 299인 맵이 출시된다. 맵 리스트는 [400, 350, 300, 299, 200, 120, 100, 89]이다.</li>
+</ol>
+<p>여기까지 맵 리스트를 채우는 동안 한 번도 3위 안에 든 적이 없는 맵(NLW 맵)은 난이도가 89, 120, 299인 맵이다. 따라서 3을 출력하면 된다.</p><h3>입력</h3><p>첫째 줄에 n과 m이 입력된다. (1 ≤ m ≤ n, 1 ≤ n ≤ 300,000)
+둘째 줄에 n개의 Geometry Dash 맵의 난이도가 출시된 시간 순서대로 입력된다. 맵의 난이도는 1,000,000,000 이하의 자연수이다. 어느 두 맵도 난이도가 같지 않다.</p><h3>출력</h3><p>첫째 줄에 NLW 맵의 개수를 출력한다.</p><div class="sample-section"><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">8 3
+100 200 300 89 350 120 400 299</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">3</pre></div></div></div><div class="problem-source" style="margin-top: 24px; padding: 10px 14px; border-radius: 6px; font-size: 13px;"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 만든 사람</div><div>광주과학고등학교 · <a href="https://woojoon.today/users/3612">3612 정영록</a></div><div style="margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--border);"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 수정한 사람</div><div style="display: flex; flex-direction: column; gap: 4px;"><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 05. 20. 16:30 · <a href="https://woojoon.today/users/3612" style="color: inherit;">3612 정영록</a></span></div><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 05. 17. 20:39 · <a href="https://woojoon.today/users/admin" style="color: inherit;">admin</a></span></div></div></div></div><hr><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap;"><h3 style="margin: 0px; cursor: pointer; user-select: none;">▸ 전체 제출 현황</h3><span class="muted" style="font-size: 13px;">시도 <b>3</b>명 · 성공 <b>3</b>명 · 제출 <b>9</b>건 · AC <b>6</b>건</span></div></div>
+</div>
+</body>
+</html>

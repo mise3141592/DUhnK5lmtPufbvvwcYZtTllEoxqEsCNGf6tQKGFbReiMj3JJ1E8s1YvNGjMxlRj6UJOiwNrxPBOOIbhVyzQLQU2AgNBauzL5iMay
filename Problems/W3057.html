@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="https://woojoon.today/">
+<link rel="stylesheet" href="https://woojoon.today/assets/index-8us7ZMJe.css">
+</head>
+<body>
+<div class="container">
+<div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Gold II" style="background: rgb(236, 154, 0);">골드 2</span><h2 title="바카라 토너먼트" style="margin: 0px;">#3057번 · 바카라 토너먼트</h2></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 2초 · 메모리 제한 512MB</span></div><hr><h3>문제</h3><div class="boj-content"><p>
+바카라에서는 카드 점수의 합을 10으로 나눈 나머지를 현재 점수로 사용한다.
+</p>
+
+<p>
+플레이어(Player)와 뱅커(Banker)는 각각 처음에 카드 2장을 받는다.
+</p>
+
+<ul>
+    <li>현재 점수가 0~5이면 반드시 카드 1장을 추가로 받는다.</li>
+    <li>현재 점수가 6~9이면 추가 카드를 받지 않는다.</li>
+</ul>
+
+<p>
+최종 점수가 높은 쪽이 승리한다.
+</p>
+
+<ul>
+    <li>플레이어 점수 &gt; 뱅커 점수 → 플레이어 승리</li>
+    <li>플레이어 점수 &lt; 뱅커 점수 → 뱅커 승리</li>
+    <li>점수가 같으면 무승부</li>
+</ul>
+
+<p>
+카지노에서는 총 K번의 바카라 게임을 연속으로 진행한다.
+모든 게임은 하나의 공용 덱을 사용하며, 카드는 덱의 맨 앞부터 순서대로 사용된다.
+</p>
+
+<p>
+각 게임은 다음 순서로 진행된다.
+</p>
+
+<ol>
+    <li>플레이어 카드 2장 지급</li>
+    <li>뱅커 카드 2장 지급</li>
+    <li>플레이어가 조건을 만족하면 카드 1장 추가</li>
+    <li>뱅커가 조건을 만족하면 카드 1장 추가</li>
+</ol>
+
+<p>
+게임 종료 후 다음 게임이 즉시 시작된다.
+</p>
+
+<p>
+당신은 덱의 순서를 미리 알고 있다.
+각 게임이 시작되기 직전에 아직 사용되지 않은 카드 중 임의의 두 장을 선택하여
+최대 한 번 위치를 서로 교환할 수 있다.
+</p>
+
+<ul>
+    <li>교환하지 않아도 된다.</li>
+    <li>한 게임당 최대 1번만 교환할 수 있다.</li>
+    <li>교환 결과는 이후 게임에도 유지된다.</li>
+</ul>
+
+<p>
+K번의 게임이 모두 종료되었을 때 플레이어의 승리 횟수를 최대로 하려고 한다.
+플레이어가 얻을 수 있는 최대 승리 횟수를 구하여라.
+</p>
+
+<img src="https://woojoon.today/static/images/upload_fe9ac3ae9ace13fa3b52.png" alt="" style="max-width:100%"></div><h3>입력</h3><div class="boj-content"><p>
+첫 번째 줄에 게임 수 K와 덱의 카드 수 N이 주어진다.
+</p>
+
+<pre>K N</pre>
+
+<p>
+두 번째 줄에 덱에 있는 카드의 점수 d<sub>1</sub>, d<sub>2</sub>, ..., d<sub>N</sub>이 공백으로 구분되어 주어진다.
+</p>
+
+<pre>d1 d2 d3 ... dN</pre>
+
+<h3>변수 범위</h3>
+
+<ul>
+    <li>1 ≤ K ≤ 2,000</li>
+    <li>4K ≤ N ≤ 100,000</li>
+    <li>0 ≤ d<sub>i</sub> ≤ 9</li>
+</ul>
+
+<p>
+입력은 항상 유효하며, 모든 게임을 진행하기에 충분한 카드가 제공된다.
+</p></div><h3>출력</h3><div class="boj-content"><p>
+플레이어가 얻을 수 있는 최대 승리 횟수를 출력한다.
+</p></div><div class="sample-section"><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">3 20
+1 2 3 4 9 0 5 6 7 8 2 2 1 1 9 9 0 0 5 5</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">2</pre></div></div></div><div class="problem-source" style="margin-top: 24px; padding: 10px 14px; border-radius: 6px; font-size: 13px;"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 만든 사람</div><div>광주과학고등학교 · <a href="https://woojoon.today/users/1112">1112 이진헌</a></div><div style="margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--border);"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 수정한 사람</div><div style="display: flex; flex-direction: column; gap: 4px;"><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 05. 31. 12:29 · <a href="https://woojoon.today/users/1112" style="color: inherit;">1112 이진헌</a></span></div><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"><strong>태그수정</strong></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 05. 31. 12:28 · <a href="https://woojoon.today/users/3612" style="color: inherit;">3612 정영록</a></span></div></div></div></div><hr><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap;"><h3 style="margin: 0px; cursor: pointer; user-select: none;">▸ 전체 제출 현황</h3><span class="muted" style="font-size: 13px;">시도 <b>1</b>명 · 성공 <b>1</b>명 · 제출 <b>2</b>건 · AC <b>1</b>건</span></div></div>
+</div>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="https://woojoon.today/">
+<link rel="stylesheet" href="https://woojoon.today/assets/index-8us7ZMJe.css">
+</head>
+<body>
+<div class="container">
+<div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Diamond V" style="background: rgb(0, 180, 252);">다이아몬드 5</span><h2 title="꼬치 만들기" style="margin: 0px;">15555번 · 꼬치 만들기</h2></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 2초 · 메모리 제한 256MB</span></div><hr><h3>문제</h3><div class="boj-content">
+<p>
+    여러분은 일본식 경단인 당고 장인이다. 오늘은 당고를 꼬챙이에 꿰려고 한다.
+</p>
+
+<p>
+    당고는 N행 M열의 격자의 각 칸에 하나씩 놓여 있다. 당고의 색은
+    빨강(<code>R</code>), 초록(<code>G</code>), 하양(<code>W</code>) 중
+    하나이다.
+</p>
+
+<p>
+    격자에서 연속한 세 칸에 놓인 당고를 꼬챙이에 꿸 수 있다. 이때 왼쪽에서
+    오른쪽 방향 혹은 위에서 아래 방향으로만 세 칸을 고를 수 있다.
+</p>
+
+<p>
+    고른 세 칸에 놓인 당고의 색은 칸을 고른 순서대로 빨강, 초록, 하양이어야
+    한다. 여러분의 목표는 가능한 많은 꼬치를 만드는 것이다. 한 당고에 여러
+    꼬챙이를 꿸 수 없다.
+</p>
+
+<p>만들 수 있는 꼬치의 수는 최대 몇 개일까?</p>
+</div><h3>입력</h3><div class="boj-content"><p>표준 입력을 통해 아래 입력이 주어진다.</p>
+
+<ul>
+    <li>첫째 줄에 정수 N과 M이 주어진다.</li>
+    <li>
+    다음 N줄 중 i째 줄에는 <code>R</code>, <code>G</code>,
+    <code>W</code>로만 이루어진 길이 M의 문자열이 주어진다. (1 ≤ i ≤
+    N) 문자열의 j번째 문자열은 위에서 i번째 행, 왼쪽에서 j번째 열에 놓인
+    당고의 색을 뜻한다. (1 ≤ j ≤ M)
+    </li>
+</ul></div><h3>출력</h3><div class="boj-content"><p>표준 출력에 만들 수 있는 꼬치의 최대 개수를 출력한다.</p>
+
+<h3>제한</h3>
+
+<ul>
+    <li>1 ≤ N ≤ 3 000.</li>
+    <li>1 ≤ M ≤ 3 000.</li>
+</ul></div><div class="sample-section"><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">3 4
+RGWR
+GRGG
+RGWW</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">3</pre></div></div><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">4 4
+RGWR
+GRRG
+WGGW
+WWWR</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">4</pre></div></div><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 3</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">5 5
+RGRGW
+GRRGW
+WGGWR
+RWRGW
+RGWGW</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 3</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">6</pre></div></div></div><div class="problem-source" style="margin-top: 24px; padding: 10px 14px; border-radius: 6px; font-size: 13px;"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 만든 사람</div><div>백준 온라인 저지 · <a href="https://www.acmicpc.net/problem/15555" target="_blank" rel="noreferrer">15555번 문제</a></div><div style="margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--border);"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 수정한 사람</div><div style="display: flex; flex-direction: column; gap: 4px;"><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"><strong>`</strong></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 07. 06. 15:06 · <a href="https://woojoon.today/users/3612" style="color: inherit;">3612 정영록</a></span></div></div></div></div><hr><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap;"><h3 style="margin: 0px; cursor: pointer; user-select: none;">▸ 전체 제출 현황</h3><span class="muted" style="font-size: 13px;">시도 <b>1</b>명 · 성공 <b>1</b>명 · 제출 <b>4</b>건 · AC <b>3</b>건</span></div></div>
+</div>
+</body>
+</html>

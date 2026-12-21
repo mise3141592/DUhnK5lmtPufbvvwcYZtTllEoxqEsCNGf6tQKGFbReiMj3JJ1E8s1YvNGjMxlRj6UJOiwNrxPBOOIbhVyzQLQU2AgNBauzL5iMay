@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="https://woojoon.today/">
+<link rel="stylesheet" href="https://woojoon.today/assets/index-8us7ZMJe.css">
+</head>
+<body>
+<div class="container">
+<div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Platinum IV" style="background: rgb(39, 226, 164);">플래티넘 4</span><h2 title="보수적인 선생님 " style="margin: 0px;">#3012번 · 보수적인 선생님 </h2></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 3초 · 메모리 제한 256MB</span></div><hr><h3>문제</h3><div class="boj-content"><div id="problem_description" class="problem-text">
+        <p>우준선은 매우 보수적인 선생님이다. 그는 학생들을 체험학습에 데리고 가기를 원하지만, 그들이 서로 커플이 될까 두려워하고 있다. 이러한 가능성을 전혀 배제할 수 없으므로, 우준선은 두 명이 커플이 될 가능성이 아주 낮은 규칙을 만들었다.</p>
+        
+        <ol>
+            <li>그들의 키 차이는 40cm보다 커야 한다.</li>
+            <li>그들은 같은 성별을 가져야 한다.</li>
+            <li>그들이 좋아하는 음악은 서로 달라야 한다.</li>
+            <li>그들이 좋아하는 스포츠는 같아야 한다. (그들이 다른 팀을 좋아하게 되면 서로 싸울 가능성이 있으므로)</li>
+        </ol>
+        
+        <p>즉, 체험학습에 데리고 가는 학생 중에서 임의의 두 명을 선발했을 때 반드시 위의 조건 중에서 한 가지 이상을 만족해야 한다. 학생들에 대한 정보가 여러분들에게 주어지면 우준선이 최대한 학생들을 많이 데리고 갈 수 있도록 도와주어라.</p>
+    </div>
+</div><h3>입력</h3><div class="boj-content">    <div id="problem_input" class="problem-text">
+        <p>첫째 줄에 테스트 케이스의 개수 T가 주어진다.</p>
+        <p>각 테스트 케이스의 첫째 줄에는 학생의 수 N(1 ≤ N ≤ 500)이 주어진다.</p>
+        <p>다음 N개의 줄에는 각 학생의 정보가 공백으로 구분되어 주어진다. 학생의 정보는 다음과 같이 구성되어 있다.</p>
+        <ul>
+            <li>키 (정수, cm 단위)</li>
+            <li>성별 ('M' 또는 'F')</li>
+            <li>가장 좋아하는 음악 장르 (알파벳 대소문자로 이루어진 문자열, 최대 100자)</li>
+            <li>가장 좋아하는 스포츠 (알파벳 대소문자로 이루어진 문자열, 최대 100자)</li>
+        </ul>
+    </div>
+</div><h3>출력</h3><div class="boj-content">    <div id="problem_output" class="problem-text">
+        <p>각 테스트 케이스마다 우준선선생님이 체험학습에 데리고 갈 수 있는 학생의 최대 수를 출력한다.</p>
+    </div>
+</div><div class="sample-section"><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">2
+4
+35 M classicism programming
+0 M baroque skiing
+43 M baroque chess
+30 F baroque soccer
+8
+27 M romance programming
+194 F baroque programming
+67 M baroque ping-pong
+51 M classicism programming
+80 M classicism Paintball
+35 M baroque ping-pong
+39 F romance ping-pong
+110 M romance Paintball</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">3
+7</pre></div></div></div><div class="problem-source" style="margin-top: 24px; padding: 10px 14px; border-radius: 6px; font-size: 13px;"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 만든 사람</div><div>광주과학고등학교 · <a href="https://woojoon.today/users/1607">1607 백서아</a></div><div style="margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--border);"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 수정한 사람</div><div style="display: flex; flex-direction: column; gap: 4px;"><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 05. 28. 22:11 · <a href="https://woojoon.today/users/1607" style="color: inherit;">1607 백서아</a></span></div><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 05. 20. 21:57 · <a href="https://woojoon.today/users/1112" style="color: inherit;">1112 이진헌</a></span></div></div></div></div><hr><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap;"><h3 style="margin: 0px; cursor: pointer; user-select: none;">▸ 전체 제출 현황</h3><span class="muted" style="font-size: 13px;">시도 <b>12</b>명 · 성공 <b>12</b>명 · 제출 <b>15</b>건 · AC <b>13</b>건</span></div></div>
+</div>
+</body>
+</html>

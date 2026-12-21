@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="https://woojoon.today/">
+<link rel="stylesheet" href="https://woojoon.today/assets/index-8us7ZMJe.css">
+</head>
+<body>
+<div class="container">
+<div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Ruby V" style="background: rgb(255, 0, 98);">루비 5</span><h2 title="파이 계산(Easy)" style="margin: 0px;">#3059번 · 파이 계산(Easy)</h2><span title="스페셜저지 — 정답이 여러 개일 수 있는 문제입니다. 출력이 조건을 만족하면 정답으로 인정됩니다." style="display: inline-flex; align-items: center; gap: 4px; border-radius: 4px; font-weight: 700; line-height: 1.4; white-space: nowrap; background: rgb(124, 58, 237); color: rgb(255, 255, 255); padding: 3px 9px; font-size: 12px;">스페셜저지</span></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 500ms · 메모리 제한 256MB</span></div><hr><h3>문제</h3><div class="boj-content"><img src="https://woojoon.today/static/images/upload_56b908fba8bbbff01179.png" alt="" style="max-width:100%">
+<p>
+파이, 즉 원주율 π는 무한히 이어지는 소수이므로 그대로 출력하기 어렵다.
+그래서 이번에는 π의 소수 부분을 직접 출력하지 않고, π의 소수 부분을 정해진 소수로 나눈 나머지만 구하려고 한다.
+</p>
+
+<h3>제한</h3>
+
+<ul>
+  <li><code>math</code>, <code>numpy</code>, <code>decimal</code>, <code>fractions</code> 모듈을 사용할 수 없다.</li>
+  <li>원주율 값을 미리 저장하거나, 언어에서 제공하는 원주율 상수를 사용할 수 없다.</li>
+  <li>제출 코드는 주어진 입력에 대해 직접 값을 계산해야 한다.</li>
+  <li>제출 코드는 20000자 이하여야 한다.</li>
+</ul>
+
+<p>
+이때 π의 소수점 아래 처음 <var>n</var>자리를 이어붙여 만든 정수를
+<var>A<sub>n</sub></var>이라고 하자.
+</p>
+
+<p>
+예를 들어 π = 3.1415926535... 이므로,
+</p>
+
+<pre>A₁ = 1
+A₅ = 14159
+A₁₀ = 1415926535
+</pre>
+
+<p>
+정수 <var>n</var>과 소수 <var>p</var>가 주어졌을 때,
+다음 값을 출력하시오.
+</p>
+
+<p style="text-align: center;">
+<var>A<sub>n</sub></var> mod <var>p</var>
+</p>
+
+<p>
+단, <var>A<sub>n</sub></var>은 다음과 같이 정의된다.
+</p>
+
+<p style="text-align: center;">
+<var>A<sub>n</sub></var> = ⌊10<sup>n</sup>(π - 3)⌋
+</p>
+
+<p>
+또한 π의 소수점 아래 <var>n</var>자리를 모두 문자열로 만든 뒤 저장하는 방식은
+메모리 제한에 걸릴 수 있다.
+</p>
+
+<h3>힌트</h3>
+
+<p>
+특정 무한급수를 사용하면 원주율 π를 매우 빠르게 근사할 수 있다.
+<a href="https://zrr.kr/gRa7aG" target="_blank"></a></p><h3><a href="https://zrr.kr/gRa7aG" target="_blank">힌트 보기</a></h3>
+<p></p></div><h3>입력</h3><div class="boj-content"><p>
+첫째 줄에 정수 <var>n</var>과 소수 <var>p</var>가 공백으로 구분되어 주어진다.
+</p>
+
+<ul>
+  <li>1 ≤ <var>n</var> ≤ 100000</li>
+  <li>10<sup>9</sup> ≤ <var>p</var> ≤ 10<sup>18</sup></li>
+  <li><var>p</var>는 소수이다.</li>
+</ul></div><h3>출력</h3><div class="boj-content"><p>
+<var>A<sub>n</sub></var> mod <var>p</var>를 출력한다.
+</p>
+<h3> print"""코드""" 형식으로 제출해야한다 </h3>
+<h3> 예제는 정답이 아니다 </h3></div><div class="sample-section"><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">1 1
+</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">예 : print("""
+# 여기 안에 실제 풀이 코드 작성
+""")</pre></div></div></div><div class="problem-source" style="margin-top: 24px; padding: 10px 14px; border-radius: 6px; font-size: 13px;"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 만든 사람</div><div>광주과학고등학교 · <a href="https://woojoon.today/users/1306">1306 류시우</a></div><div style="margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--border);"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 수정한 사람</div><div style="display: flex; flex-direction: column; gap: 4px;"><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 06. 01. 23:04 · <a href="https://woojoon.today/users/1306" style="color: inherit;">1306 류시우</a></span></div><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 05. 31. 14:39 · <a href="https://woojoon.today/users/3612" style="color: inherit;">3612 정영록</a></span></div></div></div></div><hr><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap;"><h3 style="margin: 0px; cursor: pointer; user-select: none;">▸ 전체 제출 현황</h3><span class="muted" style="font-size: 13px;">시도 <b>5</b>명 · 성공 <b>4</b>명 · 제출 <b>38</b>건 · AC <b>6</b>건</span></div></div>
+</div>
+</body>
+</html>

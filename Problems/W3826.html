@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="https://woojoon.today/">
+<link rel="stylesheet" href="https://woojoon.today/assets/index-8us7ZMJe.css">
+</head>
+<body>
+<div class="container">
+<div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Bronze III" style="background: rgb(173, 86, 0);">브론즈 3</span><h2 title="진헌이의 영어교실 8교시" style="margin: 0px;">#3826번 · 진헌이의 영어교실 8교시</h2></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 200ms · 메모리 제한 32MB</span></div><hr><h3>문제</h3><div class="boj-content"><p data-start="283" data-end="295">벌써 8교시가 됐나요?</p>
+<p data-start="297" data-end="311">시간이 너무 빠르네요...</p>
+<p data-start="313" data-end="328">이번엔 알파벳을 배워볼게요!</p>
+<p data-start="330" data-end="367">알파벳은 대문자 <code data-start="339" data-end="344">A~Z</code>와 소문자 <code data-start="350" data-end="355">a~z</code>로 이루어져 있어요! 바로 활용해볼게요!</p><p data-start="330" data-end="367"><img src="https://woojoon.today/static/images/upload_c6e15a09a6f698878afc.png" alt="" style="max-width:100%">&nbsp; <span style="font-weight: bold;">&lt; 알파벳 정리표 &gt;</span></p>
+<p data-start="369" data-end="450">길이 <code data-start="372" data-end="375">N</code>의 문자열 <code data-start="381" data-end="384">S</code>가 주어질 때, 문자열에 등장한 알파벳들을 중복 없이 오름차순으로 출력하고, 등장하지 않은 알파벳의 개수를 구해봅시다.</p>
+<p data-start="452" data-end="473">알파벳의 정렬 순서는 다음과 같아요.</p><pre class="cm-content q9tKkq_readonly m-0" style="border-color: rgb(215, 219, 224); border-style: solid; border-width: 0.8px; border-image: none 100% / 1 / 0 stretch;"><code>A B C ... Z a b c ... z</code></pre><p data-start="452" data-end="473"><span style="color: var(--text); background-color: rgb(245, 246, 248);">즉, 대문자가 소문자보다 먼저 나오며, 각각 알파벳 순으로 정렬합니다!</span></p></div><h3>입력</h3><div class="boj-content"><p data-start="564" data-end="588">첫째 줄에 문자열의 길이 <code data-start="578" data-end="581">N</code>이 주어져요. (1 ≤ N ≤ 100000)</p><p data-start="590" data-end="618">둘째 줄에 길이 <code data-start="599" data-end="602">N</code>의 문자열 <code data-start="608" data-end="611">S</code>가 주어져요.</p><p data-start="730" data-end="756">
+
+</p><p data-start="620" data-end="667"><code data-start="620" data-end="623">S</code>는 대문자 알파벳(<code data-start="633" data-end="638">A~Z</code>)과 소문자 알파벳(<code data-start="649" data-end="654">a~z</code>)으로만 이루어져 있어요!</p></div><h3>출력</h3><div class="boj-content"><p data-start="680" data-end="716">첫째 줄에 문자열에 등장한 알파벳을 중복 없이 정렬하여 출력해요.</p><p data-start="864" data-end="897">
+</p><p data-start="718" data-end="746">둘째 줄에 등장하지 않은 알파벳의 개수를 출력해요. (총 알파벳 개수는 26 * 2 = 52개이다.)</p></div><div class="sample-section"><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">10
+HelloWorld</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">HWdelor
+45</pre></div></div><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">6
+AaBbCc</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">ABCabc
+46</pre></div></div></div><div class="problem-source" style="margin-top: 24px; padding: 10px 14px; border-radius: 6px; font-size: 13px;"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 만든 사람</div><div>광주과학고등학교 · <a href="https://woojoon.today/users/1112">1112 이진헌</a></div><div style="margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--border);"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 수정한 사람</div><div style="display: flex; flex-direction: column; gap: 4px;"><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"><strong>문제 공개</strong></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 06. 09. 20:40 · <a href="https://woojoon.today/users/1112" style="color: inherit;">1112 이진헌</a></span></div></div></div></div><hr><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap;"><h3 style="margin: 0px; cursor: pointer; user-select: none;">▸ 전체 제출 현황</h3><span class="muted" style="font-size: 13px;">시도 <b>6</b>명 · 성공 <b>6</b>명 · 제출 <b>11</b>건 · AC <b>6</b>건</span></div></div>
+</div>
+</body>
+</html>

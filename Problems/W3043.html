@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="https://woojoon.today/">
+<link rel="stylesheet" href="https://woojoon.today/assets/index-8us7ZMJe.css">
+</head>
+<body>
+<div class="container">
+<div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Gold IV" style="background: rgb(236, 154, 0);">골드 4</span><h2 title="🎵 검은 고양이 짜스 짜스 짜스 귀여운 나의 친구는 검은 고양이 🎵" style="margin: 0px;">MSPC_E · 🎵 검은 고양이 짜스 짜스 짜스 귀여운 나의 친구는 검은 고양이 🎵</h2><span title="인터랙티브 — 채점 프로그램과 실시간으로 입출력을 주고받으며 푸는 문제입니다. 출력 후 반드시 flush 하세요." style="display: inline-flex; align-items: center; gap: 4px; border-radius: 4px; font-weight: 700; line-height: 1.4; white-space: nowrap; background: rgb(13, 148, 136); color: rgb(255, 255, 255); padding: 3px 9px; font-size: 12px;">인터랙티브</span></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 10초 · 메모리 제한 67MB</span></div><hr><h3>문제</h3><div class="boj-content"><img src="https://woojoon.today/static/images/upload_9711ec26e3260ac46a4b.png" alt="" style="max-width:67%"><br>
+아주 심보가 못된 <a href="https://namu.wiki/w/%EC%82%AC%EC%9A%A9%EC%9E%90:misemise#s-1.15">야르야르</a>가 짜스를 납치해 출구 없는 미로공원에 가둬 버렸다. 짜스는 물 없이 10초밖에 못 버티기 때문에 신속하게 구출해야 한다. <a href="https://namu.wiki/w/%EC%82%AC%EC%9A%A9%EC%9E%90:misemise#s-1.1">미세미세</a>는 미로의 (0, 0) 위치에 있는 <a href="https://namu.wiki/w/%EC%82%AC%EC%9A%A9%EC%9E%90:misemise#s-1.12">코딩봇</a>을 조종하여 짜스를 구출하기로 했다. 코딩봇은 초음파센서를 탑재하고 있기 때문에 상하좌우로 몇 칸 떨어진 곳에 벽이 있는지 정확하게 알 수 있다. 미세미세는 코딩봇이 초음파센서로부터 얻은 정보를 바탕으로 코딩봇에게 이동하는 명령을 내려야 한다. 코딩봇은 5000칸을 초과하여 움직이면 배터리가 다 떨어지기 때문에 효율적으로 움직여야 한다. 미세미세는 프문을 안 들었기 때문에 어떻게 해야 할지 감을 잡지 못하고 있다. 여러분이 미세미세를 도와줘서 짜스를 구출하자!</div><h3>입력</h3><div class="boj-content">첫째 줄에 미로공원의 세로 길이 n과 가로 길이 m이 공백을 사이에 두고 주어진다. n, m은 2 이상 50 이하의 자연수이다.<br>
+그 뒤 <code>a b c d</code>와 같은 형식으로 입력이 들어온다. a, b, c, d는 각각 위, 아래, 왼쪽, 오른쪽 벽과 코딩봇 사이의 거리를 나타낸다. 현재 코딩봇이 있는 칸에 짜스가 있으면 <code>Success</code>가 입력으로 들어오며 이 경우 프로그램을 종료해야 한다. 코딩봇의 배터리가 다 되었다면 <code>No battery</code>가 입력으로 들어오며 이 경우 프로그램을 종료해야 한다.<br>
+미로를 격자 그래프로 나타냈을 때 연결 요소의 개수가 1이며 싸이클이 없음이 보장된다. 미로의 테두리는 모두 벽으로 막혀 있음이 보장된다.</div><h3>출력</h3><div class="boj-content">코딩봇의 명령을 출력한다. 코딩봇은 <code>up</code>, <code>down</code>, <code>left</code>, <code>right</code> 명령을 수행할 수 있으며 각각 상하좌우로 1칸 이동하는 명령이다. 코딩봇이 벽과 충돌하는 경우 WA를 받는다.<br>
+<p><b>중요:</b> 매 출력 후 반드시 출력 버퍼를 비우세요(flush).<br>
+- Python: <code>print(x, flush=True)</code><br>
+- C++: <code>cout &lt;&lt; x &lt;&lt; endl;</code> (endl 이 flush 함) 또는 <code>cout &lt;&lt; x &lt;&lt; "
+"; cout.flush();</code></p>
+<h3>인터랙션 예시</h3>
+예시에서 미로는 그림과 같다. <br>
+입력: <code>4 6</code><br>
+입력: <code>0 1 0 0</code><br>
+출력: <code>down</code><br>
+입력: <code>1 0 0 2</code><br>
+출력: <code>right</code><br>
+입력: <code>1 0 1 1</code><br>
+출력: <code>right</code><br>
+입력: <code>0 1 2 0</code><br>
+(...)<br>
+출력: <code>down</code><br>
+입력: <code>2 1 0 0</code><br>
+입력: <code>Success</code></div><div class="problem-source" style="margin-top: 24px; padding: 10px 14px; border-radius: 6px; font-size: 13px;"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 만든 사람</div><div>광주과학고등학교 · <a href="https://woojoon.today/users/3612">3612 정영록</a></div><div style="margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--border);"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 수정한 사람</div><div style="display: flex; flex-direction: column; gap: 4px;"><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"><strong>`</strong></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 11. 10. 13:19 · <a href="https://woojoon.today/users/3612" style="color: inherit;">3612 정영록</a></span></div></div></div></div><hr><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap;"><h3 style="margin: 0px; cursor: pointer; user-select: none;">▸ 전체 제출 현황</h3><span class="muted" style="font-size: 13px;">시도 <b>1</b>명 · 성공 <b>1</b>명 · 제출 <b>35</b>건 · AC <b>26</b>건</span></div></div>
+</div>
+</body>
+</html>

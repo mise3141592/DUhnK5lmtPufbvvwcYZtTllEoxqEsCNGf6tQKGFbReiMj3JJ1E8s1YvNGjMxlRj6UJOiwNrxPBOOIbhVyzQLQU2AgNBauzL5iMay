@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="https://woojoon.today/">
+<link rel="stylesheet" href="https://woojoon.today/assets/index-8us7ZMJe.css">
+</head>
+<body>
+<div class="container">
+<div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Gold V" style="background: rgb(236, 154, 0);">골드 5</span><h2 title="demon list (Hard)" style="margin: 0px;">#3076번 · demon list (Hard)</h2></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 3초 · 메모리 제한 256MB</span></div><hr><h3>문제</h3><div class="boj-content"><img src="https://woojoon.today/static/images/upload_0c738b800723c4d41419.png" alt="" style="max-width:100%">
+<p>
+Geometry Dash에는 매우 어려운 맵들을 순위대로 정리한 <strong>Extreme Demonlist</strong>가 있다.
+각 맵에는 난이도를 나타내는 여러 개의 <strong>Frame Perfect Click</strong> 개수가 기록되어 있다.
+</p>
+
+<p>
+이 문제에서는 각 맵마다 다음 세 가지 값이 주어진다.
+</p>
+
+<ul>
+  <li>60fps 기준 Frame Perfect Click 개수</li>
+  <li>120fps 기준 Frame Perfect Click 개수</li>
+  <li>240fps 기준 Frame Perfect Click 개수</li>
+</ul>
+
+<p>
+FPS가 높을수록 한 프레임의 시간이 짧아지므로 더 정밀한 입력이 필요하다.
+따라서 맵의 객관적 난이도 점수 <strong>S</strong>는 다음과 같이 계산한다.
+</p>
+
+<pre><code>S = 60fps 클릭 수 × 1 + 120fps 클릭 수 × 2 + 240fps 클릭 수 × 4</code></pre>
+
+<p>
+처음 Demonlist는 객관적 난이도 점수 <strong>S</strong>가 높은 맵이 더 높은 순위가 되도록 정렬된다.
+만약 점수 <strong>S</strong>가 같다면 맵 이름이 사전순으로 빠른 맵이 더 높은 순위가 된다.
+</p>
+
+<p>
+이렇게 정해진 처음 순위를 <strong>baseRank</strong>라고 한다.
+각 맵은 처음에 자신의 <strong>baseRank</strong>를 하나의 기본 의견으로 가진다.
+</p>
+
+<p>
+이후 실제로 어떤 사람이 맵을 클리어하면, 그 사람은 다음과 같은 문장으로 의견을 낸다.
+</p>
+
+<pre><code>I cleared [맵이름] and I think it should be #순위.</code></pre>
+
+<p>
+예를 들어 다음 문장은 <strong>Acheron</strong>이라는 맵이 <strong>1등</strong> 정도가 적당하다는 뜻이다.
+</p>
+
+<pre><code>I cleared [Acheron] and I think it should be #1.</code></pre>
+
+<p>
+어떤 맵에 대해 의견이 들어오면, 그 맵의 의견 목록에 순위 <strong>r</strong>이 추가된다.
+맵의 현재 예상 순위값 <strong>E</strong>는 다음과 같이 계산한다.
+</p>
+
+<pre><code>E = 의견 순위의 합 / 의견 개수</code></pre>
+
+<p>
+현재 Demonlist는 다음 기준으로 다시 정렬된다.
+</p>
+
+<ol>
+  <li>예상 순위값 <strong>E</strong>가 작은 맵이 더 높은 순위이다.</li>
+  <li><strong>E</strong>가 같다면 객관적 난이도 점수 <strong>S</strong>가 높은 맵이 더 높은 순위이다.</li>
+  <li>그것도 같다면 실제 클리어 의견을 더 많이 받은 맵이 더 높은 순위이다.</li>
+  <li>그것도 같다면 맵 이름이 사전순으로 빠른 맵이 더 높은 순위이다.</li>
+</ol>
+
+<p>
+쿼리가 들어올 때마다 해당 의견을 반영한 뒤,
+현재 Demonlist의 1등 맵과 방금 의견이 들어온 맵의 현재 순위를 출력하라.
+</p></div><h3>입력</h3><div class="boj-content"><p>
+첫째 줄에 맵의 개수 <strong>n</strong>과 쿼리의 개수 <strong>q</strong>가 주어진다.
+</p>
+
+<pre><code>n q</code></pre>
+
+<p>
+다음 <strong>n</strong>개의 줄에는 맵 이름과 세 종류의 Frame Perfect Click 개수가 주어진다.
+</p>
+
+<pre><code>name f60 f120 f240</code></pre>
+
+<p>
+그다음 <strong>q</strong>개의 줄에는 클리어자의 의견이 문장 형태로 주어진다.
+</p>
+
+<pre><code>I cleared [name] and I think it should be #r.</code></pre>
+
+<p>
+이는 누군가 <strong>name</strong>이라는 맵을 클리어했고,
+그 사람이 이 맵은 <strong>r</strong>등 정도가 적당하다고 의견을 냈다는 뜻이다.
+</p>
+
+<ul>
+  <li>1 ≤ n ≤ 2000</li>
+  <li>1 ≤ q ≤ 2000</li>
+  <li>1 ≤ r ≤ n</li>
+  <li>0 ≤ f60, f120, f240 ≤ 100000</li>
+  <li>맵 이름은 알파벳 대소문자와 숫자로만 이루어진 공백 없는 문자열이다.</li>
+  <li>맵 이름의 길이는 1 이상 20 이하이다.</li>
+  <li>같은 이름의 맵은 두 번 이상 주어지지 않는다.</li>
+  <li>쿼리로 주어지는 맵 이름은 반드시 처음에 주어진 맵 중 하나이다.</li>
+  <li>모든 쿼리 문장은 반드시 주어진 형식과 정확히 일치한다.</li>
+</ul></div><h3>출력</h3><div class="boj-content"><p>
+각 쿼리마다 의견을 반영한 뒤, 한 줄에 두 값을 출력한다.
+</p>
+
+<pre><code>현재_1등_맵_이름 방금_의견이_들어온_맵의_현재_순위</code></pre>
+
+<p>
+순위는 1부터 시작한다.
+</p></div><div class="sample-section"><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">5 6
+Aeternus 212 78 3
+TidalWave 200 1 0
+Kyouki 6 14 10
+SakupenCircles 8 9 7
+Bloodbath 10 10 10
+I cleared [Aeternus] and I think it should be #1.
+I cleared [Kyouki] and I think it should be #1.
+I cleared [Aeternus] and I think it should be #1.
+I cleared [TidalWave] and I think it should be #4.
+I cleared [Bloodbath] and I think it should be #2.
+I cleared [TidalWave] and I think it should be #1.</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">Aeternus 1
+Aeternus 3
+Aeternus 1
+Aeternus 3
+Aeternus 4
+Aeternus 3</pre></div></div></div><div class="problem-source" style="margin-top: 24px; padding: 10px 14px; border-radius: 6px; font-size: 13px;"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 만든 사람</div><div>광주과학고등학교 · <a href="https://woojoon.today/users/1306">1306 류시우</a></div><div style="margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--border);"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 수정한 사람</div><div style="display: flex; flex-direction: column; gap: 4px;"><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"><strong>1</strong></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 12. 15. 20:23 · <a href="https://woojoon.today/users/3612" style="color: inherit;">3612 정영록</a></span></div><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 06. 01. 20:27 · <a href="https://woojoon.today/users/1113" style="color: inherit;">1113 이혁환</a></span></div><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 06. 01. 16:22 · <a href="https://woojoon.today/users/1306" style="color: inherit;">1306 류시우</a></span></div></div></div></div><hr><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap;"><h3 style="margin: 0px; cursor: pointer; user-select: none;">▸ 전체 제출 현황</h3><span class="muted" style="font-size: 13px;">시도 <b>2</b>명 · 성공 <b>2</b>명 · 제출 <b>4</b>건 · AC <b>4</b>건</span></div></div>
+</div>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="https://woojoon.today/">
+<link rel="stylesheet" href="https://woojoon.today/assets/index-8us7ZMJe.css">
+</head>
+<body>
+<div class="container">
+<div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Diamond IV" style="background: rgb(0, 180, 252);">다이아몬드 4</span><h2 title="NLW 맵 EX (150점)" style="margin: 0px;">#3829번 · NLW 맵 EX (150점)</h2></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 2초 · 메모리 제한 256MB</span></div><hr><h3>문제</h3><div class="boj-content">Geometry Dash에서 NLW(Non-Listworthy) 맵은 출시되고 단 한 번도 m위 안에 든 적 없는 맵이다. 예를 들어 m=3이고 맵의 난이도가 (출시된 순서대로) 100, 200, 300, 89, 350, 120, 400, 299이면 NLW맵은 난이도가 89, 120, 299인 맵이다. 하지만, 리스트 관리자는 맵의 난이도를 바꿀 수 있다. 다음 n개의 쿼리를 처리하자.<br>1 ℓ a: 이름이 ℓ이고 난이도가 a인 맵을 출시한다.<br>2&nbsp;ℓ b: 리스트에 이름이 ℓ인 맵의 난이도를 b로 바꾼다. 리스트에 이름이 ℓ인 맵은 항상 유일하게 존재함이 보장된다.<br>0: 이 쿼리가 입력된 시점에서 NLW 맵의 개수를 출력한다.<div><span style="font-weight: bold;">3&nbsp;<span style="color: var(--text);">ℓ</span><span style="color: var(--text);">: 이 쿼리가 입력된 시점에서 이름이&nbsp;</span><span style="color: var(--text);">ℓ인</span><span style="color: var(--text);">&nbsp;맵이 NLW이면 Yes, 아니면 No를 출력한다.&nbsp;</span><span style="color: var(--text);">리스트에 이름이 ℓ인 맵은 항상 유일하게 존재함이 보장된다.</span></span></div><div><span style="font-weight: bold;">4&nbsp;<span style="color: var(--text);">ℓ</span><span style="color: var(--text);">: 이 쿼리가 입력된 시점에서 이름이&nbsp;</span><span style="color: var(--text);">ℓ</span><span style="color: var(--text);">인 맵의 등수를 출력한다.&nbsp;</span><span style="color: var(--text);">리스트에 이름이 ℓ인 맵은 항상 유일하게 존재함이 보장된다.</span></span></div></div><h3>입력</h3><div class="boj-content">첫째 줄에 쿼리의 개수 n과 문제에서 주어진 m이 입력된다. (1 ≤ m ≤ n, 1 ≤ n ≤ 100,000) 둘째 줄부터 n개의 줄에 걸쳐 쿼리가 입력된다. 맵의 난이도는 1,000,000,000 이하의 자연수이다. 항상 리스트의 어느 두 맵도 난이도가 같지 않다.</div><h3>출력</h3><div class="boj-content">각각의 출력 쿼리에 대해 답을 출력한다.</div><h3>서브태스크</h3><div class="boj-content"><table><thead><tr><th>번호</th><th>배점</th><th style="text-align:left">제한 조건</th></tr></thead><tbody><tr><td>1</td><td>3</td><td style="text-align:left">1 ≤ m ≤ n, 1 ≤ n ≤ 20</td></tr><tr><td>2</td><td>11</td><td style="text-align:left">1 ≤ m ≤ n, 1 ≤ n ≤ 1,000</td></tr><tr><td>3</td><td>17</td><td style="text-align:left">1 ≤ n ≤ 100,000, 1 ≤ mn ≤ 100,000</td></tr><tr><td>4</td><td>10</td><td style="text-align:left">0, 3번 쿼리는 주어지지 않는다.</td></tr><tr><td>5</td><td>29</td><td style="text-align:left">0번 쿼리는 주어지지 않는다.</td></tr><tr><td>6</td><td>15</td><td style="text-align:left">2번 쿼리는 주어지지 않는다.</td></tr><tr><td>7</td><td>18</td><td style="text-align:left">4번 쿼리는 주어지지 않는다.</td></tr><tr><td>8</td><td>47</td><td style="text-align:left">추가 제약 조건이 없다.</td></tr></tbody></table></div><div class="sample-section"><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">16 2
+1 Thinking_Space_2 100
+1 Amethyst 90
+1 Tidal_Wave 80
+1 Flamewall 70
+4 Flamewall
+3 Flamewall
+0
+2 Flamewall 95
+0
+4 Flamewall
+2 Thinking_Space_2 50
+3 Thinking_Space_2
+2 Flamewall 40
+3 Flamewall
+3 Tidal_Wave
+0</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">4
+Yes
+2
+1
+2
+No
+No
+No
+0</pre></div></div></div><div class="problem-source" style="margin-top: 24px; padding: 10px 14px; border-radius: 6px; font-size: 13px;"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 만든 사람</div><div>광주과학고등학교 · <a href="https://woojoon.today/users/3612">3612 정영록</a></div><div style="margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--border);"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 수정한 사람</div><div style="display: flex; flex-direction: column; gap: 4px;"><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"><strong>`</strong></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 10. 31. 13:33 · <a href="https://woojoon.today/users/3612" style="color: inherit;">3612 정영록</a></span></div></div></div></div><hr><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap;"><h3 style="margin: 0px; cursor: pointer; user-select: none;">▸ 전체 제출 현황</h3><span class="muted" style="font-size: 13px;">시도 <b>1</b>명 · 성공 <b>1</b>명 · 제출 <b>11</b>건 · AC <b>6</b>건</span></div></div>
+</div>
+</body>
+</html>

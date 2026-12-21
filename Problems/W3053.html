@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="https://woojoon.today/">
+<link rel="stylesheet" href="https://woojoon.today/assets/index-8us7ZMJe.css">
+</head>
+<body>
+<div class="container">
+<div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Silver III" style="background: rgb(67, 95, 122);">실버 3</span><h2 title="별자리 연결" style="margin: 0px;">#3053번 · 별자리 연결</h2></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 1초 · 메모리 제한 128MB</span></div><hr><h3>문제</h3><div class="boj-content">밤하늘에는 N개의 별이 있다. 각 별은 2차원 평면 위의 한 점으로 표현된다.
+
+천문학자 진헌이는 서로 가까운 별들을 연결하여 별자리를 만들고자 한다. 두 별 사이의 거리가 D 이하이면 직접 연결할 수 있다.
+
+별자리란 직접 또는 간접적으로 연결된 별들의 집합이다.
+
+주어진 별들의 위치와 거리 제한 D가 주어질 때, 전체 밤하늘에 존재하는 별자리의 개수를 구하여라.
+
+<p>
+두 별 사이의 거리가 D 이하이면 두 별을 직접 연결할 수 있다.
+</p>
+
+<p>
+별자리는 직접 또는 간접적으로 연결된 별들의 집합을 의미한다.
+예를 들어 A와 B가 연결되어 있고, B와 C가 연결되어 있다면
+A와 C가 직접 연결되어 있지 않더라도 A, B, C는 같은 별자리에 속한다.
+</p>
+
+<p>
+어떤 별이 다른 어떤 별과도 연결되어 있지 않은 경우,
+그 별 하나만으로도 하나의 별자리로 간주한다.
+즉, 별자리의 크기는 1 이상일 수 있다.
+</p>
+
+<p>
+다음 예시를 살펴보자.
+</p>
+
+<pre>3 5
+0 0
+3 4
+100 100
+</pre>
+
+<p>
+첫 번째 별과 두 번째 별의 거리는 정확히 5이므로 연결된다.
+세 번째 별은 다른 어떤 별과도 연결되지 않는다.
+따라서 다음과 같은 두 개의 별자리가 존재한다.
+</p>
+
+<pre>{1, 2}
+{3}
+</pre>
+
+<p>
+정답은 2이다.
+</p>
+
+<p>
+또한 별이 하나만 존재하는 경우에도 그 별 자체가 하나의 별자리가 된다.
+</p>
+
+<img src="https://woojoon.today/static/images/upload_6c2729bc7870176f6b59.png" alt="" style="max-width:100%">
+출처 구글</div><h3>입력</h3><div class="boj-content"><p>
+첫째 줄에 별의 개수 N과 거리 제한 D가 주어진다.<br>
+둘째 줄부터 N개의 줄에 걸쳐 각 별의 좌표 x, y가 주어진다.
+</p>
+
+<ul>
+    <li>1 ≤ N ≤ 1000</li>
+    <li>1 ≤ D ≤ 1,000,000</li>
+    <li>-1,000,000 ≤ x, y ≤ 1,000,000</li>
+    <li>모든 별의 위치는 서로 다르다.</li>
+</ul></div><h3>출력</h3><div class="boj-content"><p>
+별자리의 개수를 출력한다.
+</p></div><div class="sample-section"><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">1 100
+0 0</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">1</pre></div></div><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">5 10
+0 0
+1 1
+2 2
+3 3
+4 4</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">1</pre></div></div></div><div class="problem-source" style="margin-top: 24px; padding: 10px 14px; border-radius: 6px; font-size: 13px;"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 만든 사람</div><div>광주과학고등학교 · <a href="https://woojoon.today/users/1112">1112 이진헌</a></div><div style="margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--border);"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 수정한 사람</div><div style="display: flex; flex-direction: column; gap: 4px;"><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"><strong>테케 오류</strong></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 06. 13. 14:08 · <a href="https://woojoon.today/users/3612" style="color: inherit;">3612 정영록</a></span></div><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 06. 02. 20:01 · <a href="https://woojoon.today/users/1113" style="color: inherit;">1113 이혁환</a></span></div><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 05. 31. 11:42 · <a href="https://woojoon.today/users/1112" style="color: inherit;">1112 이진헌</a></span></div></div></div></div><hr><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap;"><h3 style="margin: 0px; cursor: pointer; user-select: none;">▸ 전체 제출 현황</h3><span class="muted" style="font-size: 13px;">시도 <b>3</b>명 · 성공 <b>1</b>명 · 제출 <b>9</b>건 · AC <b>1</b>건</span></div></div>
+</div>
+</body>
+</html>
