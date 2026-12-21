@@ -1,0 +1,51 @@
+/* 대회 페이지 전용 스타일 (woojoon.today 스타일과 무관) */
+:root{
+  --bg:#0f1220; --panel:#171b2e; --panel-2:#1e2340; --line:#2a3052;
+  --text:#e8eaf6; --muted:#8e94b8; --accent:#4fd1c5; --accent-ink:#06201d;
+}
+body.teal  {--accent:#4fd1c5; --accent-ink:#06201d;}
+body.violet{--accent:#a78bfa; --accent-ink:#1a1033;}
+body.amber {--accent:#fbbf24; --accent-ink:#2a1c02;}
+*{box-sizing:border-box}
+html{color-scheme:dark}
+body{margin:0;background:radial-gradient(1200px 500px at 50% -200px,#1b2147 0%,var(--bg) 60%) no-repeat,var(--bg);
+  color:var(--text);font:16px/1.6 "Pretendard","Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+  min-height:100vh}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:40px 20px 72px}
+.crumb{font-size:14px;color:var(--muted);display:flex;gap:8px;align-items:center;margin-bottom:28px}
+.crumb a:hover{color:var(--accent)}
+h1{font-size:clamp(26px,5vw,38px);line-height:1.25;margin:0 0 8px;letter-spacing:-.02em;word-break:keep-all;overflow-wrap:anywhere}
+.sub{color:var(--muted);margin:0 0 32px}
+.badge{display:inline-block;background:var(--accent);color:var(--accent-ink);font-weight:800;font-size:12px;
+  padding:3px 10px;border-radius:999px;letter-spacing:.04em;margin-bottom:14px}
+
+/* 대회 목록 카드 */
+.cards{display:grid;gap:16px}
+.card{display:flex;align-items:center;gap:18px;padding:20px 22px;background:var(--panel);border:1px solid var(--line);
+  border-left:5px solid var(--accent);border-radius:14px;transition:transform .12s,background .12s,border-color .12s}
+.card:hover{transform:translateY(-2px);background:var(--panel-2);border-color:var(--accent)}
+.card .no{font-weight:800;font-size:13px;color:var(--accent);letter-spacing:.08em;min-width:34px}
+.card .name{font-size:19px;font-weight:700;flex:1;overflow-wrap:anywhere}
+.card .meta{color:var(--muted);font-size:14px;white-space:nowrap}
+.card .go{color:var(--accent);font-size:20px}
+
+/* 문제 목록 */
+.plist{list-style:none;margin:0;padding:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--panel)}
+.plist li+li{border-top:1px solid var(--line)}
+.plist a{display:grid;grid-template-columns:44px 84px 1fr;align-items:center;gap:12px;padding:14px 18px;transition:background .12s}
+.plist a:hover{background:var(--panel-2)}
+.plist .L{display:grid;place-items:center;width:32px;height:32px;border-radius:8px;background:var(--accent);
+  color:var(--accent-ink);font-weight:800}
+.plist .id{color:var(--muted);font-variant-numeric:tabular-nums;font-size:14px}
+.plist .t{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.plist a:hover .t{color:var(--accent)}
+footer{margin-top:36px;color:var(--muted);font-size:13px;text-align:center}
+@media (max-width:560px){
+  .card{flex-wrap:wrap}.card .meta{width:100%;order:3}
+  .plist a{grid-template-columns:38px 1fr;grid-template-rows:auto auto}
+  .plist .id{grid-column:2;grid-row:1;font-size:12px}.plist .t{grid-column:2;grid-row:2;white-space:normal}
+  .plist .L{grid-row:1/3}
+}
+
+.card.teal{--accent:#4fd1c5}.card.violet{--accent:#a78bfa}.card.amber{--accent:#fbbf24}
