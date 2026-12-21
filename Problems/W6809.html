@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="https://woojoon.today/">
+<link rel="stylesheet" href="https://woojoon.today/assets/index-8us7ZMJe.css">
+</head>
+<body>
+<div class="container">
+<div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Bronze IV" style="background: rgb(173, 86, 0);">브론즈 4</span><h2 title="영록이의 C++교실 3교시" style="margin: 0px;">Cpp_3 · 영록이의 C++교실 3교시</h2></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 133ms · 메모리 제한 256MB</span></div><hr><h3>문제</h3><div class="boj-content">오늘은 빠른 입출력을 배워 볼 거다. 파이썬에서 빠른 입출력을 어떻게 하는지는 알고 있지?&nbsp;<div>미세미세: import sys input = sys.stdin.readline 이렇게 하는겁니다.&nbsp;</div><div>C++에서 빠른 입출력을 하려면 아래와 같은 코드를 끼워 넣어야 한다.<pre>ios_base::sync_with_stdio(false);
+cin.tie(nullptr);
+cout.tie(nullptr);
+</pre>이렇게 되면 아래의 템플릿이 완성된다.
+<pre>#include &lt;bits/stdc++.h&gt;<iostream>
+using namespace std;
+int main(){
+    ios_base::sync_with_stdio(false);
+    cin.tie(nullptr);
+    cout.tie(nullptr);
+    
+    return 0;
+}</iostream></pre>이제 입력이 많아도 빠르게 처리할 수 있을 것이다. 문제를 풀 때 많이 사용되므로 꼭 알아두자. 출력할 때 endl을 사용하면 시간 초과가 날 수 있으니 주의하자.</div></div><h3>입력</h3><div class="boj-content">첫 줄에 테스트케이스의 개수 T가 주어진다. T는 최대 1000000이다. 다음 T줄에는 각각 두 정수 A와 B가 주어진다. A와 B는 1 이상, 1,000 이하이다.</div><h3>출력</h3><div class="boj-content"><div>각 테스트케이스마다 A+B를 한 줄에 하나씩 순서대로 출력한다.</div></div><div class="sample-section"><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">5
+1 1
+12 34
+5 500
+40 60
+1000 1000</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">2
+46
+505
+100
+2000</pre></div></div></div><div class="problem-source" style="margin-top: 24px; padding: 10px 14px; border-radius: 6px; font-size: 13px;"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 만든 사람</div><div>광주과학고등학교 · <a href="https://woojoon.today/users/3612">3612 정영록</a></div><div style="margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--border);"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 수정한 사람</div><div style="display: flex; flex-direction: column; gap: 4px;"><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"><strong>1</strong></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 11. 10. 22:38 · <a href="https://woojoon.today/users/3612" style="color: inherit;">3612 정영록</a></span></div></div></div></div><hr><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap;"><h3 style="margin: 0px; cursor: pointer; user-select: none;">▸ 전체 제출 현황</h3><span class="muted" style="font-size: 13px;">시도 <b>6</b>명 · 성공 <b>6</b>명 · 제출 <b>21</b>건 · AC <b>11</b>건</span></div></div>
+</div>
+</body>
+</html>

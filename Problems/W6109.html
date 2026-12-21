@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="https://woojoon.today/">
+<link rel="stylesheet" href="https://woojoon.today/assets/index-8us7ZMJe.css">
+</head>
+<body>
+<div class="container">
+<div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Bronze III" style="background: rgb(173, 86, 0);">브론즈 3</span><h2 title="제곱근과 거듭제곱" style="margin: 0px;">#6109번 · 제곱근과 거듭제곱</h2></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 1초 · 메모리 제한 128MB</span></div><hr><h3>문제</h3><div class="boj-content"><h3 data-start="1297" data-end="1306" class="PDq2pG_selectionAnchorContainer">문제 설명<span aria-hidden="true" class="PDq2pG_selectionAnchor"></span></h3>
+<p data-start="1308" data-end="1328">두 실수 <code data-start="1313" data-end="1316">a</code>, <code data-start="1318" data-end="1321">b</code>가 주어진다.</p>
+<p data-start="1330" data-end="1347">다음 네 가지 값을 계산하시오.</p>
+<ol data-start="1349" data-end="1398">
+<li data-start="1349" data-end="1360">
+<code data-start="1352" data-end="1355">a</code>의 제곱근
+</li>
+<li data-start="1361" data-end="1374">
+<code data-start="1364" data-end="1367">a</code>의 <code data-start="1369" data-end="1372">b</code>제곱
+</li>
+<li data-start="1375" data-end="1386">
+<code data-start="1378" data-end="1381">a</code>의 절댓값
+</li>
+<li data-start="1387" data-end="1398">
+<code data-start="1390" data-end="1393">b</code>의 내림값
+</li>
+</ol>
+<p data-start="1400" data-end="1434">계산에는 파이썬의 <code data-start="1410" data-end="1416">math</code> 모듈에 포함된 함수를 사용한다.</p>
+<p data-start="1436" data-end="1455">사용해야 하는 함수는 다음과 같다.</p>
+<div class="group TyagGW_tableContainer"><div tabindex="-1" class="TyagGW_tableWrapper flex flex-col-reverse w-fit"><table data-start="1457" data-end="1574" class="w-fit min-w-(--thread-content-width)"><thead data-start="1457" data-end="1468"><tr data-start="1457" data-end="1468"><th data-start="1457" data-end="1462" data-col-size="sm" class="last:pe-10">계산</th><th data-start="1462" data-end="1468" data-col-size="sm" class="last:pe-10">함수</th></tr></thead><tbody data-start="1479" data-end="1574"><tr data-start="1479" data-end="1502"><td data-start="1479" data-end="1485" data-col-size="sm">제곱근</td><td data-col-size="sm" data-start="1485" data-end="1502"><code data-start="1487" data-end="1500">math.sqrt()</code></td></tr><tr data-start="1503" data-end="1526"><td data-start="1503" data-end="1510" data-col-size="sm">거듭제곱</td><td data-col-size="sm" data-start="1510" data-end="1526"><code data-start="1512" data-end="1524">math.pow()</code></td></tr><tr data-start="1527" data-end="1550"><td data-start="1527" data-end="1533" data-col-size="sm">절댓값</td><td data-col-size="sm" data-start="1533" data-end="1550"><code data-start="1535" data-end="1548">math.fabs()</code></td></tr><tr data-start="1551" data-end="1574"><td data-start="1551" data-end="1556" data-col-size="sm">내림</td><td data-start="1556" data-end="1574" data-col-size="sm"><code data-start="1558" data-end="1572">math.floor()</code></td></tr></tbody></table></div></div>
+<p data-start="1576" data-end="1596">각 결과를 한 줄에 하나씩 출력한다.</p></div><h3>입력</h3><div class="boj-content"><p data-start="1614" data-end="1645" class="PDq2pG_selectionAnchorContainer">첫째 줄에 두 실수 <code data-start="1625" data-end="1628">a</code>, <code data-start="1630" data-end="1633">b</code>가 공백으로 주어진다.<span aria-hidden="true" class="PDq2pG_selectionAnchor"></span></p>
+<ul data-start="1647" data-end="1684">
+<li data-start="1647" data-end="1663">
+<code data-start="1649" data-end="1663">1 ≤ a ≤ 10^6</code>
+</li>
+<li data-start="1664" data-end="1684">
+<code data-start="1666" data-end="1684">-10^6 ≤ b ≤ 10^6</code>
+</li>
+</ul>
+<p data-start="1686" data-end="1710"><code data-start="1686" data-end="1689">a</code>는 제곱근을 계산할 수 있는 양수이다.</p></div><h3>출력</h3><div class="boj-content"><p data-start="1728" data-end="1746" class="PDq2pG_selectionAnchorContainer">다음 순서대로 네 줄에 출력한다.</p><p data-start="1728" data-end="1746" class="PDq2pG_selectionAnchorContainer"><span style="background-color: rgb(241, 243, 245); color: rgb(199, 37, 78); font-family: D2Coding, &quot;Fira Code&quot;, Consolas, Menlo, &quot;Courier New&quot;, monospace; font-size: 13px;">sqrt(a)</span></p><p data-start="1728" data-end="1746" class="PDq2pG_selectionAnchorContainer"><span style="background-color: rgb(241, 243, 245); color: rgb(199, 37, 78); font-family: D2Coding, &quot;Fira Code&quot;, Consolas, Menlo, &quot;Courier New&quot;, monospace; font-size: 13px;">a^b</span></p><p data-start="1728" data-end="1746" class="PDq2pG_selectionAnchorContainer"><span style="background-color: rgb(241, 243, 245); color: rgb(199, 37, 78); font-family: D2Coding, &quot;Fira Code&quot;, Consolas, Menlo, &quot;Courier New&quot;, monospace; font-size: 13px;">fabs(b)</span></p><p data-start="1728" data-end="1746" class="PDq2pG_selectionAnchorContainer"><span style="background-color: rgb(241, 243, 245); color: rgb(199, 37, 78); font-family: D2Coding, &quot;Fira Code&quot;, Consolas, Menlo, &quot;Courier New&quot;, monospace; font-size: 13px;">floor(b)</span></p>
+<p data-start="1790" data-end="1819">실수 결과는 소수점 이하 <strong data-start="1804" data-end="1811">6자리</strong>까지 출력한다.</p>
+<p data-start="1821" data-end="1845">단, <code data-start="1824" data-end="1834">floor(b)</code>는 정수로 출력한다.</p></div><div class="sample-section"><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">9 2.5</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">3.000000
+243.000000
+2.500000
+2</pre></div></div></div><div class="problem-source" style="margin-top: 24px; padding: 10px 14px; border-radius: 6px; font-size: 13px;"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 만든 사람</div><div>광주과학고등학교 · <a href="https://woojoon.today/users/1112">1112 이진헌</a></div><div style="margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--border);"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 수정한 사람</div><div style="display: flex; flex-direction: column; gap: 4px;"><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"><strong>`</strong></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 09. 01. 14:41 · <a href="https://woojoon.today/users/3612" style="color: inherit;">3612 정영록</a></span></div></div></div></div><hr><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap;"><h3 style="margin: 0px; cursor: pointer; user-select: none;">▸ 전체 제출 현황</h3><span class="muted" style="font-size: 13px;">시도 <b>3</b>명 · 성공 <b>3</b>명 · 제출 <b>9</b>건 · AC <b>3</b>건</span></div></div>
+</div>
+</body>
+</html>

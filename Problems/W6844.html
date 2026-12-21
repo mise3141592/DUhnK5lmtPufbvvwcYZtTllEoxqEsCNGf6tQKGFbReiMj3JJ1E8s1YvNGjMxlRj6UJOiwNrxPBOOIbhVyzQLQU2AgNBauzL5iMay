@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="https://woojoon.today/">
+<link rel="stylesheet" href="https://woojoon.today/assets/index-8us7ZMJe.css">
+</head>
+<body>
+<div class="container">
+<div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Diamond III" style="background: rgb(0, 180, 252);">다이아몬드 3</span><h2 title="싼 비용" style="margin: 0px;">1144번 · 싼 비용</h2></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 2초 · 메모리 제한 128MB</span></div><hr><h3>문제</h3><div class="boj-content"><p>1*1크기의 정사각형으로 나누어진 N*M크기의 직사각형 종이가 있다. 각 칸에는 정수가 하나씩 쓰여져 있다. 이 숫자를 비용이라고 하자.</p>
+<p>이때, 가장 싼 연결된 칸의 집합을 찾는 프로그램을 작성하시오. 연결된 칸의 집합의 비용은 각 칸에 쓰여 있는 비용의 합이다.</p>
+<p>칸이 연결되어 있다는 말은 그 집합의 한 칸에서 다른 칸으로 집합에 포함된 인접한 칸을 통해서 모두 이동할 수 있다는 의미이고, 두 칸이 인접해 있다는 소리는, 같은 변을 공유할 때이다. 크기가 0인 집합도 올바른 집합이다.</p></div><h3>입력</h3><div class="boj-content"><p>첫째 줄에 N과 M이 주어진다. N과 M은 9보다 작거나 같은 자연수이다. 둘째 줄부터 N개의 줄에 숫자가 M개씩 주어진다. 각 숫자는 절댓값이 1000보다 작거나 같은 정수이다.</p></div><h3>출력</h3><div class="boj-content"><p>첫째 줄에 가장 싼 연결된 칸의 집합의 비용을 출력한다.</p></div><div class="sample-section"><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">2 2
+-10 1
+2 -10
+</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">-19
+</pre></div></div><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">3 3
+1 2 3
+4 5 6
+7 8 9
+</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">0
+</pre></div></div><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 3</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">2 3
+-5 100 -5
+-5 100 -5
+</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 3</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">-10
+</pre></div></div><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 4</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">6 5
+-1 -1 1 -1 -1
+-1 -1 1 -1 -1
+-1 -1 1 -1 -1
+99 99 99 99 99
+-1 -1 -1 -1 -1
+-1 -1 -1 -1 -1
+</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 4</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">-11
+</pre></div></div></div><div class="problem-source" style="margin-top: 24px; padding: 10px 14px; border-radius: 6px; font-size: 13px;"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 만든 사람</div><div>백준 온라인 저지 · <a href="https://www.acmicpc.net/problem/1144" target="_blank" rel="noreferrer">1144번 문제</a></div><div style="margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--border);"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 수정한 사람</div><div style="display: flex; flex-direction: column; gap: 4px;"><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"><strong>문제 공개</strong></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 09. 09. 10:24 · <a href="https://woojoon.today/users/3612" style="color: inherit;">3612 정영록</a></span></div></div></div></div><hr><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap;"><h3 style="margin: 0px; cursor: pointer; user-select: none;">▸ 전체 제출 현황</h3><span class="muted" style="font-size: 13px;">시도 <b>1</b>명 · 성공 <b>1</b>명 · 제출 <b>1</b>건 · AC <b>1</b>건</span></div></div>
+</div>
+</body>
+</html>

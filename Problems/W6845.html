@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="https://woojoon.today/">
+<link rel="stylesheet" href="https://woojoon.today/assets/index-8us7ZMJe.css">
+</head>
+<body>
+<div class="container">
+<div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Bronze I" style="background: rgb(173, 86, 0);">브론즈 1</span><h2 title="[클래스] 사막의 여우 Panzer" style="margin: 0px;">#6845번 · [클래스] 사막의 여우 Panzer</h2></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 1초 · 메모리 제한 128MB</span></div><hr><h3>문제</h3><div class="boj-content"><div><span style="color: var(--text);">에르빈 롬멜(Erwin Rommel)은 제2차 세계대전 북아프리카 전선에서 독일 아프리카 군단을 지휘한 장군이다. 열세한 병력으로 기갑부대를 과감하게 몰아붙이는 기동전을 펼쳐 연합군에게 '사막의 여우'라 불렸다. 그러나 그의 전차들을 끝내 멈춰 세운 것은 적군이 아니라 연료였다. 지중해 보급선이 끊기면서 아프리카 군단은 만성적인 연료 부족에 시달렸고, 엘 알라메인에서 후퇴한 뒤로는 끝내 주도권을 되찾지 못했다. 롬멜은 1944년 히틀러 암살 계획에 연루되었다는 혐의를 받고 자결을 강요당해 사망했다.</span></div><div><img src="https://woojoon.today/static/images/upload_94c224d63c4dfaa19cae.png" alt="" style="max-width:100%"></div><div>이제 그의 기갑부대를 코드로 옮겨 보자. 연료 탱크의 용량은 100이며, 1km를 움직일 때마다 연료 1을 쓴다.</div><div><br></div><div>Panzer 클래스를 구현하세요.</div><div><br></div><div>* `<code style="background:rgba(127,127,127,0.15);padding:1px 5px;border-radius:3px">__init__(self, f)</code>` — 위치 0, 연료 f 로 시작</div><div><span style="color: var(--text);">* `</span><span style="color: var(--text);"><code style="background:rgba(127,127,127,0.15);padding:1px 5px;border-radius:3px">advance(self, d)</code></span><span style="color: var(--text);">` — d km 전진. 연료가 부족하면 남은 연료만큼만 전진한다.</span></div><div>* `<code style="background:rgba(127,127,127,0.15);padding:1px 5px;border-radius:3px">retreat(self, d)</code>` — d km 후퇴. 연료가 부족하면 남은 연료만큼만, 위치가 0 미만이 되면 0까지만 후퇴한다.</div><div>* `<code style="background:rgba(127,127,127,0.15);padding:1px 5px;border-radius:3px">supply(self, f)</code>` — 연료를 f 보충 (단, 100 을 넘을 수 없음)</div><div>* `<code style="background:rgba(127,127,127,0.15);padding:1px 5px;border-radius:3px">position(self)</code>` — 현재 위치 반환</div><div>* `<code style="background:rgba(127,127,127,0.15);padding:1px 5px;border-radius:3px">fuel(self)</code>` — 현재 연료 반환</div><div><br></div><div>전진이든 후퇴든 실제로 움직인 거리만큼만 연료를 소모한다.</div><div><br></div><div>클래스만 제출하세요.</div><div><br></div><div>```</div><div># Panzer 클래스 구현</div><div></div><code style="background:rgba(127,127,127,0.15);padding:1px 5px;border-radius:3px"><div>p = Panzer(int(input()))</div><div>n = int(input())</div><div>for _ in range(n):</div><div>&nbsp; &nbsp; line = input().split()</div><div>&nbsp; &nbsp; if line[0] == "advance":</div><div>&nbsp; &nbsp; &nbsp; &nbsp; p.advance(int(line[1]))</div><div>&nbsp; &nbsp; elif line[0] == "retreat":</div><div>&nbsp; &nbsp; &nbsp; &nbsp; p.retreat(int(line[1]))</div><div>&nbsp; &nbsp; elif line[0] == "supply":</div><div>&nbsp; &nbsp; &nbsp; &nbsp; p.supply(int(line[1]))</div><div>print(p.position(), p.fuel())</div></code><div></div><div>```</div></div><h3>입력</h3><div class="boj-content">첫째 줄 초기 연료 f. 둘째 줄 명령 수 n. 다음 n줄에 advance d / retreat d / supply f.</div><h3>출력</h3><div class="boj-content">모든 명령을 처리한 뒤 최종 위치와 남은 연료를 공백으로 구분해 출력한다.</div><div class="sample-section"><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">73
+3
+retreat 37
+advance 30
+supply 18
+</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">30 61
+</pre></div></div><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">26
+1
+retreat 3
+</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">0 26
+</pre></div></div><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 3</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">86
+3
+supply 34
+advance 13
+advance 34
+</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 3</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">47 53
+</pre></div></div></div><div class="problem-source" style="margin-top: 24px; padding: 10px 14px; border-radius: 6px; font-size: 13px;"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 만든 사람</div><div>광주과학고등학교 · <a href="https://woojoon.today/users/1605">1605 김시호</a></div><div style="margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--border);"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 수정한 사람</div><div style="display: flex; flex-direction: column; gap: 4px;"><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"><strong>`</strong></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 09. 09. 20:40 · <a href="https://woojoon.today/users/1605" style="color: inherit;">1605 김시호</a></span></div></div></div></div><hr><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap;"><h3 style="margin: 0px; cursor: pointer; user-select: none;">▸ 전체 제출 현황</h3><span class="muted" style="font-size: 13px;">시도 <b>3</b>명 · 성공 <b>3</b>명 · 제출 <b>4</b>건 · AC <b>3</b>건</span></div></div>
+</div>
+</body>
+</html>

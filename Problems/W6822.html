@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="https://woojoon.today/">
+<link rel="stylesheet" href="https://woojoon.today/assets/index-8us7ZMJe.css">
+</head>
+<body>
+<div class="container">
+<div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Diamond IV" style="background: rgb(0, 180, 252);">다이아몬드 4</span><h2 title="Conspiracy" style="margin: 0px;">8202번 · Conspiracy</h2></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 1초 · 메모리 제한 128MB</span></div><hr><h3>문제</h3><div class="boj-content"><p>Hostile Bitotia launched a sneak attack on Byteotia and occupied a significant part of its territory. The King of Byteotia, Byteasar, intends to organise resistance movement in the occupied area. Byteasar naturally started with selecting the people who will form the skeleton of the movement. They are to be partitioned into two groups: the conspirators who will operate directly in the occupied territory, and the support group that will operate inside free Byteotia.</p>
+<p>There is however one issue - the partition has to satisfy the following conditions:</p>
+<ul>
+<li>Every pair of people from the support group have to know each other - this will make the whole group cooperative and efficient.</li>
+<li>The conspirators must not know each other.</li>
+<li>None of the groups may be empty, i.e., there has to be at least one conspirator and at least one person in the support group.</li>
+</ul>
+<p>Byteasar wonders how many ways there are of partitioning selected people into the two groups. And most of all, whether such partition is possible at all. As he has absolutely no idea how to approach this problem, he asks you for help.</p></div><h3>입력</h3><div class="boj-content"><p>The first line of the standard input holds one integer n (2 ≤ n ≤ 2,000), denoting the number of people engaged in forming the resistance movement. These people are numbered from 1 to n(for the sake of conspiracy!). The n lines that follow describe who knows who in the group. The i-th of these lines describes the acquaintances of the person &nbsp;with a sequence of integers separated by single spaces. The first of those numbers, k<sub>i</sub> (0 ≤ k<sub>i</sub> ≤ n-1), denotes the number of acquaintances of the person i. Next in the line there are k<sub>i</sub> integers a<sub>i,1</sub>,a<sub>i,2</sub>,…,a<sub>i,k<sub>i</sub></sub>&nbsp;- the numbers of i’s acquaintances. The numbers a<sub>ij</sub> are given in increasing order and satisfy 1 ≤ a<sub>ij</sub>&nbsp;≤ n, a<sub>ij</sub>&nbsp;≠ i. You may assume that if x occurs in the sequence a<sub>i</sub>(i.e., among i’s acquaintances), then also i occurs in the sequence a<sub>x</sub> (i.e., among x’s acquaintances).</p></div><h3>출력</h3><div class="boj-content"><p>In the first and only line of the standard output your program should print out one integer: the number of ways to partition selected people into the conspirators and the support group. If there is no partition satisfying aforementioned conditions, then 0 is obviously the right answer.</p></div><div class="sample-section"><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">4
+2 2 3
+2 1 3
+3 1 2 4
+1 3
+</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">3
+</pre></div></div></div><div class="problem-source" style="margin-top: 24px; padding: 10px 14px; border-radius: 6px; font-size: 13px;"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 만든 사람</div><div>백준 온라인 저지 · <a href="https://www.acmicpc.net/problem/8202" target="_blank" rel="noreferrer">8202번 문제</a></div><div style="margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--border);"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 수정한 사람</div><div style="display: flex; flex-direction: column; gap: 4px;"><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"><strong>문제 공개</strong></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 09. 08. 17:23 · <a href="https://woojoon.today/users/3612" style="color: inherit;">3612 정영록</a></span></div></div></div></div><hr><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap;"><h3 style="margin: 0px; cursor: pointer; user-select: none;">▸ 전체 제출 현황</h3><span class="muted" style="font-size: 13px;">시도 <b>1</b>명 · 성공 <b>1</b>명 · 제출 <b>1</b>건 · AC <b>1</b>건</span></div></div>
+</div>
+</body>
+</html>

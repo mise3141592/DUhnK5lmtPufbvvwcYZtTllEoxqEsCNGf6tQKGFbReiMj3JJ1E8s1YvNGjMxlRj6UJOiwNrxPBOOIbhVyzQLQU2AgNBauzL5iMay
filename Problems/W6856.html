@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="https://woojoon.today/">
+<link rel="stylesheet" href="https://woojoon.today/assets/index-8us7ZMJe.css">
+</head>
+<body>
+<div class="container">
+<div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Silver I" style="background: rgb(67, 95, 122);">실버 1</span><h2 title="[클래스] 친디트 Brigade" style="margin: 0px;">#6856번 · [클래스] 친디트 Brigade</h2></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 1초 · 메모리 제한 128MB</span></div><hr><h3>문제</h3><div class="boj-content"><div>여러 자식 객체를 한 컨테이너 클래스가 묶어 관리하는 문제입니다.</div><div><br></div><div>오드 윈게이트(Orde Wingate)는 영국 육군 준장이다. 그는 버마 정글에서 일본군 후방 깊숙이 침투해 보급로와 통신을 파괴하는 친디트 부대를 창설했다. 지상 보급로가 닿지 않는 곳까지 들어가 항공 투하만으로 버티는 장거리 침투 작전 개념을 사실상 처음 실전에 옮긴 사람이며, 오늘날 특수부대 교리의 원형으로 평가받는다. 1944년 항공기 추락으로 사망했다.</div><div><img src="https://woojoon.today/static/images/upload_76ee700c650319ddcfdb.png" alt="" style="max-width:100%"></div><div>이제 그의 침투부대를 코드로 옮겨 보자. 각 부대의 보급 한도는 100이며, 행군 1km마다 보급을 소모한다. 보급이 바닥나면 부대는 정글 속에서 와해된다.</div><div><br></div><div>Unit 클래스와, 이를 상속하는 GroundUnit · AirborneUnit, 그리고 이들을 관리하는 Brigade 클래스를 구현하세요.</div><div><br></div><div>* `<code style="background:rgba(127,127,127,0.15);padding:1px 5px;border-radius:3px">Unit.__init__(self, name)</code>` — 이름 name, 보급 100, 이동거리 0, 활동 상태로 시작</div><div>* `<code style="background:rgba(127,127,127,0.15);padding:1px 5px;border-radius:3px">march(self, d)</code>` — d km 행군. 1 km 당 보급 소모량은 자식마다 다르다. 보급이 모자라면 갈 수 있는 만큼만 간다. 행군 후 보급이 0 이 되면 부대는 와해되어 이후 모든 명령을 무시한다.</div><div>* `<code style="background:rgba(127,127,127,0.15);padding:1px 5px;border-radius:3px">resupply(self)</code>` — 보급을 회복한다. 회복량은 자식마다 다르며 100 을 넘을 수 없다.</div><div>* `<code style="background:rgba(127,127,127,0.15);padding:1px 5px;border-radius:3px">name(self)</code>` /&nbsp; `<code style="background:rgba(127,127,127,0.15);padding:1px 5px;border-radius:3px">supply(self)</code>` /&nbsp; `<code style="background:rgba(127,127,127,0.15);padding:1px 5px;border-radius:3px">distance(self)</code>` /&nbsp; `<code style="background:rgba(127,127,127,0.15);padding:1px 5px;border-radius:3px">alive(self)</code>`</div><div>* `<code style="background:rgba(127,127,127,0.15);padding:1px 5px;border-radius:3px">GroundUnit</code>` — 1 km 당 보급 1 소모, 재보급 +30</div><div>* `<code style="background:rgba(127,127,127,0.15);padding:1px 5px;border-radius:3px">AirborneUnit</code>` — 1 km 당 보급 2 소모, 재보급 +60</div><div>* `<code style="background:rgba(127,127,127,0.15);padding:1px 5px;border-radius:3px">Brigade.__init__(self)</code>` — 빈 여단</div><div>* `<code style="background:rgba(127,127,127,0.15);padding:1px 5px;border-radius:3px">add(self, unit)</code>` — 부대 편입</div><div>* `<code style="background:rgba(127,127,127,0.15);padding:1px 5px;border-radius:3px">march(self, name, d)</code>` /&nbsp; `<code style="background:rgba(127,127,127,0.15);padding:1px 5px;border-radius:3px">resupply(self, name)</code>` — 해당 이름의 부대에 명령 전달</div><div>* `<code style="background:rgba(127,127,127,0.15);padding:1px 5px;border-radius:3px">total(self)</code>` — 전체 부대의 이동거리 합 /&nbsp; `<code style="background:rgba(127,127,127,0.15);padding:1px 5px;border-radius:3px">active(self)</code>` — 아직 활동 중인 부대 수</div><div><br></div><div>클래스만 제출하세요.</div><div><br></div><div>```</div><div># Unit, GroundUnit, AirborneUnit, Brigade 클래스 구현</div><div></div><code style="background:rgba(127,127,127,0.15);padding:1px 5px;border-radius:3px"><div>b = Brigade()</div><div>n, m = map(int, input().split())</div><div>for _ in range(n):</div><div>&nbsp; &nbsp; kind, name = input().split()</div><div>&nbsp; &nbsp; if kind == "ground":</div><div>&nbsp; &nbsp; &nbsp; &nbsp; b.add(GroundUnit(name))</div><div>&nbsp; &nbsp; else:</div><div>&nbsp; &nbsp; &nbsp; &nbsp; b.add(AirborneUnit(name))</div><div>for _ in range(m):</div><div>&nbsp; &nbsp; line = input().split()</div><div>&nbsp; &nbsp; if line[0] == "march":</div><div>&nbsp; &nbsp; &nbsp; &nbsp; b.march(line[1], int(line[2]))</div><div>&nbsp; &nbsp; else:</div><div>&nbsp; &nbsp; &nbsp; &nbsp; b.resupply(line[1])</div><div>print(b.total(), b.active())</div></code><div></div><div>```</div></div><h3>입력</h3><div class="boj-content">첫째 줄 부대 수 n 과 명령 수 m. 다음 n줄에 ground 이름 / air 이름. 다음 m줄에 march 이름 d / resupply 이름.</div><h3>출력</h3><div class="boj-content">모든 명령을 처리한 뒤 전체 이동거리 합과 활동 중인 부대 수를 공백으로 구분해 출력한다.</div><div class="sample-section"><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">1 6
+ground U0
+march U0 48
+resupply U0
+march U0 39
+march U0 28
+resupply U0
+march U0 33
+</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">148 1
+</pre></div></div><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">2 1
+ground U0
+ground U1
+resupply U0
+</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">0 2
+</pre></div></div><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 3</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">3 5
+air U0
+air U1
+air U2
+march U1 26
+resupply U1
+resupply U0
+march U1 47
+march U1 37
+</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 3</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">76 2
+</pre></div></div></div><div class="problem-source" style="margin-top: 24px; padding: 10px 14px; border-radius: 6px; font-size: 13px;"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 만든 사람</div><div>광주과학고등학교 · <a href="https://woojoon.today/users/1605">1605 김시호</a></div></div><hr><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap;"><h3 style="margin: 0px; cursor: pointer; user-select: none;">▸ 전체 제출 현황</h3><span class="muted" style="font-size: 13px;">시도 <b>1</b>명 · 성공 <b>1</b>명 · 제출 <b>1</b>건 · AC <b>1</b>건</span></div></div>
+</div>
+</body>
+</html>

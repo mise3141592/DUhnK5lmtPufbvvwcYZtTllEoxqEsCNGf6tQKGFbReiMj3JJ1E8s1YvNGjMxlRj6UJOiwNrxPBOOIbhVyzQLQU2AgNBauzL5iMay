@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="https://woojoon.today/">
+<link rel="stylesheet" href="https://woojoon.today/assets/index-8us7ZMJe.css">
+</head>
+<body>
+<div class="container">
+<div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Diamond I" style="background: rgb(0, 180, 252);">다이아몬드 1</span><h2 title="Fireworks" style="margin: 0px;">12736번 · Fireworks</h2></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 2초 · 메모리 제한 512MB</span></div><hr><h3>문제</h3><div class="boj-content"><p>불꽃놀이는 축제에서 가장 재미있는 행사 중 하나이다. 불꽃놀이에서 가장 중요한 것은 한 스위치에 도화선으로 연결된 모든 폭약이 계획된 시각에 동시에 폭발해야 한다는 것이다. 폭약들은 위험한 것이라 스위치에서 먼 위치에 설치되어 있고 여러 조각의 도화선들로 스위치에 연결되어 있다. 하나의 스위치에 여러개의 폭약을 연결하기 위해 도화선들은 트리에서 간선들이 연결된 것과 같은 방식으로 연결되어 있다 [Figure 1]. 스위치에서 시작된 불씨는 도화선을 따라서 움직인다. 불씨가 도화선들이 이어진 연결점을 만나면 그 연결점에 이어진 모든 도화선으로 퍼져나간다. 불씨들이 움직이는 속도는 모두 동일하다. [Figure 1]에는 6개의 폭약 {E1, E2, ..., E6}가 연결된 상태와 각 도화선의 길이가 표현되어 있다. 괄호 안의 숫자는 스위치에서 시각 에 불씨가 생겼다고 가정했을 때 각 폭약이 폭발하는 시각이다.</p>
+<p style="text-align: center;"><img alt="" src="https://woojoon.today/static/images/boj_549ca630efda47fcf19f07366729d859.png" style="height:241px; width:317px"></p>
+<p style="text-align: center;">[Figure 1] 연결 상태</p>
+<p>불꽃놀이를 준비하는데 참여한 현민이 연결 상태를 하나 구성했다. 불행하게도, 현민이가 만든 연결 상태로는 모든 폭약이 동시에 폭발하지 않을 수 있다. 모든 폭약이 동시에 폭발하도록 하기 위해 일부 도화선들의 길이를 늘이거나 줄이려고 한다. 예를 들어, [Figure 1]의 모든 폭약이 시각 13에 폭발하게 하기 위해 도화선들의 길이를 [Figure 2]의 왼쪽에 있는 것과 같이 조정할 수 있다. 비슷하게, [Figure 1]의 폭약들이 모두 시각 14에 폭발하도록 하기 위해서는 [Figure 2]의 오른쪽에 있는 것과 같이 도화선의 길이를 조정할 수 있다.</p>
+<p style="text-align: center;"><img alt="" src="https://woojoon.today/static/images/boj_eea2f93bc4f8acd0f3b049292b3ce3ef.png" style="height:258px; width:586px"></p>
+<p style="text-align: center;">[Figure 2] 동시에 폭발하도록 하기 위해 도화선의 길이를 조정한 예</p>
+<p>도화선의 길이를 조정하는 비용은 조정 전후의 길이 차이의 절댓값이다. 예를 들어, [Figure 1]의 연결 상태가 [Figure 2]의 왼쪽과 같이 바뀐 경우 비용은 6이다. 만약 [Figure 1]의 연결 상태가 [Figure 2]의 오른쪽과 같이 바뀐다면 비용은 5이다.</p>
+<p>도화선의 길이를 0으로 줄이는 것도 가능하다. 이 경우 도화선들의 연결 상태는 그대로 유지된다.</p>
+<p>도화선들의 연결 상태를 입력으로 받아 모든 폭약이 동시에 폭발하도록 도화선들의 길이를 조정하는 최소 비용을 출력하는 프로그램을 작성하라.</p></div><h3>입력</h3><div class="boj-content"><p>모든 입력 값은 양의 정수이다. 연결점의 수를 N이라고 하고 폭약의 수를 M이라고 하자. (1 ≤ N+M ≤ 300,000) 각 연결점은 1부터 N까지의 자연수로 번호가 붙어 있다. 스위치는 항상 1번 연결점이다. 각 폭약은 N+1부터 N+M까지의 자연수로 번호가 붙어 있다.</p>
+<p>입력은 다음과 같은 형태로 주어진다:</p>
+<pre>N M
+P<sub>2</sub> C<sub>2</sub>
+P<sub>3</sub> C<sub>3</sub>
+...
+P<sub>N</sub> C<sub>N</sub>
+P<sub>N+1</sub> C<sub>N+1</sub>
+...
+P<sub>N+M</sub> C<sub>N+M</sub></pre>
+<p>각 P<sub>i</sub>(1 ≤ P<sub>i</sub> ≤ i)는 i번 연결점 혹은 폭약이 도화선으로 연결되어 있는 연결점의 번호이다. C<sub>i</sub>는 해당 도화선의 길이이다(1 ≤ C<sub>i</sub> ≤ 10<sup>9</sup>). 1번 연결점을 제외한 모든 연결점에는 2개 이상의 도화선이 연결되어 있다. 모든 폭약에는 단 하나의 도화선이 연결되어 있다</p></div><h3>출력</h3><div class="boj-content"><p>모든 폭약이 동시에 폭발하도록 도화선의 길이를 조정하는 최소 비용을 출력하라.</p></div><h3>서브태스크</h3><div class="boj-content"><table><thead><tr><th>번호</th><th>배점</th><th style="text-align:left">제한 조건</th></tr></thead><tbody><tr><td>1</td><td>7</td><td style="text-align:left"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>N</mi><mo>=</mo><mn>1</mn></math>,<math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mn>1</mn><mo>≤</mo><mi>M</mi><mo>≤</mo><mn>100</mn></math></td></tr><tr><td>2</td><td>19</td><td style="text-align:left"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mn>1</mn><mo>≤</mo><mi>N</mi><mo>+</mo><mi>M</mi><mo>≤</mo><mn>300</mn></math>이고 스위치에서 폭약까지의 거리는 최대 <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mn>300</mn></math>이다.</td></tr><tr><td>3</td><td>29</td><td style="text-align:left"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mn>1</mn><mo>≤</mo><mi>N</mi><mo>+</mo><mi>M</mi><mo>≤</mo><mn>5000</mn></math></td></tr><tr><td>4</td><td>45</td><td style="text-align:left"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mn>1</mn><mo>≤</mo><mi>N</mi><mo>+</mo><mi>M</mi><mo>≤</mo><mn>300000</mn></math></td></tr></tbody></table></div><div class="sample-section"><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">4 6
+1 5
+2 5
+2 8
+3 3
+3 2
+3 3
+2 9
+4 4
+4 3
+</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">5
+</pre></div></div></div><div class="problem-source" style="margin-top: 24px; padding: 10px 14px; border-radius: 6px; font-size: 13px;"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 만든 사람</div><div>백준 온라인 저지 · <a href="https://www.acmicpc.net/problem/12736" target="_blank" rel="noreferrer">12736번 문제</a></div><div style="margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--border);"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 수정한 사람</div><div style="display: flex; flex-direction: column; gap: 4px;"><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"><strong>`</strong></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 10. 28. 21:50 · <a href="https://woojoon.today/users/3612" style="color: inherit;">3612 정영록</a></span></div></div></div></div><hr><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap;"><h3 style="margin: 0px; cursor: pointer; user-select: none;">▸ 전체 제출 현황</h3><span class="muted" style="font-size: 13px;">시도 <b>1</b>명 · 성공 <b>1</b>명 · 제출 <b>2</b>건 · AC <b>2</b>건</span></div></div>
+</div>
+</body>
+</html>

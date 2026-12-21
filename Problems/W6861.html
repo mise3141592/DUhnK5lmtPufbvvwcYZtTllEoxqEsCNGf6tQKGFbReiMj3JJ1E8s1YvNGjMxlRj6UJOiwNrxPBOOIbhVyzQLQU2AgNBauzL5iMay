@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="https://woojoon.today/">
+<link rel="stylesheet" href="https://woojoon.today/assets/index-8us7ZMJe.css">
+</head>
+<body>
+<div class="container">
+<div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Ruby V" style="background: rgb(255, 0, 98);">루비 5</span><h2 title="Cactus Automorphisms" style="margin: 0px;">9581번 · Cactus Automorphisms</h2></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 5초 · 메모리 제한 256MB</span></div><hr><h3>문제</h3><div class="boj-content"><p>NEERC에서는 지난 몇 년 동안 선인장 그래프에 관한 문제가 여러 번 출제되었습니다. 선인장 그래프란 모든 간선이 단순 사이클에 많아야 하나만 속하는 연결 무방향 그래프를 말합니다. 감으로 설명하자면, 일부 사이클을 허용하도록 나무를 확장한 그래프라고 볼 수 있습니다.</p>
+
+<p>선인장 그래프 문제가 처음 등장한 2005년에는 문제 이름도 간단히 “Cactus”였습니다. 2007년에는 “Cactus Reloaded”, 2010년에는 “Cactus Revolution”이라는 이름이 붙었습니다. 아래 그림은 NEERC 2007 문제에 등장한 선인장 그래프의 예입니다.</p><img alt="" src="https://web.archive.org/web/20260419100622im_/https://www.acmicpc.net/upload/images2/cac.png" style="border: 0px; vertical-align: middle; height: 245px; width: 225px; border-radius: 0px !important;"><p></p><p>이 문제들을 위한 테스트 데이터를 준비할 때 심사위원들이 겪는 골칫거리는, 일부 오답 풀이가 입력 파일에 적힌 정점 번호에 의존할 수 있다는 점입니다. 그래서 특히 흥미로운 테스트에서는 같은 그래프를 정점 번호만 다르게 바꾼 입력을 여러 개 넣곤 합니다. 그런데 어떤 그래프는 워낙 규칙적이라 정점 번호를 다시 매겨도 그래프가 그대로인 경우가 있습니다. 따라서 주어진 그래프가 얼마나 규칙적인지 판단하고, 그 그래프에 대해 몇 개의 테스트를 만들어야 할지 객관적으로 결정하려면 그래프의 특성을 나타내는 지표가 필요합니다.</p>
+
+<p>여러분이 계산해야 할 지표는 그래프 자기동형의 개수입니다. 정점 집합이 V, 간선 집합이 E인 무방향 그래프 (V, E)를 생각합시다. 각 간선은 서로 다른 두 정점 {v<sub>1</sub>, v<sub>2</sub>}의 집합입니다(v<sub>1</sub>, v<sub>2</sub> ∈ V). 그래프의 자기동형이란 V에서 V로 가는 전단사 함수 m 중, 간선으로 연결된 모든 정점 쌍 v<sub>1</sub>, v<sub>2</sub>({v<sub>1</sub>, v<sub>2</sub>} ∈ E)에 대해 다음 조건을 만족하는 함수입니다: {m(v<sub>1</sub>), m(v<sub>2</sub>)} ∈ E.</p>
+
+<p>모든 그래프에는 적어도 하나의 자기동형이 있습니다. 바로 m이 항등 함수인 경우입니다. 또한 정점이 n개인 그래프는 최대 n!개의 자기동형을 가질 수 있습니다. 자기동형의 개수는 매우 커질 수 있으므로, 답은 다음과 같은 소인수분해 형태로 출력해야 합니다: ∏<sup>k</sup><sub>i=1</sub> p<sub>i</sub><sup>q<sub>i</sub></sup>. 여기서 p<sub>i</sub>는 오름차순으로 나열된 소수입니다(p<sub>i</sub> ≥ 2, p<sub>i</sub> &lt; p<sub>i+1</sub>). q<sub>i</sub>는 각 소수의 지수이며 q<sub>i</sub> &gt; 0입니다.</p></div><h3>입력</h3><div class="boj-content"><p>입력 파일의 첫째 줄에 두 정수 n, m(1 ≤ n ≤ 50 000, 0 ≤ m ≤ 50 000)이 주어집니다. n은 그래프의 정점 수입니다. 정점은 1부터 n까지 번호가 매겨져 있습니다. 그래프의 간선은 서로 겹치지 않는 경로들의 집합으로 표현되며, m은 이러한 경로의 개수입니다.</p>
+
+<p>이후 m개의 줄에는 각각 그래프의 경로 하나가 주어집니다. 각 경로는 정수 k<sub>i</sub>(2 ≤ k<sub>i</sub> ≤ 1000)로 시작하고, 이어서 1부터 n까지의 정수 k<sub>i</sub>개가 주어집니다. 이 정수들은 경로를 이루는 정점들입니다. 경로에서 서로 이웃한 정점은 항상 다릅니다. 하나의 경로가 같은 정점을 여러 번 지나갈 수는 있지만, 입력 파일 전체에서 모든 간선은 정확히 한 번씩만 지나갑니다. 그래프에는 다중 간선이 없습니다(어떤 두 정점 사이에도 간선은 최대 하나입니다).</p>
+
+<p>입력으로 주어지는 그래프는 선인장 그래프입니다.</p></div><h3>출력</h3><div class="boj-content"><p>출력 파일의 첫째 줄에 정수 k를 출력합니다. k는 그래프 자기동형 개수의 소인수분해에 등장하는 서로 다른 소인수의 개수입니다. 그래프 자기동형 개수가 1이면 0을 출력합니다. 이어지는 k개의 줄에는 소수 p<sub>i</sub>와 그 지수 q<sub>i</sub>를 공백으로 구분해 출력합니다. 소수는 오름차순이어야 합니다.</p></div><div class="sample-section"><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">15 3
+9 1 2 3 4 5 6 7 8 3
+7 2 9 10 11 12 13 10
+5 2 14 9 15 10</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">1
+2 2</pre></div></div><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">2 1
+2 1 2</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">1
+2 1</pre></div></div><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 3</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">15 7
+3 1 2 3
+3 4 2 5
+3 6 2 7
+3 8 2 9
+3 10 2 11
+3 12 2 13
+3 14 2 15</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 3</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">6
+2 11
+3 5
+5 2
+7 2
+11 1
+13 1</pre></div></div></div><div class="problem-source" style="margin-top: 24px; padding: 10px 14px; border-radius: 6px; font-size: 13px;"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 만든 사람</div><div>백준 온라인 저지 · <a href="https://www.acmicpc.net/problem/9581" target="_blank" rel="noreferrer">9581번 문제</a></div><div style="margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--border);"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 수정한 사람</div><div style="display: flex; flex-direction: column; gap: 4px;"><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"><strong>`</strong></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 10. 02. 08:32 · <a href="https://woojoon.today/users/3612" style="color: inherit;">3612 정영록</a></span></div></div></div></div><hr><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap;"><h3 style="margin: 0px; cursor: pointer; user-select: none;">▸ 전체 제출 현황</h3><span class="muted" style="font-size: 13px;">시도 <b>1</b>명 · 성공 <b>1</b>명 · 제출 <b>1</b>건 · AC <b>1</b>건</span></div></div>
+</div>
+</body>
+</html>

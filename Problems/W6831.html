@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="https://woojoon.today/">
+<link rel="stylesheet" href="https://woojoon.today/assets/index-8us7ZMJe.css">
+</head>
+<body>
+<div class="container">
+<div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Diamond II" style="background: rgb(0, 180, 252);">다이아몬드 2</span><h2 title="RNG" style="margin: 0px;">13725번 · RNG</h2></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 15초 · 메모리 제한 512MB</span></div><hr><h3>문제</h3><div class="boj-content"><p>로또를 좋아하는 cubelover는 로또 자동 제출 프로그램에 사용할 랜덤 숫자 생성기(RNG)를 만들기로 했다.</p>
+<p>cubelover의 RNG는 아래와 같은 형태의 선형 재귀식으로 나타낼 수 있다.</p>
+<p>A<sub>i</sub> = (A<sub>i−1</sub> × C<sub>1</sub> + A<sub>i−2</sub> × C<sub>2</sub> + ... + A<sub>i−k</sub> × C<sub>k</sub>) mod 104857601, (i &gt; k)</p>
+<p>N과 A<sub>1</sub>, A<sub>2</sub>, ..., A<sub>k</sub>, 그리고 C<sub>1</sub>, C<sub>2</sub>, ..., C<sub>k</sub>가 주어졌을 때, A<sub>N</sub>을 구하는 프로그램을 작성하시오.</p></div><h3>입력</h3><div class="boj-content"><p>첫째 줄에 k와 N (1 ≤ k ≤ 30,000, 1 ≤ N ≤ 10<sup>18</sup>)이 주어진다.</p>
+<p>둘째 줄에는 A<sub>1</sub>, A<sub>2</sub>, ..., A<sub>k</sub>가 셋째 줄에는 C<sub>1</sub>, C<sub>2</sub>, ..., C<sub>k</sub>가 주어진다. (0 ≤ A<sub>i</sub>, C<sub>i</sub> &lt; 104857601)</p></div><h3>출력</h3><div class="boj-content"><p>첫째 줄에 A<sub>N</sub>을 출력한다.</p></div><div class="sample-section"><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">3 5
+1 2 3
+4 5 6
+</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">139
+</pre></div></div></div><div class="problem-source" style="margin-top: 24px; padding: 10px 14px; border-radius: 6px; font-size: 13px;"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 만든 사람</div><div>백준 온라인 저지 · <a href="https://www.acmicpc.net/problem/13725" target="_blank" rel="noreferrer">13725번 문제</a></div><div style="margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--border);"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 수정한 사람</div><div style="display: flex; flex-direction: column; gap: 4px;"><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"><strong>문제 공개</strong></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 09. 08. 23:04 · <a href="https://woojoon.today/users/3612" style="color: inherit;">3612 정영록</a></span></div></div></div></div><hr><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap;"><h3 style="margin: 0px; cursor: pointer; user-select: none;">▸ 전체 제출 현황</h3><span class="muted" style="font-size: 13px;">시도 <b>1</b>명 · 성공 <b>1</b>명 · 제출 <b>1</b>건 · AC <b>1</b>건</span></div></div>
+</div>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="https://woojoon.today/">
+<link rel="stylesheet" href="https://woojoon.today/assets/index-8us7ZMJe.css">
+</head>
+<body>
+<div class="container">
+<div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Diamond III" style="background: rgb(0, 180, 252);">다이아몬드 3</span><h2 title="Coin Collecting" style="margin: 0px;">16983번 · Coin Collecting</h2></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 1초 · 메모리 제한 512MB</span></div><hr><h3>문제</h3><div class="boj-content"><p>Mr. JOI has a huge desk in his collection room, and there are a number of rare coins on it. To clean up the desk, he is going to rearrange the coins.</p>
+<p>The desk can be regarded as a 2 000 000 001 × 2 000 000 001 grid. The columns are numbered from −1 000 000 000 through 1 000 000 000 from left to right, and the rows are numbered from −1 000 000 000 through 1 000 000 000 from bottom to top. The cell with the column number x and the row number y is denoted by (x, y).</p>
+<p>There are 2N coins. Currently, the i-th coin (1 ≤ i ≤ 2N) is placed at the cell (X<sub>i</sub>, Y<sub>i</sub>). Mr. JOI’s goal is to place a coin on each cell (x, y) with 1 ≤ x ≤ N and 1 ≤ y ≤ 2. In order not to hurt the coins, the only operation he can perform is to choose a coin and move it to one of the neighboring cells (a cell neighbors another if and only if they share an edge). It is allowed that multiple coins are placed on a cell at some point. He wants to achieve the goal with as few operations as possible.</p>
+<p>Write a program which, given the number of coins and the cells where the coins are currently placed, calculates the minimum number of operations needed to achieve the goal.</p></div><h3>입력</h3><div class="boj-content"><p>Read the following data from the standard input.</p>
+<pre>N
+X<sub>1</sub> Y<sub>1</sub>
+.
+.
+.
+X<sub>2N</sub> Y<sub>2N</sub></pre></div><h3>출력</h3><div class="boj-content"><p>Write one line to the standard output. The output should contain the minimum number of operations needed to achieve the goal.</p><h3>제한</h3><ul style="margin-top: 0px; margin-bottom: 10px; color: rgb(51, 51, 51); font-family: &quot;Open Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Apple SD Gothic Neo&quot;, &quot;Noto Sans CJK KR&quot;, &quot;Noto Sans KR&quot;, 나눔바른고딕, 나눔고딕, 맑은고딕, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;; font-size: medium; border-radius: 0px !important;"><li style="color: rgb(85, 85, 85); border-radius: 0px !important;">1 ≤ N ≤ 100 000.</li><li style="color: rgb(85, 85, 85); border-radius: 0px !important;">−1 000 000 000 ≤ X<span style="position: relative; font-size: 12px; line-height: 0; vertical-align: baseline; bottom: -0.25em; border-radius: 0px !important;">i</span>&nbsp;≤ 1 000 000 000 (1 ≤ i ≤ 2N).</li><li style="color: rgb(85, 85, 85); border-radius: 0px !important;">−1 000 000 000 ≤ Y<span style="position: relative; font-size: 12px; line-height: 0; vertical-align: baseline; bottom: -0.25em; border-radius: 0px !important;">i</span>&nbsp;≤ 1 000 000 000 (1 ≤ i ≤ 2N).</li></ul><h3>서브태스크</h3><table class="table table-bordered td-middle subtask-table" style="border-spacing: 0px; width: 1140px; max-width: 100%; margin-bottom: 20px; border: 1px solid rgb(221, 221, 221); color: rgb(51, 51, 51); font-family: &quot;Open Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Apple SD Gothic Neo&quot;, &quot;Noto Sans CJK KR&quot;, &quot;Noto Sans KR&quot;, 나눔바른고딕, 나눔고딕, 맑은고딕, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;; font-size: medium; border-radius: 0px !important;"><thead style="border-radius: 0px !important;"><tr style="border-radius: 0px !important;"><th style="padding: 8px; line-height: 1.42857; vertical-align: bottom; border-top: 0px; border-bottom: none; border-right: 1px solid rgb(221, 221, 221); border-left: 1px solid rgb(221, 221, 221); border-image: initial; width: 56.95px; border-radius: 0px !important;">번호</th><th style="padding: 8px; line-height: 1.42857; vertical-align: bottom; border-top: 0px; border-bottom: none; border-right: 1px solid rgb(221, 221, 221); border-left: 1px solid rgb(221, 221, 221); border-image: initial; width: 56.95px; border-radius: 0px !important;">배점</th><th style="text-align: left; padding: 8px; line-height: 1.42857; vertical-align: bottom; border-top: 0px; border-bottom: none; border-right: 1px solid rgb(221, 221, 221); border-left: 1px solid rgb(221, 221, 221); border-image: initial; width: 1025.3px; border-radius: 0px !important;">제한</th></tr></thead><tbody style="border-radius: 0px !important;"><tr data-subtask-id="1" style="border-radius: 0px !important;"><td style="padding: 8px; vertical-align: top; line-height: 1.42857; border: 1px solid rgb(221, 221, 221); border-radius: 0px !important;">1</td><td style="padding: 8px; vertical-align: top; line-height: 1.42857; border: 1px solid rgb(221, 221, 221); border-radius: 0px !important;">8</td><td class="subtask-body" style="text-align: left; padding: 8px; vertical-align: top; line-height: 1.42857; border: 1px solid rgb(221, 221, 221); border-radius: 0px !important;"><p style="margin: 0px; color: rgb(85, 85, 85); border-radius: 0px !important;">N ≤ 10.</p></td></tr><tr data-subtask-id="2" style="border-radius: 0px !important;"><td style="padding: 8px; vertical-align: top; line-height: 1.42857; border: 1px solid rgb(221, 221, 221); border-radius: 0px !important;">2</td><td style="padding: 8px; vertical-align: top; line-height: 1.42857; border: 1px solid rgb(221, 221, 221); border-radius: 0px !important;">29</td><td class="subtask-body" style="text-align: left; padding: 8px; vertical-align: top; line-height: 1.42857; border: 1px solid rgb(221, 221, 221); border-radius: 0px !important;"><p style="margin: 0px; color: rgb(85, 85, 85); border-radius: 0px !important;">N ≤ 1 000.</p></td></tr><tr data-subtask-id="3" style="border-radius: 0px !important;"><td style="padding: 8px; vertical-align: top; line-height: 1.42857; border: 1px solid rgb(221, 221, 221); border-radius: 0px !important;">3</td><td style="padding: 8px; vertical-align: top; line-height: 1.42857; border: 1px solid rgb(221, 221, 221); border-radius: 0px !important;">63</td><td class="subtask-body" style="text-align: left; padding: 8px; vertical-align: top; line-height: 1.42857; border: 1px solid rgb(221, 221, 221); border-radius: 0px !important;"><p style="margin: 0px; color: rgb(85, 85, 85); border-radius: 0px !important;">No additional constraints.</p></td></tr></tbody></table></div><div class="sample-section"><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">3
+0 0
+0 4
+4 0
+2 1
+2 5
+-1 1
+</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">15
+</pre></div></div><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">4
+2 1
+2 1
+2 1
+3 1
+3 1
+3 1
+3 1
+3 1
+</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">9
+</pre></div></div><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 3</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">5
+1000000000 1000000000
+-1000000000 1000000000
+-1000000000 -1000000000
+1000000000 -1000000000
+-1 -5
+-2 2
+2 8
+4 7
+-2 5
+7 3
+</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 3</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">8000000029
+</pre></div></div></div><div class="problem-source" style="margin-top: 24px; padding: 10px 14px; border-radius: 6px; font-size: 13px;"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 만든 사람</div><div>백준 온라인 저지 · <a href="https://www.acmicpc.net/problem/16983" target="_blank" rel="noreferrer">16983번 문제</a></div><div style="margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--border);"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 수정한 사람</div><div style="display: flex; flex-direction: column; gap: 4px;"><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"><strong>문제 공개</strong></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 09. 09. 16:02 · <a href="https://woojoon.today/users/3612" style="color: inherit;">3612 정영록</a></span></div></div></div></div><hr><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap;"><h3 style="margin: 0px; cursor: pointer; user-select: none;">▸ 전체 제출 현황</h3><span class="muted" style="font-size: 13px;">시도 <b>1</b>명 · 성공 <b>1</b>명 · 제출 <b>1</b>건 · AC <b>1</b>건</span></div></div>
+</div>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="https://woojoon.today/">
+<link rel="stylesheet" href="https://woojoon.today/assets/index-8us7ZMJe.css">
+</head>
+<body>
+<div class="container">
+<div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Diamond II" style="background: rgb(0, 180, 252);">다이아몬드 2</span><h2 title="Bulldozer" style="margin: 0px;">16783번 · Bulldozer</h2></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 2초 · 메모리 제한 512MB</span></div><hr><h3>문제</h3><div class="boj-content"><p>JOI Kingdom is famous for producing gold. In JOI Kingdom, once in every year, they use a bulldozer to mine gold.</p>
+<p>The land of JOI Kingdom is described as a plane with xy-coordinates. There are N spots in the land. The i-th spot (1 ≤ i ≤ N) is (X<sub>i</sub>, Y<sub>i</sub>). Each spot has either gold or rock, but not both.</p>
+<p>If the spot i has gold, when we mine it once, we obtain gold of value V<sub>i</sub>. If the spot i has rock, when we mine it once, we obtain rock. The cost to discard it is C<sub>i</sub>.</p>
+<p>We use a bulldozer for mining in the following way. First, we choose two parallel lines in the xy-plane. Then, we mine all gold and rock, once for each, in the area between two parallel lines (including gold or rock lying on them).</p>
+<p>The profit of JOI Kingdom is the total value of gold in the area for mining minus the total cost to discard rock in the same area. We want to maximize the profit of JOI Kingdom.</p>
+<p>Write a program which calculates the maximum profit of JOI Kingdom.</p></div><h3>입력</h3><div class="boj-content"><p>Read the following data from the standard input.</p>
+<ul>
+<li>The first line of input contains an integer N, the number of spots where we can take gold or rock.</li>
+<li>The i-th line (1 ≤ i ≤ N) of the following N lines contains three space separated integers X<sub>i</sub>, Y<sub>i</sub>, W<sub>i</sub>.
+	<ul>
+<li>If W<sub>i</sub> ≥ 1, the i-th spot (X<sub>i</sub>, Y<sub>i</sub>) has gold. When we mine it once, we obtain gold of value V<sub>i</sub> = W<sub>i</sub>.</li>
+<li>If W<sub>i</sub> ≤ −1, the i-th spot (X<sub>i</sub>, Y<sub>i</sub>) has rock. When we mine it once, we obtain rock, and the cost to discard it is C<sub>i</sub> = −W<sub>i</sub>.</li>
+<li>W<sub>i</sub> ≠ 0 is satisfied.</li>
+</ul>
+</li>
+</ul></div><h3>출력</h3><div class="boj-content"><p>Write one line to the standard output. The output contains the maximum profit of JOI Kingdom.</p><h3>제한</h3><p style="margin: 0px 0px 10px; color: rgb(85, 85, 85); font-family: &quot;Open Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Apple SD Gothic Neo&quot;, &quot;Noto Sans CJK KR&quot;, &quot;Noto Sans KR&quot;, 나눔바른고딕, 나눔고딕, 맑은고딕, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;; font-size: medium; border-radius: 0px !important;">All input data satisfy the following conditions.</p><ul style="margin-top: 0px; margin-bottom: 10px; color: rgb(51, 51, 51); font-family: &quot;Open Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Apple SD Gothic Neo&quot;, &quot;Noto Sans CJK KR&quot;, &quot;Noto Sans KR&quot;, 나눔바른고딕, 나눔고딕, 맑은고딕, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;; font-size: medium; border-radius: 0px !important;"><li style="color: rgb(85, 85, 85); border-radius: 0px !important;">1 ≤ N ≤ 2 000.</li><li style="color: rgb(85, 85, 85); border-radius: 0px !important;">−1 000 000 000 ≤ X<span style="position: relative; font-size: 12px; line-height: 0; vertical-align: baseline; bottom: -0.25em; border-radius: 0px !important;">i</span>&nbsp;≤ 1 000 000 000 (1 ≤ i ≤ N).</li><li style="color: rgb(85, 85, 85); border-radius: 0px !important;">−1 000 000 000 ≤ Y<span style="position: relative; font-size: 12px; line-height: 0; vertical-align: baseline; bottom: -0.25em; border-radius: 0px !important;">i</span>&nbsp;≤ 1 000 000 000 (1 ≤ i ≤ N).</li><li style="color: rgb(85, 85, 85); border-radius: 0px !important;">1 ≤ |W<span style="position: relative; font-size: 12px; line-height: 0; vertical-align: baseline; bottom: -0.25em; border-radius: 0px !important;">i</span>| ≤ 1 000 000 000.</li><li style="color: rgb(85, 85, 85); border-radius: 0px !important;">(X<span style="position: relative; font-size: 12px; line-height: 0; vertical-align: baseline; bottom: -0.25em; border-radius: 0px !important;">i</span>, Y<span style="position: relative; font-size: 12px; line-height: 0; vertical-align: baseline; bottom: -0.25em; border-radius: 0px !important;">i</span>) ≠ (X<span style="position: relative; font-size: 12px; line-height: 0; vertical-align: baseline; bottom: -0.25em; border-radius: 0px !important;">j</span>, Y<span style="position: relative; font-size: 12px; line-height: 0; vertical-align: baseline; bottom: -0.25em; border-radius: 0px !important;">j</span>) (1 ≤ i &lt; j ≤ N).</li></ul><h3>서브태스크</h3><img src="https://woojoon.today/static/images/upload_cc2a86b6a068abc45125.png" alt="" style="max-width:100%"></div><div class="sample-section"><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">5
+-5 5 -2
+2 5 10
+1 4 -2
+4 -5 4
+-2 2 7
+</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">19
+</pre></div></div><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">6
+0 0 6
+1 0 -2
+2 0 8
+0 1 -2
+1 1 5
+2 1 -2
+</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">15
+</pre></div></div><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 3</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">5
+0 0 2
+4 0 2
+3 2 -1
+1 2 2
+1 1 -1
+</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 3</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">5
+</pre></div></div><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 4</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">2
+0 0 -1
+1 0 -1
+</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 4</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">0
+</pre></div></div><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 5</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">15
+10 3 30
+5 10 -17
+4 -5 14
+0 -3 -9
+-2 3 17
+6 9 -19
+-9 -6 -14
+-2 -3 10
+-3 -3 30
+8 1 -28
+9 -9 -5
+7 -5 -24
+-8 -10 5
+-7 2 20
+10 -3 -13
+</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 5</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">107
+</pre></div></div></div><div class="problem-source" style="margin-top: 24px; padding: 10px 14px; border-radius: 6px; font-size: 13px;"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 만든 사람</div><div>백준 온라인 저지 · <a href="https://www.acmicpc.net/problem/16783" target="_blank" rel="noreferrer">16783번 문제</a></div><div style="margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--border);"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 수정한 사람</div><div style="display: flex; flex-direction: column; gap: 4px;"><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"><strong>문제 공개</strong></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 09. 08. 17:51 · <a href="https://woojoon.today/users/3612" style="color: inherit;">3612 정영록</a></span></div></div></div></div><hr><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap;"><h3 style="margin: 0px; cursor: pointer; user-select: none;">▸ 전체 제출 현황</h3><span class="muted" style="font-size: 13px;">시도 <b>1</b>명 · 성공 <b>1</b>명 · 제출 <b>1</b>건 · AC <b>1</b>건</span></div></div>
+</div>
+</body>
+</html>

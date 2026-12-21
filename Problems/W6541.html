@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="https://woojoon.today/">
+<link rel="stylesheet" href="https://woojoon.today/assets/index-8us7ZMJe.css">
+</head>
+<body>
+<div class="container">
+<div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Ruby III" style="background: rgb(255, 0, 98);">루비 3</span><h2 title="이상해씨" style="margin: 0px;">18620번 · 이상해씨</h2></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 6초 · 메모리 제한 512MB</span></div><hr><h3>문제</h3><div class="boj-content"><p>이상해씨는 땅에 구멍이 뚫린 들판 옆에 서 있습니다. n · k개의 구멍이 n개의 그룹으로 나뉘어 있으며, 각 그룹은 k개의 구멍으로 구성되어 있습니다. 그룹에는 1부터 n까지의 정수 번호가 매겨져 있고, 각 그룹 내의 구멍에는 1부터 k까지의 번호가 매겨져 있습니다. 또한 구멍들 사이에는 일방향 터널이 몇 개 있습니다. 이 터널들은 [1, n − 1] 범위의 임의의 i에 대해, i번째 그룹의 구멍과 (i + 1)번째 그룹의 구멍만을 연결할 수 있습니다.</p><p>이상해씨는 덩굴을 이용해 구멍과 터널을 뚫고 지나가고 싶어 합니다. 이상해씨의 덩굴은 어떤 구멍이든 들어갈 수 있고, 터널을 통과한 뒤 다른 구멍에서 끝날 수 있습니다(땅 밖으로 나오지 않는 조건 하에). 통과하는 각 터널은 인덱스가 낮은 그룹에서 인덱스가 높은 그룹으로 이어져야 합니다. 구멍과 터널이 꽤 좁기 때문에, 어떤 구멍이나 터널에도 동시에 덩굴은 하나만 있을 수 있습니다.</p><p>f(i, j)를 이상해씨가 i번째 그룹의 구멍 중 일부에 동시에 넣을 수 있고, j번째 그룹의 구멍에 도달할 수 있는 덩굴의 최대 개수로 정의합시다.</p><p>여러분의 과제는 다음을 계산하는 것입니다.</p><p style="margin: 0px 0px 10px; color: rgb(85, 85, 85); font-family: &quot;Open Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Apple SD Gothic Neo&quot;, &quot;Noto Sans CJK KR&quot;, &quot;Noto Sans KR&quot;, 나눔바른고딕, 나눔고딕, 맑은고딕, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;; font-size: medium; border-radius: 0px !important;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><munderover><mo data-mjx-texclass="OP">∑</mo><mrow data-mjx-texclass="ORD"><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mrow data-mjx-texclass="ORD"><mi>n</mi></mrow></munderover><mrow data-mjx-texclass="ORD"><munderover><mo data-mjx-texclass="OP">∑</mo><mrow data-mjx-texclass="ORD"><mi>j</mi><mo>=</mo><mi>i</mi><mo>+</mo><mn>1</mn></mrow><mrow data-mjx-texclass="ORD"><mi>n</mi></mrow></munderover><mrow data-mjx-texclass="ORD"><mi>f</mi><mo stretchy="false">(</mo><mi>i</mi><mo>,</mo><mi>j</mi><mo stretchy="false">)</mo></mrow></mrow></math></p></div><h3>입력</h3><div class="boj-content"><p>첫 번째 줄에는 두 정수 n과 k(2 ≤ n ≤ 40 000, 1 ≤ k ≤ 9)가 주어지며, 이는 그룹의 개수와 각 그룹에 있는 구멍의 개수를 나타냅니다.</p><p>다음 n − 1개의 블록은 각각 인접한 그룹들 간의 연결 관계를 설명합니다.</p><p>각 블록은 k개의 줄로 구성되며, 각 줄에는 k개의 문자가 들어 있습니다. 블록들은 빈 줄 하나로 구분됩니다.</p><p>i번째 그룹의 p번째 구멍과 (i + 1)번째 그룹의 q번째 구멍 사이에 터널이 있다면, i번째 블록의 p번째 줄에 있는 q번째 문자는 ‘1’입니다. 그렇지 않은 경우, 이 문자는 ‘0’입니다.</p></div><h3>출력</h3><div class="boj-content"><font color="#555555" face="Open Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Apple SD Gothic Neo, Noto Sans CJK KR, Noto Sans KR, 나눔바른고딕, 나눔고딕, 맑은고딕, Helvetica Neue, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol" size="3">문제 제시문에 설명된 합을 출력하십시오.</font></div><div class="sample-section"><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">4 4
+1000
+1100
+0110
+0011
+
+0100
+1100
+0010
+0001
+
+1000
+1100
+0000
+0011</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">21</pre></div></div><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">5 3
+000
+100
+010
+
+000
+100
+010
+
+010
+101
+010
+
+010
+101
+010</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">17</pre></div></div></div><div class="problem-source" style="margin-top: 24px; padding: 10px 14px; border-radius: 6px; font-size: 13px;"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 만든 사람</div><div>백준 온라인 저지 · <a href="https://www.acmicpc.net/problem/18620" target="_blank" rel="noreferrer">18620번 문제</a></div><div style="margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--border);"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 수정한 사람</div><div style="display: flex; flex-direction: column; gap: 4px;"><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"><strong>`</strong></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 09. 10. 22:57 · <a href="https://woojoon.today/users/3612" style="color: inherit;">3612 정영록</a></span></div></div></div></div><hr><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap;"><h3 style="margin: 0px; cursor: pointer; user-select: none;">▸ 전체 제출 현황</h3><span class="muted" style="font-size: 13px;">시도 <b>1</b>명 · 성공 <b>1</b>명 · 제출 <b>1</b>건 · AC <b>1</b>건</span></div></div>
+</div>
+</body>
+</html>

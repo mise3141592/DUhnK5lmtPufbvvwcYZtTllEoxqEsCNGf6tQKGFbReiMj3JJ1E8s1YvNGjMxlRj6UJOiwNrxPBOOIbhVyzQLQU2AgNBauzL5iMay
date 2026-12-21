@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="https://woojoon.today/">
+<link rel="stylesheet" href="https://woojoon.today/assets/index-8us7ZMJe.css">
+</head>
+<body>
+<div class="container">
+<div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Ruby IV" style="background: rgb(255, 0, 98);">루비 4</span><h2 title="로봇 야구" style="margin: 0px;">#5625번 · 로봇 야구</h2><span title="스페셜저지 — 정답이 여러 개일 수 있는 문제입니다. 출력이 조건을 만족하면 정답으로 인정됩니다." style="display: inline-flex; align-items: center; gap: 4px; border-radius: 4px; font-weight: 700; line-height: 1.4; white-space: nowrap; background: rgb(124, 58, 237); color: rgb(255, 255, 255); padding: 3px 9px; font-size: 12px;">스페셜저지</span></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 8초 · 메모리 제한 1024MB</span></div><hr><h3>문제</h3><div class="boj-content">미세미세는 전국 로봇 야구 대회에 출전할 팀을 구성하려고 한다. 로봇 야구는 9개의 이닝, 이닝당 3개의 아웃 카운트로 구성되며 기존 야구처럼 잔루는 인정되지 않는다. 그리고 주자가 1루에 있을 때 1루타를 쳐서 1, 3루를 만든다거나 도루, 병살, 볼넷, 희생플라이 등의 변수는 없다. 즉 모든 로봇은 타석에서 1루타, 2루타, 3루타, 홈런, 아웃 중 하나를 기록한다. 구체적으로<div>1. 타자가 n루타를 치면 주자들이 반드시 n베이스만큼 전진하며 이때 홈으로 들어온 로봇의 수만큼 점수를 얻는다.</div><div>2. 타자가 홈런을 치면 주자가 모두 홈으로 들어와 (주자의 수)+1점을 얻는다.</div><div>3. 타자가 아웃을 당하면 주자는 이동하지 않는다. 3아웃을 당했다면 <span style="font-weight: bold;">주자를 전부 없애고</span>&nbsp;다음 이닝으로 넘어간다.</div><div>1회에 1번 타자부터 시작하여 1번&gt;2번&gt;...&gt;9번&gt;1번&gt;2번&gt;... 순서대로 타격을 진행한다. <span style="font-weight: bold;">이닝이 넘어가도 타순이 초기화되지 않으며</span> 대타는 없다. 각 로봇들이 1루타, 2루타, 3루타, 홈런을 칠 확률이 주어질 때 기대 득점을 최대화하도록 로봇 9대를 선택하여 타순을 배정하는 프로그램을 작성하여라.</div></div><h3>입력</h3><div class="boj-content">첫째 줄에 로봇의 수 n이 주어진다. (n=10)<div>i+1번째 줄에 i번째 로봇이&nbsp;<span style="color: var(--text);">1루타, 2루타, 3루타, 홈런을 칠 확률의 1000000배가 주어진다. 이 수는 항상 음이 아닌 정수이며 타자가 아웃을 당할 확률은 0보다 작지 않다.</span></div></div><h3>출력</h3><div class="boj-content">기대 득점을 최대화하도록 로봇 9마리를 선택하여 타순을 배정할 때 기대 득점을 출력한다. 만약 그 값이 무한이라면 -1을 출력한다. 절대/상대오차는 10<sup>-6</sup>까지 허용한다.<div>예제 1번에서는&nbsp;1번, 8번, 5번, 3번, 10번, 9번, 7번, 2번, 6번 로봇을 순서대로 배정하면 최대가 된다.</div></div><div class="sample-section"><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">10
+800000 0 0 0
+500000 0 0 200000
+200000 500000 0 0
+0 0 0 500000
+200000 200000 200000 200000
+500000 0 100000 100000
+300000 200000 100000 0
+400000 200000 100000 200000
+0 300000 0 300000
+0 700000 0 0</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">59.75276017</pre></div></div><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">10
+1000000 0 0 0
+1000000 0 0 0
+1000000 0 0 0
+1000000 0 0 0
+1000000 0 0 0
+0 999999 0 0
+1000000 0 0 0
+1000000 0 0 0
+1000000 0 0 0
+1000000 0 0 0
+</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">-1</pre></div></div><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 3</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">10
+0 0 0 500000
+0 0 0 500000
+0 0 0 500000
+0 0 0 500000
+0 0 0 500000
+0 0 0 500000
+0 0 0 500000
+0 0 0 500000
+0 0 0 500000
+0 0 0 500000
+</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 3</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">27.00000000</pre></div></div><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 4</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">10
+284000 30000 5000 30000
+256000 38000 8000 26000
+217000 50000 9000 39420
+200000 67676 4096 86555
+280000 52566 4000 53333
+240000 42000 4155 35000
+238000 47000 5028 20888
+273000 12345 3578 29215
+211248 25436 3987 24242
+285431 32531 4812 40000
+</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 4</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">4.72100539</pre></div></div></div><div class="problem-source" style="margin-top: 24px; padding: 10px 14px; border-radius: 6px; font-size: 13px;"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 만든 사람</div><div>광주과학고등학교 · <a href="https://woojoon.today/users/3612">3612 정영록</a></div><div style="margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--border);"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 수정한 사람</div><div style="display: flex; flex-direction: column; gap: 4px;"><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"><strong>`</strong></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 09. 27. 21:05 · <a href="https://woojoon.today/users/3612" style="color: inherit;">3612 정영록</a></span></div></div></div></div><hr><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap;"><h3 style="margin: 0px; cursor: pointer; user-select: none;">▸ 전체 제출 현황</h3><span class="muted" style="font-size: 13px;">시도 <b>3</b>명 · 성공 <b>2</b>명 · 제출 <b>22</b>건 · AC <b>8</b>건</span></div></div>
+</div>
+</body>
+</html>

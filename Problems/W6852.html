@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="https://woojoon.today/">
+<link rel="stylesheet" href="https://woojoon.today/assets/index-8us7ZMJe.css">
+</head>
+<body>
+<div class="container">
+<div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Diamond I" style="background: rgb(0, 180, 252);">다이아몬드 1</span><h2 title="Dress to Impress" style="margin: 0px;">18627번 · Dress to Impress</h2><span title="스페셜저지 — 정답이 여러 개일 수 있는 문제입니다. 출력이 조건을 만족하면 정답으로 인정됩니다." style="display: inline-flex; align-items: center; gap: 4px; border-radius: 4px; font-weight: 700; line-height: 1.4; white-space: nowrap; background: rgb(124, 58, 237); color: rgb(255, 255, 255); padding: 3px 9px; font-size: 12px;">스페셜저지</span></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 2초 · 메모리 제한 512MB</span></div><hr><h3>문제</h3><div class="boj-content"><p>아리아나는 아주 부자입니다. 반지도 여러 개 가지고 있고, 친구들에게 다이아몬드를 사 주며, 물건을 보자마자 마음에 들면 충동구매를 참지 못합니다.</p>
+
+<p>그렇다 보니 아리아나는 색깔이 제각각인 옷을 아주 많이 가지고 있습니다. 형식적으로 옷이나 액세서리의 종류는 n가지이고, 각 종류에는 m개의 색이 있을 수 있습니다. 옷 하나는 종류와 색으로 나타낼 수 있습니다.</p>
+
+<p>아리아나는 당연히 화려하게 꾸미는 것을 좋아합니다. 서로 다른 종류의 옷 n벌로 이루어진 집합에 적어도 k개의 색이 포함되어 있으면 이를 <em>매력적인 세트</em>라고 부릅니다. 아리아나는 매일 아침 자신의 옷 중에서 매력적인 세트를 하나 고릅니다. 그리고 이미 입어 버린 세트는 하루가 끝날 때 미련 없이 버립니다.</p>
+
+<p>아리아나가 가진 옷이 모두 주어집니다. 새 옷을 사지 않고 외출할 수 있는 최대 일수를 구하세요. 물론 아리아나는 새 옷을 살 돈이 없어서가 아니라, 순전히 호기심 때문에 그러는 것입니다. 또한 그 최대 일수를 달성하려면 매일 어떤 옷을 입어야 하는지도 구해야 합니다.</p></div><h3>입력</h3><div class="boj-content"><p>첫째 줄에 세 정수 n, m, c, k가 주어집니다. (1 ≤ n, m ≤ 100, 1 ≤ c ≤ 5000, 1 ≤ k ≤ min(n, m)) 각각 옷의 종류 수, 가능한 색의 수, 아리아나가 가진 옷의 수, 매력적인 세트의 기준을 의미합니다. 다음 c개의 줄 중 i번째 줄에는 두 정수 x<sub>i</sub>와 y<sub>i</sub>가 주어집니다. (1 ≤ x<sub>i</sub> ≤ n, 1 ≤ y<sub>i</sub> ≤ m) 이는 i번째 옷의 종류가 x<sub>i</sub>, 색이 y<sub>i</sub>임을 나타냅니다.</p>
+</div><h3>출력</h3><div class="boj-content"><p>첫째 줄에 정답인 정수 d를 출력합니다.</p>
+
+<p>이후 d개의 줄에 걸쳐 i번째 매력적인 세트를 나타내는 n개의 정수 i<sub>d<sub>i,1</sub></sub>, i<sub>d<sub>i,2</sub></sub>, . . . , i<sub>d<sub>i,n</sub></sub>을 출력합니다. (1 ≤ i<sub>d<sub>i,j</sub></sub> ≤ c) 값 id<sub>i,j</sub>는 i번째 세트에 포함된 종류 j의 옷의 인덱스여야 합니다. <strong>매력적인 세트에서 옷의 순서가 중요하다는 점에 유의하세요.</strong> x<sub>id<sub>i,j</sub></sub> = j가 성립해야 하기 때문입니다. 각 세트에는 서로 다른 색이 적어도 k개 포함되어야 하며, 어떤 옷도 두 번 이상 사용해서는 안 됩니다.</p>
+
+<p>크기가 d인 매력적인 세트 목록을 여러 가지로 만들 수 있다면, 그중 아무거나 출력해도 됩니다.</p></div><div class="sample-section"><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">3 3 10 2
+3 1
+3 3
+3 2
+2 3
+2 2
+2 2
+3 3
+2 1
+1 3
+1 3</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">2
+9 5 7
+10 6 3</pre></div></div><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">3 4 12 3
+1 1
+1 2
+1 3
+1 4
+2 1
+2 2
+2 3
+2 4
+3 1
+3 2
+3 3
+3 4</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">4
+3 6 9
+4 7 10
+1 8 11
+2 5 12</pre></div></div></div><div class="problem-source" style="margin-top: 24px; padding: 10px 14px; border-radius: 6px; font-size: 13px;"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 만든 사람</div><div>백준 온라인 저지 · <a href="https://www.acmicpc.net/problem/18627" target="_blank" rel="noreferrer">18627번 문제</a></div><div style="margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--border);"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 수정한 사람</div><div style="display: flex; flex-direction: column; gap: 4px;"><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"><strong>`</strong></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 09. 28. 20:40 · <a href="https://woojoon.today/users/3612" style="color: inherit;">3612 정영록</a></span></div></div></div></div><hr><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap;"><h3 style="margin: 0px; cursor: pointer; user-select: none;">▸ 전체 제출 현황</h3><span class="muted" style="font-size: 13px;">시도 <b>1</b>명 · 성공 <b>1</b>명 · 제출 <b>2</b>건 · AC <b>1</b>건</span></div></div>
+</div>
+</body>
+</html>

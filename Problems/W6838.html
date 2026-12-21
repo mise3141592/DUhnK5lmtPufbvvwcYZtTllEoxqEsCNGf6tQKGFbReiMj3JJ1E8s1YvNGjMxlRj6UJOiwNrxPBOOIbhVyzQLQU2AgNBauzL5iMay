@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="https://woojoon.today/">
+<link rel="stylesheet" href="https://woojoon.today/assets/index-8us7ZMJe.css">
+</head>
+<body>
+<div class="container">
+<div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Diamond I" style="background: rgb(0, 180, 252);">다이아몬드 1</span><h2 title="꽃집" style="margin: 0px;">17439번 · 꽃집</h2></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 1초 · 메모리 제한 1024MB</span></div><hr><h3>문제</h3><div class="boj-content"><p>수학이니 과학이니, 컴퓨터니 사람이니, ……. 복잡하고 슬픈 세상에 신물이 난 남서는 새해가 되고 추위가 가실 즈음, 도시를 떠나 조용한 마을에 꽃집을 열었다.</p>
+<p>남서는 처음엔 <span style="font-style: italic;">N</span>송이의 꽃을 가격순으로 일렬로 늘어놓았다. 그런데 개점 소식을 듣고 꽃집에 놀러 온 남서의 친구 끄드흐가 남서에게 이렇게 조언했다.</p>
+<p>"꽃이 <span style="font-style: italic;">N</span>송이나 되니까 둘러보기가 너무 힘들어. 꽃다발로 묶는 게 어때?"</p>
+<p>생각해보니 그랬다. <span style="font-style: italic;">N</span>송이는 너무 많지 않은가! 그래서 남서는 꽃을 꽃다발로 묶어 정리하기로 했다. 남서는 몇 가지 조건을 세웠다.</p>
+<ul>
+<li>각각의 꽃을 꼭 한 번씩 사용한다. 따라서 모든 꽃은 반드시 단 하나의 꽃다발에 속한다.</li>
+<li>꽃다발을 만들 땐 가격순으로 진열된 현재 상태에서 인접한 꽃끼리만 묶는다. 즉, 각 꽃다발을 구성하는 꽃의 원래 위치는 연속한 구간을 이루어야 한다.</li>
+<li>꽃다발의 가격은, 그 꽃다발에 묶인 꽃의 가격의 합에, 묶인 꽃의 개수를 곱한 값이다. (그 이유는, 이해하긴 어렵지만 영업 비밀이라고 한다.)</li>
+<li>꽃다발은 총 <span style="font-style: italic;">K</span>개 이하로 만든다. (손님들이 보기 편하게 진열하기 위함이라고 한다.)</li>
+</ul>
+<p>이제 꽃다발을 어떻게 만들지 고민하던 남서는, 모든 꽃다발의 가격의 합이 꽃다발을 만드는 방법에 따라 달라질 수 있다는 사실을 깨달았다. 남서는 착하기 때문에 모든 꽃다발의 가격의 합이 최소가 되도록 꽃다발을 만들려고 한다.</p>
+<p><span style="font-style: italic;">N</span>개의 꽃의 가격이 진열된 순서대로 주어질 때, <span style="font-style: italic;">K</span>개 이하의 꽃다발을 만들어 모든 꽃다발의 가격의 합을 최소화했을 때의 그 합을 구하는 프로그램을 작성하시오.</p></div><h3>입력</h3><div class="boj-content"><p>첫 번째 줄에 양의 정수 <span style="font-style: italic;">N</span>과 <span style="font-style: italic;">K</span>가 주어진다. (1 ≤ <span style="font-style: italic;">N</span>, <span style="font-style: italic;">K</span> ≤ 50,000)</p>
+<p>두 번째 줄에 꽃의 가격을 의미하는 <span style="font-style: italic;">N</span>개의 양의 정수 <span style="font-style: italic;">v</span><sub><span style="font-style: italic;">i</span></sub>가 띄어쓰기를 사이에 두고 주어진다. (1 ≤ <span style="font-style: italic;">v</span><sub><span style="font-style: italic;">i</span></sub> ≤ 50,000)</p>
+<p>주어지는 수열 <span style="font-style: italic;">v</span><sub><span style="font-style: italic;">i</span></sub>는 단조 증가 수열임이 보장된다. 즉, 1 ≤ <span style="font-style: italic;">j</span> ≤ <span style="font-style: italic;">N</span>-1를&nbsp;만족하는 모든 <span style="font-style: italic;">j</span>에 대해, <span style="font-style: italic;">v</span><sub><span style="font-style: italic;">j</span></sub> ≤ <span style="font-style: italic;">v</span><sub><span style="font-style: italic;">j</span>+1</sub>임이 보장된다.</p></div><h3>출력</h3><div class="boj-content"><p>첫 번째 줄에, <span style="font-style: italic;">K</span>개 이하의 꽃다발을 만들 때 모든 꽃다발의 가격의 합의 최솟값을 출력한다.</p></div><div class="sample-section"><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">5 3
+1 1 5 6 9
+</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">35
+</pre></div></div></div><div class="problem-source" style="margin-top: 24px; padding: 10px 14px; border-radius: 6px; font-size: 13px;"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 만든 사람</div><div>백준 온라인 저지 · <a href="https://www.acmicpc.net/problem/17439" target="_blank" rel="noreferrer">17439번 문제</a></div><div style="margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--border);"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 수정한 사람</div><div style="display: flex; flex-direction: column; gap: 4px;"><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"><strong>`</strong></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 09. 08. 21:57 · <a href="https://woojoon.today/users/3612" style="color: inherit;">3612 정영록</a></span></div></div></div></div><hr><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap;"><h3 style="margin: 0px; cursor: pointer; user-select: none;">▸ 전체 제출 현황</h3><span class="muted" style="font-size: 13px;">시도 <b>1</b>명 · 성공 <b>1</b>명 · 제출 <b>1</b>건 · AC <b>1</b>건</span></div></div>
+</div>
+</body>
+</html>

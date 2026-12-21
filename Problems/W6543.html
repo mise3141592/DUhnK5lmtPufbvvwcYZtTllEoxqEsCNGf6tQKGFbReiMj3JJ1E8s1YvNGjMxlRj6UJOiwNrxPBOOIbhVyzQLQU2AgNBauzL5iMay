@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="https://woojoon.today/">
+<link rel="stylesheet" href="https://woojoon.today/assets/index-8us7ZMJe.css">
+</head>
+<body>
+<div class="container">
+<div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Ruby IV" style="background: rgb(255, 0, 98);">루비 4</span><h2 title="데덴네" style="margin: 0px;">18622번 · 데덴네</h2></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 5초 · 메모리 제한 512MB</span></div><hr><h3>문제</h3><div class="boj-content"><p>데덴네의 유명한 안테나 이야기를 들어본 적 있나요? 이 안테나 덕분에 데덴네들은 아주 멀리 떨어져 있어도 서로 통신할 수 있습니다. 그런데 아무래도 통신 방식이 최선은 아닌 것 같다고 하네요. 그래서 데덴네가 자신들의 언어를 더 효율적으로 만들기 위해 여러분을 찾아왔습니다.</p>
+
+<p>데덴네의 언어는 n개의 단어로 이루어져 있습니다. 단어 하나를 보내려면 먼저 외워 둔 사전을 이용해 그 단어를 비어 있지 않은 이진 문자열(코드워드)로 바꾼 다음, 그 문자열을 전송해야 합니다. 받는 쪽에서는 같은 사전을 이용해 전송된 문자열에서 원래 단어를 복원합니다. 통신이 제대로 되려면 사전에 있는 코드워드끼리는 서로 달라야 하며, 어느 코드워드도 다른 코드워드의 접두사가 되어서는 안 됩니다.</p>
+
+<p>데덴네의 특이한 체질 때문에 코드워드에는 0이 두 번 연속해서 들어갈 수 없습니다. 전송 중에 연속된 0이 합쳐져 ∞가 되어 송신기가 영영 먹통이 되거든요.</p>
+
+<p>사전을 외우는 일은 꽤나 고통스럽습니다. 이를 수식으로 말하면, 이진 문자열 s의 비용 C(s)는 s를 접두사로 갖는 코드워드가 정확히 k개일 때 <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><munderover><mo data-mjx-texclass="OP">∑</mo><mrow data-mjx-texclass="ORD"><mi>j</mi><mo>=</mo><mn>1</mn></mrow><mrow data-mjx-texclass="ORD"><mi>k</mi></mrow></munderover><mrow data-mjx-texclass="ORD"><mo fence="false" stretchy="false">⌊</mo><mn>1</mn><mo>+</mo><msub><mi>log</mi><mn>2</mn></msub><mo data-mjx-texclass="NONE">⁡</mo><mrow data-mjx-texclass="ORD"><mi>j</mi></mrow><mo fence="false" stretchy="false">⌋</mo></mrow></math>입니다. 사전을 외우는 총비용은 하나 이상의 코드워드의 접두사가 되는 모든 문자열 s에 대한 C(s)의 합입니다.</p>
+
+<p>예를 들어 코드워드 4개가 0, 10, 110, 111인 사전을 생각해 봅시다. 사전을 외우는 비용은 C(ε) + C(0) + C(1) + C(10) + C(11) + C(110) + C(111) = 8 + 1 + 5 + 1 + 3 + 1 + 1 = 20입니다. 여기서 ε는 빈 문자열을 뜻합니다.</p>
+
+<p>이제 데덴네가 원하는 게 무엇인지 아시겠죠? 사전을 외우는 데 드는 최소 비용을 구하세요.</p></div><h3>입력</h3><div class="boj-content"><p>첫째 줄에 테스트 케이스의 개수 t (1 ≤ t ≤ 50 000)가 주어집니다. 다음 t개의 줄에는 각각 테스트 케이스 하나를 나타내는 정수 n (2 ≤ n ≤ 10<sup>15</sup>)이 주어집니다. n은 데덴네가 외워야 할 단어의 개수입니다.</p>
+</div><h3>출력</h3><div class="boj-content"><p>각 테스트 케이스마다 데덴네가 만들 수 있는 n개 단어짜리 사전의 최소 비용을 정수 하나로 출력합니다.</p>
+</div><div class="sample-section"><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">3
+2
+4
+10
+</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">5
+20
+98
+</pre></div></div></div><div class="problem-source" style="margin-top: 24px; padding: 10px 14px; border-radius: 6px; font-size: 13px;"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 만든 사람</div><div>백준 온라인 저지 · <a href="https://www.acmicpc.net/problem/18622" target="_blank" rel="noreferrer">18622번 문제</a></div><div style="margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--border);"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 수정한 사람</div><div style="display: flex; flex-direction: column; gap: 4px;"><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"><strong>1</strong></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 10. 30. 09:32 · <a href="https://woojoon.today/users/3612" style="color: inherit;">3612 정영록</a></span></div><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 10. 30. 07:35 · <a href="https://woojoon.today/users/admin" style="color: inherit;">admin</a></span></div></div></div></div><hr><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap;"><h3 style="margin: 0px; cursor: pointer; user-select: none;">▸ 전체 제출 현황</h3><span class="muted" style="font-size: 13px;">시도 <b>1</b>명 · 성공 <b>1</b>명 · 제출 <b>2</b>건 · AC <b>2</b>건</span></div></div>
+</div>
+</body>
+</html>

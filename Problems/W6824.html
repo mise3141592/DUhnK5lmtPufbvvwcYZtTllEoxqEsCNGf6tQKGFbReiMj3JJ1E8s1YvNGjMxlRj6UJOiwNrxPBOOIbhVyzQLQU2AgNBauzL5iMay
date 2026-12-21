@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="https://woojoon.today/">
+<link rel="stylesheet" href="https://woojoon.today/assets/index-8us7ZMJe.css">
+</head>
+<body>
+<div class="container">
+<div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Diamond IV" style="background: rgb(0, 180, 252);">다이아몬드 4</span><h2 title="미세우주센터" style="margin: 0px;">13329번 · 미세우주센터</h2></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 1초 · 메모리 제한 512MB</span></div><hr><h3>문제</h3><div class="boj-content"><p>미세우주센터(MSC)는 한국을 향해 큰 운석 n개가 떨어지고 있다는 사실을 알아냈습니다. 운석을 하나도 놓치지 않도록 레이저 유도 미사일 발사 장치로 운석들을 요격하려 합니다. 이를 위해 MSC는 특정 시점에 다른 운석에 완전히 가려져 보이지 않는 운석을 찾아야 합니다. 이런 운석을 ‘보이지 않는 운석’이라고 부릅니다.</p>
+
+<p>각 운석은 볼록다각형으로 나타냅니다. 운석끼리는 서로 분리되어 있어, 어떤 두 볼록다각형도 교차하지 않습니다. 아래 그림은 운석 5개와 레이저 유도 미사일 발사 장치가 있는 상황의 예입니다. 그림에서 표시된 운석은 그 위의 어떤 점에도 발사 장치에서 레이저를 쏘아 맞힐 수 없으므로 보이지 않는 운석입니다.&nbsp;</p>
+<p style="text-align: center;"><img alt="" src="https://woojoon.today/static/images/boj_52f3e215512daad84a4c76bd93df44cb.png" style="height:227px; width:312px"></p>
+<p>특정 시점의 운석들을 나타내는 볼록다각형 목록이 주어질 때, 레이저 유도 미사일 발사 장치에서 보이지 않는 운석의 개수를 구하는 프로그램을 작성하세요.</p></div><h3>입력</h3><div class="boj-content"><p>표준 입력에서 입력을 읽습니다. 첫째 줄에는 특정 시점의 운석을 나타내는 볼록다각형의 개수 n(1 ≤ n ≤ 100,000)이 주어집니다. 다음 n개의 줄에는 각 볼록다각형 Q의 꼭짓점 개수 m과 꼭짓점 좌표가 반시계 방향 순서로 주어집니다. 각 줄은 정수 2m+1개, 즉 m, x<sub>1</sub>, y<sub>1</sub>, x<sub>2</sub>, y<sub>2</sub>, ..., x<sub>m</sub>, y<sub>m</sub>으로 이루어집니다. (3 ≤ m ≤ 10<sup>5</sup>, -10<sup>8</sup> ≤ x<sub>i</sub> ≤ 10<sup>8</sup>, 1 ≤ y<sub>i</sub> ≤ 10<sup>8</sup>) 레이저 유도 미사일 발사 장치는 좌표계의 원점인 (0, 0)에 있습니다. 모든 볼록다각형의 꼭짓점 개수 합은 10<sup>6</sup> 이하입니다. 또한 어떤 두 볼록다각형도 서로 교차하지 않는다는 것이 보장됩니다. 모든 볼록다각형의 꼭짓점 중 임의의 두 점을 잇는 선분은 레이저 발사 장치의 위치인 원점을 지나지 않습니다.</p></div><h3>출력</h3><div class="boj-content"><p>표준 출력에 한 줄을 출력하세요. 레이저 유도 미사일 발사 장치에서 보이지 않는 운석의 개수를 나타내는 정수 하나를 출력하면 됩니다.</p>
+</div><div class="sample-section"><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">5
+3 -2 13 9 12 7 15
+5 1 16 -1 18 -5 18 -6 16 -5 14
+5 -12 13 -13 11 -11 10 -7 12 -8 13
+5 -7 9 -5 7 0 7 1 9 -3 12
+5 9 9 6 10 3 9 4 6 9 7
+</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">1
+</pre></div></div><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">4
+4 -800 500 -800 300 700 300 700 500
+4 -700 1100 -900 1100 -900 700 -700 700
+4 100 700 100 900 -500 900 -500 700
+4 300 700 600 700 600 1200 300 1200
+</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">3
+</pre></div></div></div><div class="problem-source" style="margin-top: 24px; padding: 10px 14px; border-radius: 6px; font-size: 13px;"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 만든 사람</div><div>백준 온라인 저지 · <a href="https://www.acmicpc.net/problem/13329" target="_blank" rel="noreferrer">13329번 문제</a></div><div style="margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--border);"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 수정한 사람</div><div style="display: flex; flex-direction: column; gap: 4px;"><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"><strong>`</strong></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 10. 13. 23:09 · <a href="https://woojoon.today/users/3612" style="color: inherit;">3612 정영록</a></span></div></div></div></div><hr><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap;"><h3 style="margin: 0px; cursor: pointer; user-select: none;">▸ 전체 제출 현황</h3><span class="muted" style="font-size: 13px;">시도 <b>1</b>명 · 성공 <b>1</b>명 · 제출 <b>1</b>건 · AC <b>1</b>건</span></div></div>
+</div>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="https://woojoon.today/">
+<link rel="stylesheet" href="https://woojoon.today/assets/index-8us7ZMJe.css">
+</head>
+<body>
+<div class="container">
+<div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Ruby V" style="background: rgb(255, 0, 98);">루비 5</span><h2 title="보송송" style="margin: 0px;">18624번 · 보송송</h2></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 15초 · 메모리 제한 512MB</span></div><hr><h3>문제</h3><div class="boj-content"><p>포켓몬들이 게임하는 모습을 보고 싶다고요? 마침 잘됐네요! 양처럼 생긴 전기 포켓몬 보송송이 전자식 숫자 맞히기 보드<sup>TM</sup>를 발견하고 신나게 놀 준비를 마쳤거든요!</p>
+
+<p>이 보드는 다섯 자리 숫자 표시창으로, 0부터 99 999까지의 모든 정수를 표시할 수 있습니다. 보송송이 전원을 켰을 때는 다섯 자리가 모두 0이었습니다. 보드는 시작과 함께 [L, R] 범위에서 비밀 정수 x를 하나 골랐습니다. 보송송은 이 숫자를 맞혀야 합니다. 전기 충격을 이용해 보드를 다음 두 가지 방식으로 조작할 수 있습니다.</p>
+
+<ul>
+	<li>표시창의 숫자 한 자리를 바꾼다.</li>
+	<li>표시된 숫자와 x를 비교해 x가 더 작은지, 같은지, 더 큰지 묻는다.</li>
+</ul>
+
+<p>보송송이 숨겨진 숫자를 정확히 알아내면 게임이 끝납니다.</p>
+
+<p>하지만 조작할 때마다 보송송의 전기가 조금씩 줄어듭니다. 그러니 가능한 한 적은 충격만으로 비밀 숫자를 알아내고 싶습니다. 보송송은 이미 최적의 전략을 찾아냈는데, 여러분도 찾아낼 수 있나요?</p></div><h3>입력</h3><div class="boj-content"><p>첫째 줄에 독립적인 테스트 케이스의 수 t (1 ≤ t ≤ 50)가 주어집니다. 다음 t개 줄에는 각 테스트 케이스를 나타내는 정수 L, R (1 ≤ L &lt; R ≤ 99 999)이 주어집니다.</p></div><h3>출력</h3><div class="boj-content"><p>각 테스트 케이스마다 보송송이 숨겨진 숫자를 정확히 맞히기 위해 필요한 최소 전기 충격 횟수를 출력합니다.</p>
+</div><div class="sample-section"><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">3
+97 107
+12043 12045
+61 69
+</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">6
+5
+7
+</pre></div></div></div><div class="problem-source" style="margin-top: 24px; padding: 10px 14px; border-radius: 6px; font-size: 13px;"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 만든 사람</div><div>백준 온라인 저지 · <a href="https://www.acmicpc.net/problem/18624" target="_blank" rel="noreferrer">18624번 문제</a></div><div style="margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--border);"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 수정한 사람</div><div style="display: flex; flex-direction: column; gap: 4px;"><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"><strong>'</strong></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 10. 31. 16:54 · <a href="https://woojoon.today/users/1113" style="color: inherit;">1113 이혁환</a></span></div><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"><strong>1</strong></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 10. 30. 09:41 · <a href="https://woojoon.today/users/3612" style="color: inherit;">3612 정영록</a></span></div><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 10. 30. 08:20 · <a href="https://woojoon.today/users/admin" style="color: inherit;">admin</a></span></div></div></div></div><hr><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap;"><h3 style="margin: 0px; cursor: pointer; user-select: none;">▸ 전체 제출 현황</h3><span class="muted" style="font-size: 13px;">시도 <b>1</b>명 · 성공 <b>1</b>명 · 제출 <b>1</b>건 · AC <b>1</b>건</span></div></div>
+</div>
+</body>
+</html>

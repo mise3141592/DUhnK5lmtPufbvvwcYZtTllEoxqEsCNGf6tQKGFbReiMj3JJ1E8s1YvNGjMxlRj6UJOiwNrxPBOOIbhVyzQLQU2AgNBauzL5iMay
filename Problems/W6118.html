@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="https://woojoon.today/">
+<link rel="stylesheet" href="https://woojoon.today/assets/index-8us7ZMJe.css">
+</head>
+<body>
+<div class="container">
+<div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Bronze II" style="background: rgb(173, 86, 0);">브론즈 2</span><h2 title="가위바위보 랜덤 판정" style="margin: 0px;">#6118번 · 가위바위보 랜덤 판정</h2></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 1초 · 메모리 제한 128MB</span></div><hr><h3>문제</h3><div class="boj-content"><p data-start="151" data-end="178" class="PDq2pG_selectionAnchorContainer">진헌이는 컴퓨터와 가위바위보 게임을 하려고 한다.<span aria-hidden="true" class="PDq2pG_selectionAnchor"></span></p><p data-start="180" data-end="203">가위바위보는 다음과 같이 숫자로 표현한다.</p><div class="group TyagGW_tableContainer"><div tabindex="-1" class="TyagGW_tableWrapper flex flex-col-reverse w-fit"><table data-start="205" data-end="265" class="w-fit min-w-(--thread-content-width)"><thead data-start="205" data-end="216"><tr data-start="205" data-end="216"><th data-start="205" data-end="210" data-col-size="sm" class="last:pe-10">숫자</th><th data-start="210" data-end="216" data-col-size="sm" class="last:pe-10">선택</th></tr></thead><tbody data-start="228" data-end="265"><tr data-start="228" data-end="240"><td data-start="228" data-end="234" data-col-size="sm"><code data-start="230" data-end="233">0</code></td><td data-start="234" data-end="240" data-col-size="sm">가위</td></tr><tr data-start="241" data-end="253"><td data-start="241" data-end="247" data-col-size="sm"><code data-start="243" data-end="246">1</code></td><td data-start="247" data-end="253" data-col-size="sm">바위</td></tr><tr data-start="254" data-end="265"><td data-start="254" data-end="260" data-col-size="sm"><code data-start="256" data-end="259">2</code></td><td data-start="260" data-end="265" data-col-size="sm">보</td></tr></tbody></table></div></div><p data-start="267" data-end="330">사용자의 선택과 난수를 생성하기 위한 <code data-start="288" data-end="294">seed</code>가 주어졌을 때, 컴퓨터가 선택한 값을 구하고 승패를 판정하시오.</p><p data-start="332" data-end="369">컴퓨터의 선택은 파이썬의 <code data-start="346" data-end="354">random</code> 모듈을 사용하여 결정한다.</p><p data-start="371" data-end="395">먼저 다음과 같이 난수의 시작값을 설정한다.</p><p data-start="371" data-end="395"><span class="ͼm" style="color: rgb(199, 37, 78); font-family: D2Coding, &quot;Fira Code&quot;, Consolas, Menlo, &quot;Courier New&quot;, monospace; font-size: 13px;">random</span><span class="ͼg" style="color: rgb(199, 37, 78); font-family: D2Coding, &quot;Fira Code&quot;, Consolas, Menlo, &quot;Courier New&quot;, monospace; font-size: 13px;">.</span><span style="background-color: rgb(241, 243, 245); color: rgb(199, 37, 78); font-family: D2Coding, &quot;Fira Code&quot;, Consolas, Menlo, &quot;Courier New&quot;, monospace; font-size: 13px;">seed(</span><span class="ͼm" style="color: rgb(199, 37, 78); font-family: D2Coding, &quot;Fira Code&quot;, Consolas, Menlo, &quot;Courier New&quot;, monospace; font-size: 13px;">seed</span><span style="background-color: rgb(241, 243, 245); color: rgb(199, 37, 78); font-family: D2Coding, &quot;Fira Code&quot;, Consolas, Menlo, &quot;Courier New&quot;, monospace; font-size: 13px;">)</span></p><p data-start="430" data-end="460">그 후 다음 코드를 이용하여 컴퓨터의 선택을 결정한다.</p><p data-start="430" data-end="460"><span class="ͼm" style="color: rgb(199, 37, 78); font-family: D2Coding, &quot;Fira Code&quot;, Consolas, Menlo, &quot;Courier New&quot;, monospace; font-size: 13px;">random</span><span class="ͼg" style="color: rgb(199, 37, 78); font-family: D2Coding, &quot;Fira Code&quot;, Consolas, Menlo, &quot;Courier New&quot;, monospace; font-size: 13px;">.</span><span style="background-color: rgb(241, 243, 245); color: rgb(199, 37, 78); font-family: D2Coding, &quot;Fira Code&quot;, Consolas, Menlo, &quot;Courier New&quot;, monospace; font-size: 13px;">randint(</span><span class="ͼj" style="color: rgb(199, 37, 78); font-family: D2Coding, &quot;Fira Code&quot;, Consolas, Menlo, &quot;Courier New&quot;, monospace; font-size: 13px;">0</span><span style="background-color: rgb(241, 243, 245); color: rgb(199, 37, 78); font-family: D2Coding, &quot;Fira Code&quot;, Consolas, Menlo, &quot;Courier New&quot;, monospace; font-size: 13px;">, </span><span class="ͼj" style="color: rgb(199, 37, 78); font-family: D2Coding, &quot;Fira Code&quot;, Consolas, Menlo, &quot;Courier New&quot;, monospace; font-size: 13px;">2</span><span style="background-color: rgb(241, 243, 245); color: rgb(199, 37, 78); font-family: D2Coding, &quot;Fira Code&quot;, Consolas, Menlo, &quot;Courier New&quot;, monospace; font-size: 13px;">)</span></p><p data-start="430" data-end="460"><span style="background-color: rgb(241, 243, 245); color: rgb(199, 37, 78); font-family: D2Coding, &quot;Fira Code&quot;, Consolas, Menlo, &quot;Courier New&quot;, monospace; font-size: 13px;"><br></span></p><h3 data-start="498" data-end="507">승패 규칙</h3><ul data-start="509" data-end="570">
+<li data-start="509" data-end="523">
+가위는 바위를 이긴다.
+</li>
+<li data-start="524" data-end="537">
+바위는 보를 이긴다.
+</li>
+<li data-start="538" data-end="551">
+보는 가위를 이긴다.
+</li>
+<li data-start="552" data-end="570">
+두 선택이 같으면 무승부이다.
+</li>
+</ul><p data-start="2605" data-end="2632" class="PDq2pG_selectionAnchorContainer">
+
+
+
+
+
+
+
+
+
+
+</p><p data-start="572" data-end="622">사용자가 이기면 <code data-start="581" data-end="586">WIN</code>, 컴퓨터가 이기면 <code data-start="597" data-end="603">LOSE</code>, 비기면 <code data-start="609" data-end="615">DRAW</code>를 출력한다.</p></div><h3>입력</h3><div class="boj-content"><p data-start="639" data-end="676" class="PDq2pG_selectionAnchorContainer">첫째 줄에 두 정수 <code data-start="650" data-end="656">seed</code>, <code data-start="658" data-end="664">user</code>가 공백으로 주어진다.<span aria-hidden="true" class="PDq2pG_selectionAnchor"></span></p><ul data-start="678" data-end="714">
+<li data-start="678" data-end="697">
+<code data-start="680" data-end="697">0 ≤ seed ≤ 10^9</code>
+</li>
+<li data-start="698" data-end="714">
+<code data-start="700" data-end="714">0 ≤ user ≤ 2</code>
+</li>
+</ul><p data-start="2935" data-end="2959" class="PDq2pG_selectionAnchorContainer">
+
+</p><p data-start="716" data-end="744"><code data-start="716" data-end="722">user</code>는 사용자의 가위바위보 선택을 나타낸다.</p></div><h3>출력</h3><div class="boj-content"><p data-start="761" data-end="785" class="PDq2pG_selectionAnchorContainer">첫째 줄에 컴퓨터가 선택한 숫자를 출력한다.<span aria-hidden="true" class="PDq2pG_selectionAnchor"></span></p><p data-start="787" data-end="805">둘째 줄에 게임 결과를 출력한다.</p><p data-start="3000" data-end="3024" class="PDq2pG_selectionAnchorContainer">
+
+</p><ul data-start="807" data-end="862">
+<li data-start="807" data-end="826">
+사용자가 이긴 경우: <code data-start="821" data-end="826">WIN</code>
+</li>
+<li data-start="827" data-end="846">
+사용자가 진 경우: <code data-start="840" data-end="846">LOSE</code>
+</li>
+<li data-start="847" data-end="862">
+비긴 경우: <code data-start="856" data-end="862">DRAW</code></li></ul></div><div class="sample-section"><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">10 0</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">2
+WIN</pre></div></div><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">10 1</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">2
+LOSE</pre></div></div><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 3</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">10 2</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 3</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">2
+DRAW</pre></div></div></div><div class="problem-source" style="margin-top: 24px; padding: 10px 14px; border-radius: 6px; font-size: 13px;"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 만든 사람</div><div>광주과학고등학교 · <a href="https://woojoon.today/users/1112">1112 이진헌</a></div><div style="margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--border);"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 수정한 사람</div><div style="display: flex; flex-direction: column; gap: 4px;"><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"><strong>`</strong></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 09. 01. 17:36 · <a href="https://woojoon.today/users/3612" style="color: inherit;">3612 정영록</a></span></div></div></div></div><hr><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap;"><h3 style="margin: 0px; cursor: pointer; user-select: none;">▸ 전체 제출 현황</h3><span class="muted" style="font-size: 13px;">시도 <b>2</b>명 · 성공 <b>2</b>명 · 제출 <b>5</b>건 · AC <b>2</b>건</span></div></div>
+</div>
+</body>
+</html>

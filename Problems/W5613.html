@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="https://woojoon.today/">
+<link rel="stylesheet" href="https://woojoon.today/assets/index-8us7ZMJe.css">
+</head>
+<body>
+<div class="container">
+<div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Diamond III" style="background: rgb(0, 180, 252);">다이아몬드 3</span><h2 title="원형 경기장 (Hard)" style="margin: 0px;">#5613번 · 원형 경기장 (Hard)</h2></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 2초 · 메모리 제한 1024MB</span></div><hr><h3>문제</h3><div class="boj-content"><div>중심이 원점인 원형 경기장이 있다. 경기장은 반지름이 A인 안쪽 담장과 반지름이 B인 바깥쪽 담장 사이의 고리 모양 영역이다.</div><div><br></div><div>경기장에는 원형 함정 N개가 놓여 있다. i번째 함정은 중심이 (xi, yi)이고 반지름이 ri인 원이며, 담장을 넘어 뻗어 있을 수도 있다.</div><div><br></div><div>크기가 없는 점으로 취급하는 로봇이 안쪽 담장을 한 바퀴 감싸고 제자리로 돌아오려 한다. 로봇은 담장을 넘을 수 없고, 어떤 함정의 내부나 경계도 지날 수 없다.</div><div><br></div><div>로봇이 어떤 경로로도 한 바퀴를 돌 수 없다면, 함정 중 일부만 남기고 나머지를 모두 없애도 여전히 한 바퀴를 돌 수 없게 만들 수 있다. 이때 남겨야 하는 함정 개수의 최솟값을 구하시오.</div></div><h3>입력</h3><div class="boj-content"><div>첫째 줄에 N, A, B가 주어진다. (1 &lt;= N &lt;= 200000, 1 &lt;= A &lt; B &lt;= 10^9)</div><div>다음 N개의 줄에 xi, yi, ri가 주어진다. (-10^9 &lt;= xi, yi &lt;= 10^9, 1 &lt;= ri &lt;= 10^9)</div></div><h3>출력</h3><div class="boj-content">로봇이 한 바퀴를 돌 수 있다면 -1을, 그렇지 않다면 남겨야 하는 함정 개수의 최솟값을 출력한다.</div><div class="sample-section"><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">1 10 1000
+505 0 495
+</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">1</pre></div></div><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">8 10 1000
+109 0 99
+307 0 99
+505 0 99
+703 0 99
+901 0 99
+-175 0 165
+-505 0 165
+-835 0 165
+</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">3</pre></div></div><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 3</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">4 10 1000
+300 0 200
+0 300 200
+-300 0 200
+0 -300 200
+</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 3</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">-1</pre></div></div></div><div class="problem-source" style="margin-top: 24px; padding: 10px 14px; border-radius: 6px; font-size: 13px;"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 만든 사람</div><div>광주과학고등학교 · <a href="https://woojoon.today/users/3612">3612 정영록</a></div><div style="margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--border);"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 수정한 사람</div><div style="display: flex; flex-direction: column; gap: 4px;"><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"><strong>`</strong></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 10. 13. 10:52 · <a href="https://woojoon.today/users/3612" style="color: inherit;">3612 정영록</a></span></div></div></div></div><hr><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap;"><h3 style="margin: 0px; cursor: pointer; user-select: none;">▸ 전체 제출 현황</h3><span class="muted" style="font-size: 13px;">시도 <b>2</b>명 · 성공 <b>1</b>명 · 제출 <b>4</b>건 · AC <b>2</b>건</span></div></div>
+</div>
+</body>
+</html>

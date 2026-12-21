@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="https://woojoon.today/">
+<link rel="stylesheet" href="https://woojoon.today/assets/index-8us7ZMJe.css">
+</head>
+<body>
+<div class="container">
+<div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Diamond IV" style="background: rgb(0, 180, 252);">다이아몬드 4</span><h2 title="마리오와 사악한 키노피오" style="margin: 0px;">11808번 · 마리오와 사악한 키노피오</h2></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 3초 · 메모리 제한 256MB</span></div><hr><h3>문제</h3><div class="boj-content"><p>마리오는 사악한 쿠파로부터 피치 공주를 구하기 위해 동분서주한다. 그러나 어떤 스테이지를 클리어하더라도, 어떤 작은 버섯 인간(키노피오)이 공주는 다른 성에 있다고 말할 뿐이었다. 마리오는 이 키노피오가 굉장히 사악한 존재이고, 단지 재미를 위해 마리오를 최대한 먼 성으로 보내려는 것이 틀림없다고 의심한다.</p>
+<p>마리오의 세계는 N개의 노드를 가진 트리(N-1개의 간선이 존재하며, 연결 그래프이고, 각 노드는 1부터 N까지의 번호를 가짐)의 형태이다.(어째서?)&nbsp;각 노드에는 성이 하나씩 존재하며, 각 간선은 하나의 스테이지를 의미한다. 마리오는 트리의 루트 노드에서 여행을 시작하여, 트리 위에서 이동하며(같은 정점이나 간선을 여러 번 지날 수 있다) 만나는 성마다&nbsp;키노피오의 지시에 따라&nbsp;피치 공주를 찾아 헤맨다. 스테이지 하나를 진행할 때는 일정한 시간이 소요된다(이 시간은 양쪽 방향에서 동일하다).</p>
+<p>키노피오는 K개의 서로 다른 성을 택하며(루트&nbsp;노드는 선택하지 않는다), 마리오는 이 성들을 반드시&nbsp;주어진 순서에 따라 방문해야만&nbsp;한다. 마리오는 반드시 여행을 루트 노드에서 시작하여, 루트 노드에서 끝내야 한다. 마리오는 항상 성으로 이동할 때마다 최단 경로를 통해서만 움직인다. 키노피오가 K개의 성을 뽑는 경우에 따라 마리오가 여행을 하는 데 걸리는 최장 시간은 얼마인가?</p></div><h3>입력</h3><div class="boj-content"><p>첫 번째 줄에는 테스트 케이스의 개수 T가 주어진다.&nbsp;(1 ≤ T ≤ 100)</p>
+<p>각 테스트 케이스의 첫 번째 줄에는 2개의 정수 N,&nbsp;K가 주어지며,&nbsp;(2 ≤ N ≤ 1,000) (1 ≤ K ≤ 100) (1 ≤ K ≤ N - 1)&nbsp;N은 성의 개수이고 K는 키노피오가 선택할 성의 개수이다.</p>
+<p>다음 N-1개의 줄에 걸쳐서 2~N번 노드의 정보가 순서대로 주어진다. 각 줄마다 2개의 정수&nbsp;P<sub>i,</sub>&nbsp;C<sub>i</sub>가 주어지며,&nbsp;(1 ≤ P<sub>i</sub>&nbsp;≤ N ) (0 ≤ C<sub>i</sub>&nbsp;≤ 100,000) 각각 해당 노드의 부모 노드 번호와, 부모와 자신 사이의 스테이지를 지나는 데 소요되는 시간을 의미한다.</p>
+<p>항상 루트 노드는 1번 노드이다.</p></div><h3>출력</h3><div class="boj-content"><p>각 테스트 케이스마다 한 줄에 걸쳐 “Case n:”의 양식과&nbsp;함께&nbsp;답을 출력한다. n은 테스트 케이스의 번호를 의미하며, 1부터 시작한다.</p></div><div class="sample-section"><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">3
+3 1
+1 5
+1 3
+4 2
+1 5
+1 3
+3 2
+5 3
+1 5
+1 3
+3 2
+3 10
+</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">Case 1: 10
+Case 2: 20
+Case 3: 46
+</pre></div></div></div><div class="problem-source" style="margin-top: 24px; padding: 10px 14px; border-radius: 6px; font-size: 13px;"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 만든 사람</div><div>백준 온라인 저지 · <a href="https://www.acmicpc.net/problem/11808" target="_blank" rel="noreferrer">11808번 문제</a></div><div style="margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--border);"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 수정한 사람</div><div style="display: flex; flex-direction: column; gap: 4px;"><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"><strong>문제 공개</strong></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 09. 08. 22:41 · <a href="https://woojoon.today/users/3612" style="color: inherit;">3612 정영록</a></span></div></div></div></div><hr><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap;"><h3 style="margin: 0px; cursor: pointer; user-select: none;">▸ 전체 제출 현황</h3><span class="muted" style="font-size: 13px;">시도 <b>1</b>명 · 성공 <b>1</b>명 · 제출 <b>1</b>건 · AC <b>1</b>건</span></div></div>
+</div>
+</body>
+</html>

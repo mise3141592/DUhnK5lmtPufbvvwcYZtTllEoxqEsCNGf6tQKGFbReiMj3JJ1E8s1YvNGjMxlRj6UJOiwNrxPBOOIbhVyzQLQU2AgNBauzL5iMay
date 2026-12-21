@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="https://woojoon.today/">
+<link rel="stylesheet" href="https://woojoon.today/assets/index-8us7ZMJe.css">
+</head>
+<body>
+<div class="container">
+<div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Diamond III" style="background: rgb(0, 180, 252);">다이아몬드 3</span><h2 title="이브이" style="margin: 0px;">18623번 · 이브이</h2></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 5초 · 메모리 제한 512MB</span></div><hr><h3>문제</h3><div class="boj-content"><p>이브이가 다양한 방법으로 진화한다는 건 잘 알려져 있습니다. 예를 들어, 진화의 돌 가까이에 가면 진화하곤 합니다.</p>
+
+<p>진화의 돌이 n개 있고, 각 돌에는 1부터 n까지의 번호가 붙어 있다고 합시다. 각 돌은 k개의 조각으로 나뉘어 있습니다. 이브이는 모든 조각을 k개의 더미로 나누었고, 더미에는 1부터 k까지 번호가 붙어 있습니다. 각 더미에는 정확히 n개의 조각이 있으며, 서로 다른 돌에서 나온 조각이 하나씩 들어 있습니다. 따라서 각 더미는 n개의 돌 조각을 순열로 늘어놓은 것이라고 볼 수 있습니다.</p>
+
+<p>이브이는 다음 작업을 k · n번 수행합니다. 비어 있지 않은 더미 하나를 골라 맨 위 조각을 꺼낸 뒤, 처음에는 비어 있는 조각 순서열의 끝에 붙입니다. 매 단계에서 서로 다른 번호의 더미를 골랐다면, 두 방법은 서로 다른 방법으로 셉니다. 작업을 마친 뒤 같은 돌에서 나온 조각이 k개 연속으로 놓이면 이브이는 뜻하지 않게 진화할 수도 있습니다. <s>진화하지 않은 이브이가 가장 귀여우므로</s>이브이를 페어리타입 기술을 배운 상태로 친밀도 진화를 시켰을 때가 가장 귀여우므로, 같은 돌의 조각만 들어 있는 길이 k의 구간이 하나도 없도록 더미를 하나의 순서열로 합치는 방법을 좋은 방법이라고 부릅니다.</p>
+
+<p>f(i, j)는 번호가 [i, j] 범위에 속하는 더미들을 합치는 좋은 방법의 수라고 합시다. 길이가 ℓ인 구간을 고려할 때는 이브이가 작업을 ℓ · n번만 수행하며, 길이 ℓ인 구간에 같은 돌의 조각만 들어가는 것을 금지한다고 가정합니다.</p>
+
+<p>다음 값을 계산하세요.</p>
+
+<p><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow data-mjx-texclass="INNER"><mo data-mjx-texclass="OPEN">(</mo><munderover><mo data-mjx-texclass="OP">∑</mo><mrow data-mjx-texclass="ORD"><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mrow data-mjx-texclass="ORD"><mi>k</mi></mrow></munderover><munderover><mo data-mjx-texclass="OP">∑</mo><mrow data-mjx-texclass="ORD"><mi>j</mi><mo>=</mo><mi>i</mi><mo>+</mo><mn>1</mn></mrow><mrow data-mjx-texclass="ORD"><mi>k</mi></mrow></munderover><mi>f</mi><mo stretchy="false">(</mo><mi>i</mi><mo>,</mo><mi>j</mi><mo stretchy="false">)</mo><mo data-mjx-texclass="CLOSE">)</mo></mrow><mspace width="1em"></mspace><mi>mod</mi><mstyle scriptlevel="0"><mspace width="0.167em"></mspace></mstyle><mstyle scriptlevel="0"><mspace width="0.167em"></mspace></mstyle><mo stretchy="false">(</mo><msup><mn>10</mn><mn>9</mn></msup><mo>+</mo><mn>7</mn><mo stretchy="false">)</mo><mtext>.</mtext></math></p>
+
+<p>그런데 알고 보니 이브이는 작업을 시작하기 전에 <strong>각 더미를 뒤섞었습니다</strong>! 따라서 각 더미에는 조각이 무작위 순열로 들어 있습니다. 입력에 주어지는 각 순열은 가능한 n!개의 순열 중 하나가 같은 확률로 선택되며, 각 더미의 순열은 서로 독립적으로 정해집니다.</p></div><h3>입력</h3><div class="boj-content"><p>첫째 줄에 더미의 수 k와 각 더미에 들어 있는 조각의 수 n이 주어집니다 (2 ≤ k, n ≤ 300).</p>
+
+<p>다음 k개 줄에는 각각 n개의 정수가 주어집니다. i번째 줄의 j번째 수는 a<sub>i,j</sub> (1 ≤ a<sub>i,j</sub> ≤ n, j ≠ l이면 a<sub>i,j</sub> ≠ a<sub>i,l</sub>)이며, i번째 더미의 위에서 j번째에 있는 조각이 어느 돌에서 나왔는지를 나타냅니다.</p></div><h3>출력</h3><div class="boj-content"><p>문제에서 설명한 합의 값을 출력하세요.</p>
+</div><div class="sample-section"><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">3 3
+1 2 3
+3 2 1
+1 3 2
+</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">1464
+</pre></div></div><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">4 2
+1 2
+2 1
+1 2
+2 1
+</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">2466
+</pre></div></div></div><div class="problem-source" style="margin-top: 24px; padding: 10px 14px; border-radius: 6px; font-size: 13px;"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 만든 사람</div><div>백준 온라인 저지 · <a href="https://www.acmicpc.net/problem/18623" target="_blank" rel="noreferrer">18623번 문제</a></div><div style="margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--border);"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 수정한 사람</div><div style="display: flex; flex-direction: column; gap: 4px;"><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"><strong>`</strong></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 10. 30. 09:39 · <a href="https://woojoon.today/users/3612" style="color: inherit;">3612 정영록</a></span></div><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 10. 30. 08:20 · <a href="https://woojoon.today/users/admin" style="color: inherit;">admin</a></span></div></div></div></div><hr><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap;"><h3 style="margin: 0px; cursor: pointer; user-select: none;">▸ 전체 제출 현황</h3><span class="muted" style="font-size: 13px;">시도 <b>2</b>명 · 성공 <b>1</b>명 · 제출 <b>4</b>건 · AC <b>2</b>건</span></div></div>
+</div>
+</body>
+</html>

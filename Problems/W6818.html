@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="https://woojoon.today/">
+<link rel="stylesheet" href="https://woojoon.today/assets/index-8us7ZMJe.css">
+</head>
+<body>
+<div class="container">
+<div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Diamond IV" style="background: rgb(0, 180, 252);">다이아몬드 4</span><h2 title="구재현 교수가 2126년에 TSP의 선형시간 알고리즘을 개발하여 컴퓨터 시스템이 붕괴된 후 쉬었음 청년이 된 내가 풍선으로 100년전 광곽에 가는 문제" style="margin: 0px;">15773번 · 구재현 교수가 2126년에 TSP의 선형시간 알고리즘을 개발하여 컴퓨터 시스템이 붕괴된 후 쉬었음 청년이 된 내가 풍선으로 100년전 광곽에 가는 문제</h2></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 1초 · 메모리 제한 1024MB</span></div><hr><h3>문제</h3><div class="boj-content"><p style="text-align: center;"><img alt="Falling Up" src="https://woojoon.today/static/images/upload_d6b497493abcb31dc145.png" style="width: 675px; "></p>
+<p style="text-align: center;">사진: Falling Up by KrmaL의 마지막 구간.</p>
+<p>서기 2126년, 구재현 교수에 의해 TSP (Traveling Salesperson Problem)의 선형시간 알고리즘이 개발되었다. 얼마 가지 않아 모든 컴퓨터 시스템은 붕괴되었고, 세상은 핵무기로 인해 황폐화 되었다. 컴퓨터 과학의 최고 전문가이던 당신 역시도 할 일을 잃게 되었고, 절망 속에 인생의 의미를 잃어버린 지 오래다. 과연 그동안 당신의 심장을 뛰게 하던 모든 것들은 어디로 갔을까? 끝없이 자신에게 질문한 끝에 내린 결론은...</p>
+<p><em>"MSPC를 처음 시작한 그 때 그 광주과학고등학교를 가면, 내 인생의 의미를 찾을 수 있지 않을까?"</em></p>
+<p>도로망이나 철도는 모두 황폐화된 지 오래이다. 그렇지만 열렬한 MSPC 참가자였던 당신은 100년 전 광주 대회에서 받았던 풍선을 여전히 가지고 있다. 만약 그 풍선으로 집을 띄울 수만 있다면...</p>
+<p>현재 당신에게는 <em>N</em>개의 풍선이 있고, 당신은 풍선을 하나씩 지붕에 매달아서 집을 하늘로 띄우려 한다. 각각의 풍선은 고도 제한 <em>L<sub>i</sub></em>와 용량 <em>D<sub>i</sub></em>가 있는데, 이는 기압의 영향으로 인하여 고도 <em>L<sub>i</sub></em>&nbsp;이하에서만 이 풍선을 불 수 있고, 이 풍선은 고도를 <em>D<sub>i</sub></em>만큼 상승시킨 후 터진다는 것을 뜻한다.</p>
+<p>당신의 여정은 고도 0에서 출발한다. 부풀어 있는 풍선이 2개 이상이면 집이 너무 빠른 속도로 상승할 수 있으니, 당신은 하나의 풍선을 불어서 지붕에 매단 후, 풍선이 터질 때가지 고도를 상승시키고, 터진 이후에 또 하나의 풍선을 불어서 터질 때까지 고도를 상승시키는 것을 반복해서 집을 띄울 예정이다. 편의상 터진 이후 풍선을 매다는 동안의 고도 변화는 없다고 가정한다. (즉, 풍선만이 유일하게 고도를 바꿀 수 있다.)</p>
+<p>최종 고도는 어느 위치던 간에 상관 없으나, 하나의 풍선은 터지기 전 까지 일정한 거리를 움직일 수 있으니, 최대한 많은 풍선을 터뜨리는 것이 좋다. 고로 당신은 터뜨릴 수 있는 풍선의 최대 개수를 계산한 후, 정말 광주과학고등학교로의 여행을 떠날 수 있는지를 계산해 보려고 한다. 100년 전의 MSPC 경험이, 이 문제를 해결하는 데 정말 도움을 줄 수 있을까?</p></div><h3>입력</h3><div class="boj-content"><p>첫 번째 줄에 풍선의 개수 <em>N</em>이 주어진다.</p>
+<p>이후 <em>N</em>개의 줄의 <em>i</em>번째 줄에는 풍선의 고도 제한 <em>L<sub>i</sub></em>와 풍선의 용량 <em>D<sub>i</sub></em>를 의미하는 정수 2개가 공백으로 구분되어 주어진다.</p></div><h3>출력</h3><div class="boj-content"><p>터뜨릴 수 있는 풍선의 최대 개수를 출력하여라.</p><h3>제한</h3><ul style="margin-top: 0px; margin-bottom: 10px; color: rgb(51, 51, 51); font-family: &quot;Open Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Apple SD Gothic Neo&quot;, &quot;Noto Sans CJK KR&quot;, &quot;Noto Sans KR&quot;, 나눔바른고딕, 나눔고딕, 맑은고딕, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;; font-size: medium; border-radius: 0px !important;"><li style="color: rgb(85, 85, 85); border-radius: 0px !important;">1 ≤&nbsp;<em style="border-radius: 0px !important;">N</em>&nbsp;≤ 250,000</li><li style="color: rgb(85, 85, 85); border-radius: 0px !important;">0 ≤&nbsp;<em style="border-radius: 0px !important;">L<span style="position: relative; font-size: 12px; line-height: 0; vertical-align: baseline; bottom: -0.25em; border-radius: 0px !important;">i</span></em>&nbsp;≤ 10<span style="position: relative; font-size: 12px; line-height: 0; vertical-align: baseline; top: -0.5em; border-radius: 0px !important;">15</span></li><li style="color: rgb(85, 85, 85); border-radius: 0px !important;">1 ≤&nbsp;<em style="border-radius: 0px !important;">D<span style="position: relative; font-size: 12px; line-height: 0; vertical-align: baseline; bottom: -0.25em; border-radius: 0px !important;">i</span></em>&nbsp;≤ 10<span style="position: relative; font-size: 12px; line-height: 0; vertical-align: baseline; top: -0.5em; border-radius: 0px !important;">9<br></span></li></ul></div><div class="sample-section"><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">3
+1 4
+1 5
+9 2
+</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">2
+</pre></div></div><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">4
+0 1
+0 2
+0 3
+0 4
+</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">1
+</pre></div></div></div><div class="problem-source" style="margin-top: 24px; padding: 10px 14px; border-radius: 6px; font-size: 13px;"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 만든 사람</div><div>백준 온라인 저지 · <a href="https://www.acmicpc.net/problem/15773" target="_blank" rel="noreferrer">15773번 문제</a></div><div style="margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--border);"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 수정한 사람</div><div style="display: flex; flex-direction: column; gap: 4px;"><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"><strong>`</strong></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 10. 28. 12:33 · <a href="https://woojoon.today/users/3612" style="color: inherit;">3612 정영록</a></span></div></div></div></div><hr><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap;"><h3 style="margin: 0px; cursor: pointer; user-select: none;">▸ 전체 제출 현황</h3><span class="muted" style="font-size: 13px;">시도 <b>1</b>명 · 성공 <b>1</b>명 · 제출 <b>1</b>건 · AC <b>1</b>건</span></div></div>
+</div>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="https://woojoon.today/">
+<link rel="stylesheet" href="https://woojoon.today/assets/index-8us7ZMJe.css">
+</head>
+<body>
+<div class="container">
+<div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Diamond II" style="background: rgb(0, 180, 252);">다이아몬드 2</span><h2 title="고압선" style="margin: 0px;">17625번 · 고압선</h2></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 2초 · 메모리 제한 512MB</span></div><hr><h3>문제</h3><div class="boj-content"><p>새로 건설하게 될 신도시에 대한 기반시설 설계가 진행중이다. 원활하고 안정적인 전력 공급을 위해 고압선을 이 도시를 가로지르도록 하기로 하였다. 하지만 고압선은 강력한 전자기장을 유도하기 때문에 거주지에서는 가능한 거리를 두고 싶다.</p>
+<p>도시의 거주지역을 평면 상의 N개의 점으로 표현하고, 고압선은 이 평면 상에서 완전한 직선 형태를 가진다고 가정하자. 이때, 고압선까지의 거리가 가장 가까운 거주지가 가장 큰 영향을 받게 되기 때문에, 최적의 고압선은 도시를 가로지르면서도 각 거주지점까지의 직선거리의 최솟값을 최대화해야 한다. 고압선(직선)이 도시를 가로지른다는 것은 구체적으로 고압선을 기준으로 양쪽에 모두 거주지점이 하나 이상 존재한다는 것을 의미한다.</p>
+<p>최적의 고압선 형태를 계산하고 이때의 각 거주지점까지의 직선거리의 최솟값을 출력하는 프로그램을 작성하시오.</p></div><h3>입력</h3><div class="boj-content"><p>첫 번째 줄에 신도시의 거주지점의 개수 N (2 ≤ N ≤ 2,000)이 주어지고, 이어지는 N줄에 각 거주지점의 좌표가 두 개의 정수로 주어진다. 좌표의 범위는 –10<sup>9</sup> 이상, 10<sup>9</sup> 이하이다, 입력으로 주어지는 두 거주지점이 정확히 같은 좌표를 가지는 경우는 없다.</p></div><h3>출력</h3><div class="boj-content"><p>입력에 주어진 거주지점에 대해 도시를 가로지르는 최적의 고압선 형태에서 거주지점까지의 직선거리의 최솟값을 실수 형태로 출력하시오. 출력한 실수의 값의 절대오차 혹은 상대오차가 10<sup>-6</sup> 이하이면 정답으로 판단한다. 참고로 절대오차는 |(출력한 값) – (정답)|을 의미하며, 상대오차는 |(출력한 값) – (정답)| / (정답)을 의미한다.</p></div><div class="sample-section"><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">4
+0 0
+1 1
+0 1
+1 0
+</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 1</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">0.5000000000</pre></div></div><div class="sample-row"><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 입력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">10
+-3 5
+0 0
+-1 6
+0 8
+8 2
+4 0
+7 -2
+2 6
+9 1
+9 2
+</pre></div><div class="sample-block"><div class="sample-header"><span class="sample-title">예제 출력 2</span><button type="button" class="sample-copy">복사</button></div><pre class="sample-pre">2.6678918754</pre></div></div></div><div class="problem-source" style="margin-top: 24px; padding: 10px 14px; border-radius: 6px; font-size: 13px;"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 만든 사람</div><div>백준 온라인 저지 · <a href="https://www.acmicpc.net/problem/17625" target="_blank" rel="noreferrer">17625번 문제</a></div><div style="margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--border);"><div class="muted" style="font-weight: 600; margin-bottom: 4px;">문제를 수정한 사람</div><div style="display: flex; flex-direction: column; gap: 4px;"><div style="font-size: 12px; display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap;"><span style="flex: 1 1 0%; min-width: 0px;"><strong>문제 공개</strong></span><span class="muted" style="font-size: 11px; white-space: nowrap;">26. 09. 09. 13:28 · <a href="https://woojoon.today/users/3612" style="color: inherit;">3612 정영록</a></span></div></div></div></div><hr><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap;"><h3 style="margin: 0px; cursor: pointer; user-select: none;">▸ 전체 제출 현황</h3><span class="muted" style="font-size: 13px;">시도 <b>1</b>명 · 성공 <b>1</b>명 · 제출 <b>3</b>건 · AC <b>1</b>건</span></div></div>
+</div>
+</body>
+</html>
