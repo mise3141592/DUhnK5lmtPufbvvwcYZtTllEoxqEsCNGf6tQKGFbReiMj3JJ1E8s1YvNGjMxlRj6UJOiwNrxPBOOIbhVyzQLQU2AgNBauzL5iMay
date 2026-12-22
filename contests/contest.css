@@ -92,10 +92,11 @@ td.c-no{width:150px;color:var(--muted);white-space:nowrap}
 .class-card .cc-badges{display:flex;gap:6px;flex-wrap:wrap}
 .class-card .cc-meta{font-size:12px;color:var(--muted);line-height:1.5}
 .class-card .cc-actions{display:flex;gap:6px;flex-wrap:wrap;padding:10px 14px;border-top:1px solid var(--border);background:var(--panel-2)}
-.cc-c1{background:#e0efff;color:#12385f}.cc-c2{background:#ece6ff;color:#3b2a78}.cc-c3{background:#fdf0c9;color:#6b4a00}
+.cc-c1{background:#e0efff;color:#12385f}.cc-c2{background:#ece6ff;color:#3b2a78}.cc-c3{background:#fdf0c9;color:#6b4a00}.cc-c4{background:#c9fdca;color:#065500}
 :root[data-theme=dark] .cc-c1{background:#12385f;color:#dbeafe}
 :root[data-theme=dark] .cc-c2{background:#3b2a78;color:#ede9fe}
 :root[data-theme=dark] .cc-c3{background:#5b4300;color:#fef3c7}
+:root[data-theme=dark] .cc-c4{background:#065500;color:#c9fdca}
 
 /* 대회 헤더 (contest-hero) */
 .contest-hero{border-radius:12px;padding:22px 24px;color:inherit;margin-bottom:16px;position:relative;overflow:hidden}
