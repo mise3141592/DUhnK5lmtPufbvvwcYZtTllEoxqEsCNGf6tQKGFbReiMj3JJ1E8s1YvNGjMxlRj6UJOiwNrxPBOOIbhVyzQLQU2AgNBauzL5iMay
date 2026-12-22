@@ -9,10 +9,10 @@
 <body>
 <div class="container">
 <div class="card markdown"><div class="problem-header"><div class="problem-title-row"><span class="tier-badge" title="Diamond I" style="background: rgb(0, 180, 252);">다이아몬드 1</span><h2 title="Fireworks" style="margin: 0px;">12736번 · Fireworks</h2></div><div class="problem-action-bar"><button class="secondary" style="font-size: 13px; padding: 4px 12px;">힌트</button></div></div><div style="margin-top: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><span class="muted">시간 제한 2초 · 메모리 제한 512MB</span></div><hr><h3>문제</h3><div class="boj-content"><p>불꽃놀이는 축제에서 가장 재미있는 행사 중 하나이다. 불꽃놀이에서 가장 중요한 것은 한 스위치에 도화선으로 연결된 모든 폭약이 계획된 시각에 동시에 폭발해야 한다는 것이다. 폭약들은 위험한 것이라 스위치에서 먼 위치에 설치되어 있고 여러 조각의 도화선들로 스위치에 연결되어 있다. 하나의 스위치에 여러개의 폭약을 연결하기 위해 도화선들은 트리에서 간선들이 연결된 것과 같은 방식으로 연결되어 있다 [Figure 1]. 스위치에서 시작된 불씨는 도화선을 따라서 움직인다. 불씨가 도화선들이 이어진 연결점을 만나면 그 연결점에 이어진 모든 도화선으로 퍼져나간다. 불씨들이 움직이는 속도는 모두 동일하다. [Figure 1]에는 6개의 폭약 {E1, E2, ..., E6}가 연결된 상태와 각 도화선의 길이가 표현되어 있다. 괄호 안의 숫자는 스위치에서 시각 에 불씨가 생겼다고 가정했을 때 각 폭약이 폭발하는 시각이다.</p>
-<p style="text-align: center;"><img alt="" src="https://woojoon.today/static/images/boj_549ca630efda47fcf19f07366729d859.png" style="height:241px; width:317px"></p>
+<p style="text-align: center;"><img alt="" src="images/fireworks 1.png" style="height:241px; width:317px"></p>
 <p style="text-align: center;">[Figure 1] 연결 상태</p>
 <p>불꽃놀이를 준비하는데 참여한 현민이 연결 상태를 하나 구성했다. 불행하게도, 현민이가 만든 연결 상태로는 모든 폭약이 동시에 폭발하지 않을 수 있다. 모든 폭약이 동시에 폭발하도록 하기 위해 일부 도화선들의 길이를 늘이거나 줄이려고 한다. 예를 들어, [Figure 1]의 모든 폭약이 시각 13에 폭발하게 하기 위해 도화선들의 길이를 [Figure 2]의 왼쪽에 있는 것과 같이 조정할 수 있다. 비슷하게, [Figure 1]의 폭약들이 모두 시각 14에 폭발하도록 하기 위해서는 [Figure 2]의 오른쪽에 있는 것과 같이 도화선의 길이를 조정할 수 있다.</p>
-<p style="text-align: center;"><img alt="" src="https://woojoon.today/static/images/boj_eea2f93bc4f8acd0f3b049292b3ce3ef.png" style="height:258px; width:586px"></p>
+<p style="text-align: center;"><img alt="" src="images/fireworks 2.png" style="height:258px; width:586px"></p>
 <p style="text-align: center;">[Figure 2] 동시에 폭발하도록 하기 위해 도화선의 길이를 조정한 예</p>
 <p>도화선의 길이를 조정하는 비용은 조정 전후의 길이 차이의 절댓값이다. 예를 들어, [Figure 1]의 연결 상태가 [Figure 2]의 왼쪽과 같이 바뀐 경우 비용은 6이다. 만약 [Figure 1]의 연결 상태가 [Figure 2]의 오른쪽과 같이 바뀐다면 비용은 5이다.</p>
 <p>도화선의 길이를 0으로 줄이는 것도 가능하다. 이 경우 도화선들의 연결 상태는 그대로 유지된다.</p>
