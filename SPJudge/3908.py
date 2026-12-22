@@ -1,0 +1,1 @@
+def check(test_input, user_output):return True,'OK'
