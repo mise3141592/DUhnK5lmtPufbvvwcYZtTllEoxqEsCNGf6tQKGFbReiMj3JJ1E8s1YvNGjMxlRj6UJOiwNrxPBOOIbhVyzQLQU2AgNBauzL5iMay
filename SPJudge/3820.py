@@ -1,0 +1,8 @@
+def check(test_input: str, user_output: str):
+    out = user_output.rstrip('\n')
+    lines = out.split('\n')
+
+    if len(lines) >= 1 and lines[0] == "eraser":
+        return True, "OK"
+
+    return False, "선생님과 학생을 제발 도와주세요..."
