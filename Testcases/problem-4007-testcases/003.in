@@ -1,0 +1,19 @@
+1 2
+Member0
+Member1
+15
+borrow Member1
+return Member1
+status Member0
+status Member0
+return Member0
+status Member1
+status Member1
+status Member1
+borrow Member1
+return Member0
+return Member1
+return Member1
+status Member0
+borrow Member0
+borrow Member0

@@ -1,0 +1,29 @@
+5
+-27 -26 -432 1040 33096
+0 -14 90 140 -980
+-9 0 162 62 -233
+0 -10 52 -980 -21878
+0 -24 36 96 84
+22
+1 isHyperbola
+1 isParabola
+4 normal
+3 isEllipse
+1 tangentline 10 -74
+4 cent
+4 isEllipse
+4 normal
+4 isEllipse
+4 isEllipse
+4 tangentline 62 -84
+3 normal
+5 isParabola
+4 isParabola
+4 isHyperbola
+5 normal
+3 isHyperbola
+4 cent
+2 isEllipse
+1 isParabola
+4 isEllipse
+3 isParabola

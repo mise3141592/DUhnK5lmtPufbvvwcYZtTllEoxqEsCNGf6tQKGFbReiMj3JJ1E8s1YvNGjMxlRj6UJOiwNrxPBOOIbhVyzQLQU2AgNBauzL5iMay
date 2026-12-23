@@ -1,0 +1,6 @@
+<ARTIFACT A> mana=0 stability=100
+<ARTIFACT B> mana=20 stability=15
+<ARTIFACT A> mana=0 stability=85
+<ARTIFACT B> mana=20 stability=0
+False
+True

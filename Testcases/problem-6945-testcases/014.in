@@ -1,0 +1,100 @@
+repeat 116767733
+    repeat 10
+        repeat 981458154
+            repeat 9
+                move 9
+            end
+        end
+        repeat 999999998
+            move 1000000000
+            cw
+            changex -636038857
+            changex -892080678
+            repeat 3
+                move 591965090
+                move 0
+                changex -977339915
+                move 928765629
+                move 230315296
+            end
+            changex -5
+            repeat 4
+                cw
+                changex -1
+                ccw
+                move -1000000000
+                ccw
+                move 6
+                ccw
+                changex -10
+                ccw
+            end
+            repeat 756407800
+                changey 344964036
+            end
+            ccw
+            changex 715316635
+            repeat 9
+                changex 2
+            end
+        end
+        changey 373923347
+        move 0
+        repeat 2
+            changey -1
+            changey -1
+        end
+    end
+    move -917713530
+    repeat 5
+        changex 985947701
+        move -1000000000
+        move 0
+        changex -1
+        move 1
+    end
+    move 256309148
+    move -663138372
+    changey -794775607
+    move -189237510
+    move -1000000000
+    repeat 4
+        repeat 174954588
+            changex 999999999
+            changex -6
+            repeat 5
+                move 1
+                move -903847833
+                move 0
+                ccw
+                cw
+                move -5
+                ccw
+                changex 2
+            end
+            move -3
+            move -1000000000
+        end
+    end
+    move 744222991
+    move -507968984
+    repeat 190634765
+        move -953749961
+        repeat 999999997
+            move -370633891
+        end
+    end
+    cw
+end
+move 964159920
+ccw
+changey 458710117
+cw
+repeat 828350380
+    move 4
+    move 763526885
+    move 1
+end
+move -10
+move 3
+changey -890064978

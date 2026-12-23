@@ -1,0 +1,15 @@
+6 8
+ground U0
+air U1
+ground U2
+ground U3
+ground U4
+ground U5
+resupply U4
+march U3 3
+march U1 15
+march U0 36
+march U5 45
+march U1 29
+march U0 49
+resupply U5

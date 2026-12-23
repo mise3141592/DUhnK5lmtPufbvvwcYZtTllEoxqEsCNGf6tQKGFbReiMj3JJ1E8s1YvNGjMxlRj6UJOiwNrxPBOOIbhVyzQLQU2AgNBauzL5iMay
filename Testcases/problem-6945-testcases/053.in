@@ -1,0 +1,27 @@
+repeat 274897597
+    repeat 766204146
+        repeat 938300604
+            repeat 186816188
+                repeat 348685886
+                    repeat 3
+                        repeat 3
+                            repeat 931954580
+                                repeat 736211787
+                                    repeat 4
+                                        ccw
+                                        changey -3
+                                        changex -363784382
+                                        changex 15839520
+                                        cw
+                                        move 1000000000
+                                        changex -4
+                                    end
+                                end
+                            end
+                        end
+                    end
+                end
+            end
+        end
+    end
+end

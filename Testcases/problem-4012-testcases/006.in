@@ -1,0 +1,58 @@
+12
+N2
+S8
+B10
+X17
+M16
+C14
+I1
+F16
+T1
+Y1
+M13
+T10
+44
+show S8
+reserve X17
+reserve T10
+cancel I1
+cancel B10
+reserve B10
+show B10
+cancel Y1
+reserve B10
+reserve N2
+reserve X17
+reserve B10
+cancel M16
+show X17
+show M13
+reserve X17
+reserve T10
+cancel I1
+cancel N2
+reserve I1
+cancel B10
+cancel S8
+show M16
+reserve Y1
+show Y1
+cancel T10
+cancel S8
+cancel C14
+show F16
+reserve C14
+cancel F16
+reserve T10
+cancel N2
+show N2
+cancel C14
+show N2
+cancel I1
+show I1
+cancel N2
+show N2
+show B10
+reserve X17
+cancel X17
+show C14

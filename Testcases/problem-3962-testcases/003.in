@@ -1,0 +1,10 @@
+2
+Book0 Author0
+Book1 Author1
+6
+return Book0
+info Book0
+return Book1
+info Book0
+info Book0
+return Book0

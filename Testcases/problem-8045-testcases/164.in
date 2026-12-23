@@ -1,0 +1,57 @@
+repeat 303463471
+    repeat 485569680
+        changex -457994775
+        changey 8
+    end
+    repeat 462186906
+        repeat 26553789
+            changey 24483902
+        end
+        changex 503309000
+    end
+    changey 4
+end
+repeat 671247600
+    repeat 3
+        repeat 1
+            repeat 9
+                changex -7
+            end
+        end
+        repeat 948781887
+            changey -34256129
+        end
+        repeat 475819739
+            changey 2
+        end
+    end
+    changex 735885594
+    repeat 7
+        repeat 9
+            repeat 667368518
+                repeat 535668492
+                    repeat 645948780
+                        changex 436102616
+                    end
+                end
+            end
+            repeat 274870176
+                repeat 291176106
+                    changey 6
+                end
+            end
+            changex 478738634
+        end
+    end
+end
+repeat 10
+    repeat 252823248
+        repeat 5
+            changey -1
+            changex -39922844
+        end
+        changex 1
+    end
+end
+changey 136476811
+changex 999999999

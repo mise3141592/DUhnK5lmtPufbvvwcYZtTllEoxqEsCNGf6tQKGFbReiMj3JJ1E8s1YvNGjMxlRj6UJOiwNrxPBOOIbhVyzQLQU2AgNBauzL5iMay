@@ -1,0 +1,14 @@
+repeat 999999998
+    cw
+    repeat 751746756
+        changey -1000000000
+    end
+    cw
+    repeat 79419160
+        changey 350065254
+    end
+end
+cw
+repeat 141112641
+    move -999999999
+end

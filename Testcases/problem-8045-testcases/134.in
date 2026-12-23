@@ -1,0 +1,15 @@
+repeat 10396
+    ccw
+    move -262670000
+    cw
+    move 488553232
+    move 551739488
+    move 468378276
+    move 344006298
+end
+move 556399879
+move 4
+move 9
+move -184577050
+ccw
+changex -556928860

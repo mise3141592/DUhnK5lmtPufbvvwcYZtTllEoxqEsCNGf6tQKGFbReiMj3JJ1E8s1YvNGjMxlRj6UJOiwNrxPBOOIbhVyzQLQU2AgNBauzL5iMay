@@ -1,0 +1,7 @@
+<ARTIFACT ASCEND> mana=100 stability=50
+<ARTIFACT FLOOR> mana=33 stability=50
+<ARTIFACT A> mana=0 stability=100
+<ARTIFACT A> mana=0 stability=85
+False
+<ARTIFACT EXTRACT> mana=0 stability=85
+<ARTIFACT AMPLIFY> mana=0 stability=85

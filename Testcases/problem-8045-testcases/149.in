@@ -1,0 +1,100 @@
+repeat 1
+    repeat 1
+        repeat 1
+            repeat 1
+                repeat 1
+                    repeat 1
+                        repeat 1
+                            repeat 1
+                                repeat 1
+                                    repeat 1
+                                        move -919909295
+                                        move -497750277
+                                        changey -6
+                                        changex 1000000000
+                                        ccw
+                                        cw
+                                        cw
+                                        move 46127493
+                                        move -198734498
+                                        cw
+                                        cw
+                                        move -864375118
+                                        move 453954747
+                                        move 835191926
+                                        move -1
+                                        cw
+                                        move 166759282
+                                        ccw
+                                        changey -314318520
+                                        changex -747467912
+                                        move -670841655
+                                        ccw
+                                        changey 9
+                                        move 1
+                                        cw
+                                        ccw
+                                        ccw
+                                        changex -3
+                                        ccw
+                                        changex 999999999
+                                        ccw
+                                        move -807572459
+                                        changex -7
+                                        ccw
+                                        changey -2
+                                        move -1
+                                        changey -1
+                                        changey 138831913
+                                        move 469823341
+                                        move 0
+                                        move 1
+                                        move 625204443
+                                        changex -123009253
+                                        changex -721076932
+                                        move -407251302
+                                        cw
+                                        ccw
+                                        ccw
+                                        changex -288760662
+                                        move 529258067
+                                        changey -150103575
+                                        cw
+                                        move 2
+                                        ccw
+                                        changey -7
+                                        changex -108527627
+                                        changey -4
+                                        changex 7
+                                        move -440052972
+                                        ccw
+                                        move -592486500
+                                        ccw
+                                        changey 987693185
+                                        move 3
+                                        changex 8
+                                        move -699474076
+                                        move 10
+                                        ccw
+                                        move 123864692
+                                        changey 1
+                                        changex -767257478
+                                        changey 3
+                                        ccw
+                                        changey 236858866
+                                        move -5
+                                        move 10
+                                        move 290151364
+                                        move 0
+                                        move 845354700
+                                        move -123864329
+                                    end
+                                end
+                            end
+                        end
+                    end
+                end
+            end
+        end
+    end
+end

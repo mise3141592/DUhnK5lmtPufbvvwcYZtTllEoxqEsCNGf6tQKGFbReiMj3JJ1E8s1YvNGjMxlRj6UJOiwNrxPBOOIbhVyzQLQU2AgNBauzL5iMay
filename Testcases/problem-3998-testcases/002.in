@@ -1,0 +1,61 @@
+28
+0 26 -38 -1664 25598
+-21 -30 -504 0 15906
+-25 0 1500 64 -24228
+0 12 -54 -1128 24780
+4 10 -40 -600 910
+-11 0 -968 -98 -24040
+0 -9 -60 756 -13116
+16 3 -1600 -156 -10175
+0 21 94 588 7312
+0 -6 -62 216 1094
+0 30 -80 60 -2050
+21 0 210 -88 701
+-2 7 4 -154 -18065
+-7 9 -210 864 -27617
+28 -18 616 1404 -30570
+25 0 -400 -40 120
+-1 22 -46 -1320 2648
+0 -2 64 -116 -3666
+23 0 506 -32 3999
+-11 18 -1012 -1296 15474
+-24 27 -1344 -1458 9144
+8 0 -464 74 9096
+-28 19 56 -988 -8096
+26 -14 -1300 756 -15956
+-4 12 32 -24 2220
+-7 -1 -126 -62 18920
+9 19 -576 684 -35635
+0 7 94 -588 15732
+31
+19 normal
+13 isParabola
+17 cent
+4 tangentline 616 -7
+12 tangentline -93 1850
+16 normal
+1 cent
+9 isEllipse
+11 tangentline 60 -10
+22 isEllipse
+21 tangentline 80 -31
+15 cent
+23 tangentline -91 3
+16 tangentline -14 -42
+14 isHyperbola
+18 tangentline 159 35
+8 isParabola
+1 isHyperbola
+12 tangentline -93 1850
+23 tangentline 95 -19
+14 cent
+12 normal
+23 tangentline -9 61
+11 normal
+6 isParabola
+19 tangentline -43 774
+22 normal
+15 isHyperbola
+11 cent
+5 tangentline -40 27
+14 isEllipse

@@ -1,0 +1,26 @@
+6
+S20
+T5
+G10
+J18
+C5
+E8
+18
+show T5
+cancel T5
+reserve E8
+cancel J18
+cancel J18
+show J18
+cancel T5
+cancel S20
+reserve T5
+cancel E8
+cancel C5
+cancel J18
+reserve E8
+cancel E8
+reserve S20
+show J18
+reserve J18
+reserve E8

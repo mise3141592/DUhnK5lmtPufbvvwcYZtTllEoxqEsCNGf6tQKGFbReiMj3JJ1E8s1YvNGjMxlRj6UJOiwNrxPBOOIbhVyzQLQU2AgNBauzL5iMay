@@ -1,0 +1,25 @@
+repeat 923254569
+    repeat 4
+        repeat 1
+            changex -280769354
+        end
+    end
+    changex -13651922
+    changey 866820259
+end
+repeat 353479941
+    changey -785653016
+    repeat 999999998
+        repeat 6
+            changex -212524197
+        end
+    end
+    repeat 560816279
+        changex -895652838
+        changex 20564635
+    end
+    changey 46145958
+end
+repeat 117463339
+    changey -212503358
+end

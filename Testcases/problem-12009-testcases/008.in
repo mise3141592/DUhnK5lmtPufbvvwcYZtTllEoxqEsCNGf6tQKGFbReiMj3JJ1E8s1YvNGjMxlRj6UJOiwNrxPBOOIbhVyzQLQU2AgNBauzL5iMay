@@ -1,0 +1,18 @@
+5 12
+1a1abAA 0 1 2
+B1aA10 1 2 0
+b1Bb00b 0 1 1
+aAAAbaAb 1 1 1
+1abaab1AAbb1Baa1AbB 2 1 2
+aAAAbaAb 1
+1abaab1AAbb1Baa1AbB 3
+b1Bb00b 3
+aAAAbaAb 1
+1a1abAA 2
+aAAAbaAb 2
+B1aA10 3
+1a1abAA 3
+aAAAbaAb 3
+1abaab1AAbb1Baa1AbB 3
+1abaab1AAbb1Baa1AbB 1
+1abaab1AAbb1Baa1AbB 3

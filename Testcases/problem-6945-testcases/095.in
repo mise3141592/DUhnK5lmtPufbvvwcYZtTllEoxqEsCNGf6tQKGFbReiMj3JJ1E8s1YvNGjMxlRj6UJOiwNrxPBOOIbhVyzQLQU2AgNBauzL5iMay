@@ -1,0 +1,14 @@
+changey 999999999
+move 337644766
+move 7
+cw
+repeat 5
+    changex -618000516
+    move -1
+    move -999999999
+    move 424986284
+end
+ccw
+repeat 999999997
+    cw
+end

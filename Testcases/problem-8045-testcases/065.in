@@ -1,0 +1,13 @@
+changex -8
+repeat 3
+    cw
+    repeat 1000000000
+        changey -1
+        ccw
+    end
+end
+repeat 6
+    cw
+    changey 1
+end
+move -105042949

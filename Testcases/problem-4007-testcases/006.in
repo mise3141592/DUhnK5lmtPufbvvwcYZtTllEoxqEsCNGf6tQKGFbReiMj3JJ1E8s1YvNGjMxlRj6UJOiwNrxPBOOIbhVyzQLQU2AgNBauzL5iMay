@@ -1,0 +1,41 @@
+5 7
+Member0
+Member1
+Member2
+Member3
+Member4
+Member5
+Member6
+32
+status Member6
+status Member6
+status Member5
+return Member0
+borrow Member6
+borrow Member5
+borrow Member1
+return Member2
+borrow Member6
+status Member3
+status Member0
+borrow Member1
+borrow Member5
+return Member3
+return Member1
+borrow Member1
+status Member1
+return Member4
+borrow Member1
+borrow Member0
+borrow Member1
+borrow Member1
+return Member2
+status Member1
+status Member5
+borrow Member1
+borrow Member5
+return Member3
+return Member0
+borrow Member3
+return Member1
+return Member0

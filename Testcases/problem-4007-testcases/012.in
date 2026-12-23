@@ -1,0 +1,55 @@
+8 8
+Member0
+Member1
+Member2
+Member3
+Member4
+Member5
+Member6
+Member7
+45
+return Member7
+borrow Member3
+status Member7
+borrow Member2
+return Member7
+borrow Member2
+status Member0
+return Member6
+status Member2
+status Member0
+borrow Member1
+borrow Member0
+status Member3
+return Member0
+return Member5
+status Member3
+status Member3
+return Member4
+status Member0
+return Member1
+return Member4
+status Member1
+return Member4
+status Member3
+borrow Member4
+status Member1
+return Member1
+return Member1
+borrow Member6
+status Member0
+borrow Member0
+borrow Member3
+return Member7
+return Member6
+status Member1
+status Member3
+return Member4
+return Member1
+borrow Member5
+borrow Member6
+borrow Member2
+borrow Member1
+return Member0
+borrow Member7
+return Member3

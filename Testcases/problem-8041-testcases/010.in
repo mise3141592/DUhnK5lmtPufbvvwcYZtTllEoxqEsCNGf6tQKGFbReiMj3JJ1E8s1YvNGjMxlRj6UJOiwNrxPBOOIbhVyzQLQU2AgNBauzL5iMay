@@ -1,0 +1,100 @@
+repeat 7157
+    changex 4
+    cw
+    repeat 1
+        ccw
+        ccw
+    end
+    ccw
+    ccw
+    move 5
+    repeat 1
+        ccw
+        move -999999999
+        changey -510511434
+        move -1
+        move -824287957
+        repeat 1
+            repeat 1
+                changey -8
+                ccw
+                repeat 1
+                    ccw
+                    ccw
+                    changex -3
+                    move 984416194
+                    repeat 1
+                        changey -529658411
+                        changey 376189988
+                        move -999999999
+                        ccw
+                        move 433162508
+                        move -412535833
+                        cw
+                        cw
+                        ccw
+                        changex -10
+                        cw
+                        ccw
+                    end
+                    changex -4
+                    move -794830967
+                    changey 0
+                    cw
+                    repeat 1
+                        changey -300277590
+                    end
+                    repeat 1
+                        cw
+                    end
+                end
+                move -3
+            end
+            changey -245680255
+            changex 130717927
+            repeat 1
+                ccw
+            end
+            move -260700472
+        end
+        repeat 1
+            cw
+            ccw
+        end
+        ccw
+    end
+    cw
+    repeat 1
+        ccw
+        repeat 1
+            move 0
+        end
+    end
+    repeat 1
+        repeat 1
+            repeat 1
+                ccw
+                ccw
+                changex -582458718
+            end
+        end
+        changey 9
+        repeat 1
+            move -897926639
+        end
+    end
+    move 999999999
+    repeat 1
+        ccw
+        ccw
+        cw
+    end
+    changex -189547246
+    ccw
+end
+repeat 1
+    cw
+    cw
+    ccw
+    move 10
+end

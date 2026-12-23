@@ -1,0 +1,100 @@
+repeat 4
+    repeat 718125958
+        repeat 567243310
+            changey 949208071
+            changex -766049538
+            move 215328156
+            repeat 8
+                repeat 99105758
+                    move -11259865
+                    move -226382685
+                end
+            end
+            changex -9
+            changex 616310223
+            ccw
+            repeat 1681629
+                cw
+            end
+        end
+        repeat 716773819
+            changex 63119037
+            changex -999999999
+        end
+        ccw
+    end
+    ccw
+    repeat 235680114
+        move -1
+    end
+end
+repeat 1
+    repeat 5
+        repeat 4
+            repeat 715754481
+                cw
+                ccw
+                changey 681362661
+                move 1
+            end
+        end
+        repeat 596074417
+            changey 245829722
+            changex -581875493
+            move -335482819
+            repeat 652476945
+                changey -653632055
+                cw
+                changey -2
+            end
+            repeat 385648796
+                repeat 8
+                    ccw
+                    move -7
+                end
+                move 659109142
+            end
+            move 1000000000
+            ccw
+        end
+        move -792259724
+        changey 0
+        changey 0
+        changey 1000000000
+    end
+    repeat 3
+        ccw
+        repeat 43847194
+            repeat 6
+                move -858161561
+            end
+            cw
+            ccw
+            cw
+            cw
+            changey -1000000000
+            changey -138564828
+        end
+    end
+    repeat 5529557
+        cw
+        changey -8
+        cw
+        repeat 999999998
+            ccw
+        end
+    end
+    move 7
+    repeat 999999999
+        move -999999999
+    end
+end
+changey -134624317
+changex 0
+cw
+repeat 999999998
+    move 7
+    changey -580711815
+    changey 10
+end
+move 712915187

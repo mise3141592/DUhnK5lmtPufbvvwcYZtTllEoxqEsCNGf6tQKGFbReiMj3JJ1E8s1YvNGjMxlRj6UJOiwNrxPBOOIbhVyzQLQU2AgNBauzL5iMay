@@ -1,0 +1,33 @@
+move -972874595
+changey -10
+move -365520957
+changex -149764015
+repeat 3
+    repeat 959012966
+        repeat 2
+            move 3
+            repeat 4
+                repeat 999999999
+                    repeat 506317023
+                        cw
+                    end
+                end
+            end
+            move -1000000000
+        end
+        repeat 432234271
+            move 999999999
+        end
+    end
+    repeat 6
+        repeat 447489896
+            move -586880817
+        end
+        changex -1
+    end
+    repeat 331174102
+        changex -849132678
+    end
+    move -10
+end
+cw

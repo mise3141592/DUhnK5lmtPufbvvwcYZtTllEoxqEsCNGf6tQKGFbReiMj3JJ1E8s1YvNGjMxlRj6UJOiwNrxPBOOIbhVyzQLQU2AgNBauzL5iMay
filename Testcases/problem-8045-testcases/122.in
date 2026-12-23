@@ -1,0 +1,15 @@
+repeat 150467
+    ccw
+    move 473047516
+    move 7
+    move 151285379
+end
+repeat 199064
+    changex 10
+    cw
+end
+repeat 1
+    move 0
+end
+changey -5
+move 0

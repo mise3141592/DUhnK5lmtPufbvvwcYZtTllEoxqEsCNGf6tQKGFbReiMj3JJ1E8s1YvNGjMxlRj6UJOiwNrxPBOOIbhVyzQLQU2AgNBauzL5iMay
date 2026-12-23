@@ -1,0 +1,100 @@
+changey -999999999
+changey 999999999
+repeat 9
+    changey 1
+    changey -7
+    repeat 6
+        changey 5
+        repeat 724062347
+            repeat 9
+                changey 338653768
+                repeat 999999998
+                    changex -712102483
+                end
+                changey -983540419
+                repeat 10
+                    repeat 3
+                        changey 10
+                    end
+                    changex 0
+                end
+            end
+            repeat 927135226
+                repeat 938902257
+                    changex -999999999
+                    changey 10
+                    changey 550458120
+                end
+                repeat 10
+                    changey 7
+                end
+                repeat 3
+                    changey -311247990
+                    changey 7
+                    changey 487003508
+                    changey -724036376
+                end
+            end
+            changey -4
+            changey 1
+            changey 283471409
+            repeat 1
+                repeat 1
+                    repeat 3
+                        changex 20971251
+                        changey 0
+                        changey -866704751
+                        changey 2
+                        changex -52199164
+                        changey 440313936
+                        changey 211910115
+                    end
+                    changey 732240489
+                end
+            end
+            changey -328480015
+        end
+        changex -417817758
+    end
+    repeat 4
+        changey 853612715
+        repeat 798728190
+            repeat 2
+                repeat 999999997
+                    changey -892459512
+                    changey -221994569
+                end
+                changey 151227282
+                changey 0
+            end
+            repeat 99557929
+                changey -9
+                repeat 999999999
+                    repeat 119912077
+                        changey 294369661
+                        changey 236720305
+                        changey 1
+                        changex -4
+                    end
+                    changex 0
+                end
+                repeat 5
+                    changey 8
+                    changey 5
+                end
+                changey 4
+                changey 6
+                changey 2
+                changex 3
+                changex 571416446
+            end
+            changey 1
+        end
+        changex 5407703
+        changey -999999999
+    end
+end
+changey -9
+repeat 10
+    changey 4
+end

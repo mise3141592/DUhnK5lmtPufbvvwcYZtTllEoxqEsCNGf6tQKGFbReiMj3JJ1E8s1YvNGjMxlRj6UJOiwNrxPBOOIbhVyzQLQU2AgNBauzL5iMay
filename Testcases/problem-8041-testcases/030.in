@@ -1,0 +1,48 @@
+repeat 14203
+    repeat 3
+        repeat 1
+            repeat 1
+                repeat 1
+                    repeat 1
+                        repeat 1
+                            repeat 1
+                                repeat 1
+                                    repeat 1
+                                        repeat 1
+                                            repeat 1
+                                                repeat 1
+                                                    repeat 1
+                                                        repeat 1
+                                                            repeat 1
+                                                                repeat 1
+                                                                    repeat 1
+                                                                        changey -10
+                                                                        changex -5
+                                                                        ccw
+                                                                        changey 214544329
+                                                                        move -1000000000
+                                                                        changey -482303041
+                                                                        changey 811634423
+                                                                        move 0
+                                                                        move 0
+                                                                        move 3
+                                                                        changey -767177457
+                                                                        ccw
+                                                                    end
+                                                                end
+                                                            end
+                                                        end
+                                                    end
+                                                end
+                                            end
+                                        end
+                                    end
+                                end
+                            end
+                        end
+                    end
+                end
+            end
+        end
+    end
+end

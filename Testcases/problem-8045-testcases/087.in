@@ -1,0 +1,13 @@
+repeat 3
+    move 1000000000
+    cw
+    repeat 446763274
+        ccw
+    end
+end
+repeat 7
+    move 877959915
+    ccw
+end
+move -762245942
+ccw

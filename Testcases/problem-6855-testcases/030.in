@@ -1,0 +1,36 @@
+35
+drop low 80
+refit high
+drop high 83
+refit high
+drop low 67
+drop high 21
+refit low
+drop low 9
+drop low 73
+refit low
+drop high 82
+drop high 40
+refit high
+drop low 11
+drop high 41
+refit high
+refit low
+drop low 83
+drop high 43
+refit low
+drop low 9
+refit high
+drop high 63
+refit low
+drop low 89
+drop high 24
+drop low 29
+drop high 56
+drop low 49
+drop low 83
+drop low 67
+drop high 38
+drop low 25
+refit high
+drop high 33

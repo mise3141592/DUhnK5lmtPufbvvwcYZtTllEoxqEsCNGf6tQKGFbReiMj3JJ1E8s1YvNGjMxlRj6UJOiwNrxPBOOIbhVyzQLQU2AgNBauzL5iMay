@@ -1,0 +1,47 @@
+46
+add Sword 20712 935
+show
+add Shield 91066 377
+add Armor 61123 726
+add Helmet 34514 353
+add Bow 46553 817
+add Apple 95240 524
+add Gem 59709 861
+add Potion 60439 579
+total
+add Armor 90968 662
+remove Potion 503
+show
+total
+add Boots 22570 629
+show
+remove Sword 294
+remove Shield 909
+show
+show
+add Potion 61429 743
+total
+remove Helmet 945
+remove Shield 557
+show
+add Bow 40648 319
+add Armor 50711 927
+remove Ring 801
+add Apple 62187 146
+add Ring 51091 386
+add Apple 97139 95
+add Sword 59071 916
+add Apple 20759 843
+remove Ring 894
+show
+add Sword 62189 864
+add Ring 30380 797
+total
+add Apple 88901 87
+remove Sword 342
+total
+total
+add Sword 81076 958
+total
+remove Apple 562
+total

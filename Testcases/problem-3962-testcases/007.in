@@ -1,0 +1,27 @@
+19
+Book0 Author0
+Book1 Author1
+Book2 Author2
+Book3 Author3
+Book4 Author4
+Book5 Author5
+Book6 Author6
+Book7 Author7
+Book8 Author8
+Book9 Author9
+Book10 Author10
+Book11 Author11
+Book12 Author12
+Book13 Author13
+Book14 Author14
+Book15 Author15
+Book16 Author16
+Book17 Author17
+Book18 Author18
+6
+return Book15
+borrow Book1
+info Book4
+return Book18
+return Book11
+return Book0

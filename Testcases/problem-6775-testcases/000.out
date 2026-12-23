@@ -1,0 +1,5 @@
+<ARTIFACT AB> mana=15 stability=60
+<ARTIFACT EXTRACT> mana=5 stability=40
+<ARTIFACT AMPLIFY> mana=30 stability=40
+<ARTIFACT DIVIDE> mana=3 stability=40
+<ARTIFACT REMAINDER> mana=1 stability=40

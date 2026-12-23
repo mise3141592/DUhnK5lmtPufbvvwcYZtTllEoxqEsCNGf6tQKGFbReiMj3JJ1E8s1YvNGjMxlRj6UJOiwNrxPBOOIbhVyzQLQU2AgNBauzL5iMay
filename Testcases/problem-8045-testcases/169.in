@@ -1,0 +1,100 @@
+changex 187864045
+changey -999999999
+changey 502310724
+repeat 1
+    changex -245334349
+    changex -10
+    changey 935167756
+    changex -2
+end
+repeat 582633685
+    changey -7
+    changex 659893138
+    repeat 7
+        repeat 354631915
+            changey -54429763
+            changex -7
+            repeat 1000000000
+                changey -653615596
+                changey 73379312
+                changey -763879783
+                changex -7
+                repeat 8
+                    changex 210896061
+                    changey 45299723
+                end
+                changex 0
+            end
+            changex -808297629
+            changey 68717014
+        end
+        repeat 8
+            changex -234074713
+            changey 0
+            repeat 613460909
+                changex -731425102
+                changey -724815105
+                changex -6
+            end
+        end
+        changey 324852888
+        changex -1000000000
+        repeat 76397716
+            changex -10
+            repeat 1
+                repeat 8
+                    changey -293316838
+                    changex -5
+                    changey 6
+                end
+                changex -550966860
+            end
+        end
+    end
+    repeat 990558690
+        changey -1
+        changey -10
+    end
+    changex 109107942
+end
+repeat 734526921
+    changey -329428857
+    changey 145234712
+    repeat 5
+        repeat 903240778
+            changey -5
+            changex 373370809
+        end
+    end
+    changey -999999999
+end
+repeat 71338601
+    changex -3
+    repeat 934454072
+        changey 750934801
+    end
+end
+changey 157306871
+changex -931899152
+changex 7
+changex -53735412
+changey 542225562
+changey 1
+changey -366798840
+changey -926051951
+changey -44016543
+changey -8
+changex -427919470
+changey -73831115
+repeat 8
+    changey -663464276
+    changey -87976234
+    changex -732288251
+    changey 814244703
+    repeat 786222355
+        changey -5
+        changey -999999999
+        changex 986076136
+    end
+    changey 5
+end

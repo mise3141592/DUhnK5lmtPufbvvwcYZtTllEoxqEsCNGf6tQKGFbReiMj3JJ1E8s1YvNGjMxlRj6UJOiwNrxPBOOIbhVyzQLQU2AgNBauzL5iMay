@@ -1,0 +1,100 @@
+repeat 999999997
+    repeat 999999998
+        changey 933176247
+        move 597476957
+    end
+    repeat 36281239
+        repeat 2
+            repeat 3
+                ccw
+                repeat 292948088
+                    changex 999999999
+                end
+            end
+            changex 140227390
+            cw
+            changey -1
+        end
+    end
+    repeat 94160470
+        ccw
+        move -10
+    end
+    ccw
+    repeat 964394646
+        move 314236233
+    end
+    move -8
+end
+repeat 478628973
+    ccw
+    move 653919363
+    repeat 864904134
+        repeat 5
+            repeat 986493605
+                repeat 702141336
+                    repeat 966140246
+                        repeat 583826516
+                            changex 488433691
+                        end
+                    end
+                    repeat 978734658
+                        repeat 1
+                            changex -999999999
+                            changex 893301067
+                        end
+                        changey 1
+                    end
+                    changex -449842404
+                end
+            end
+            repeat 5
+                changey 6
+                changex -1
+            end
+            repeat 3
+                move 0
+                changey 4
+            end
+            ccw
+            changey 142840465
+        end
+        repeat 1
+            cw
+            move 111891228
+        end
+        move -687260288
+        move -379050514
+    end
+    changey -679713836
+    changex 167040044
+    repeat 682304489
+        repeat 357428837
+            repeat 819927749
+                move -7
+            end
+        end
+        changex 6
+    end
+    repeat 234077714
+        repeat 999999999
+            move 9
+        end
+    end
+    cw
+end
+repeat 1
+    repeat 191646731
+        repeat 444458437
+            move 157476521
+        end
+    end
+    move -171789156
+    cw
+end
+repeat 1
+    move 10
+    changex 236700912
+end
+ccw
+move 999999999

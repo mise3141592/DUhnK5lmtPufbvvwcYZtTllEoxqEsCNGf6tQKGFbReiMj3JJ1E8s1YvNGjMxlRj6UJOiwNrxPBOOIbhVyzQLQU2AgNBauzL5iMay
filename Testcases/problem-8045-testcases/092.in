@@ -1,0 +1,22 @@
+ccw
+repeat 415005160
+    repeat 5
+        repeat 90460554
+            ccw
+            ccw
+        end
+        ccw
+        cw
+        repeat 1000000000
+            ccw
+            changey 1
+        end
+    end
+    changey -4
+    cw
+    repeat 1000000000
+        cw
+    end
+end
+move -1
+changey -1

@@ -1,0 +1,33 @@
+8
+H15
+U5
+C10
+D15
+E17
+S15
+C20
+Z20
+23
+reserve H15
+cancel C20
+reserve U5
+show U5
+reserve C20
+reserve U5
+show H15
+reserve C20
+reserve D15
+cancel C10
+reserve C20
+show U5
+show E17
+reserve C10
+cancel D15
+show U5
+show U5
+show H15
+cancel D15
+cancel C20
+show Z20
+cancel Z20
+reserve E17

@@ -1,0 +1,22 @@
+6
+P11
+F6
+U6
+Y11
+H19
+E13
+14
+cancel P11
+cancel H19
+reserve P11
+show H19
+cancel U6
+reserve F6
+reserve U6
+show P11
+cancel U6
+reserve F6
+cancel U6
+show E13
+reserve U6
+cancel H19

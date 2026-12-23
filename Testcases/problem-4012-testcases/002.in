@@ -1,0 +1,47 @@
+5
+D5
+N2
+G1
+Z8
+X1
+40
+reserve Z8
+cancel D5
+cancel D5
+show Z8
+show D5
+cancel Z8
+show N2
+cancel D5
+reserve D5
+show D5
+reserve X1
+show Z8
+cancel N2
+show D5
+cancel N2
+show Z8
+cancel N2
+show N2
+cancel N2
+reserve G1
+show Z8
+reserve D5
+reserve G1
+show G1
+cancel X1
+show X1
+cancel N2
+show G1
+show Z8
+show Z8
+cancel D5
+show N2
+cancel Z8
+cancel N2
+show X1
+reserve G1
+show Z8
+reserve X1
+show N2
+cancel Z8

@@ -1,0 +1,100 @@
+repeat 999999998
+    repeat 7
+        move 204745040
+    end
+end
+ccw
+move 649334013
+repeat 999999997
+    repeat 999999998
+        repeat 999999997
+            repeat 850701027
+                repeat 10
+                    move -1
+                end
+                repeat 999999999
+                    cw
+                end
+                repeat 769490374
+                    repeat 6
+                        repeat 2
+                            move -851497970
+                            ccw
+                        end
+                    end
+                end
+                repeat 999999999
+                    repeat 5
+                        repeat 63503661
+                            repeat 959034623
+                                move -1000000000
+                            end
+                        end
+                        changex 1
+                    end
+                end
+                repeat 4
+                    changex 737035385
+                    move 878493310
+                    move 689278359
+                    move 677429839
+                end
+                move 6
+                changex -1000000000
+                repeat 405709136
+                    cw
+                    ccw
+                end
+            end
+            repeat 6881188
+                changex -10
+            end
+            changex -378112946
+            move 628805034
+        end
+        repeat 999999997
+            move 0
+            move 1000000000
+            changey 999999999
+        end
+        repeat 5
+            ccw
+            ccw
+        end
+        repeat 875234674
+            ccw
+        end
+    end
+    repeat 10
+        repeat 2
+            changey 0
+        end
+    end
+    repeat 2
+        repeat 3
+            ccw
+        end
+        cw
+        move 669557039
+    end
+    ccw
+end
+repeat 4
+    changey -917155021
+    repeat 30686977
+        repeat 1000000000
+            move -835286929
+            move 1000000000
+            ccw
+        end
+    end
+    move 5
+    move -999999999
+end
+repeat 2
+    ccw
+    repeat 9
+        move 757672089
+    end
+end
+changey -5

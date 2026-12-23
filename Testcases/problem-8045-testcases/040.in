@@ -1,0 +1,100 @@
+repeat 607494863
+    repeat 2
+        ccw
+        repeat 511790156
+            ccw
+            ccw
+        end
+        repeat 444731804
+            move -9
+        end
+    end
+    move 942689361
+    repeat 455516435
+        move 10
+        repeat 6
+            repeat 4
+                repeat 8
+                    repeat 282208664
+                        move 107858588
+                    end
+                    move 349349273
+                end
+                repeat 1
+                    changey -593556978
+                    repeat 3
+                        move 165557506
+                        repeat 4
+                            repeat 839934899
+                                repeat 601514576
+                                    move -10
+                                end
+                            end
+                            move -1000000000
+                        end
+                        move -8
+                        ccw
+                    end
+                    repeat 627940606
+                        changey -1000000000
+                    end
+                    changex -1
+                    move -314521441
+                end
+            end
+            changey -1000000000
+        end
+        repeat 3
+            move 999999999
+        end
+    end
+    repeat 999999997
+        repeat 215361958
+            repeat 2
+                move -874888473
+                cw
+            end
+            changey -664853716
+            cw
+        end
+        ccw
+        move 0
+    end
+    repeat 2
+        repeat 999999999
+            ccw
+            repeat 1
+                move 331630724
+                cw
+            end
+        end
+        move -587314597
+    end
+    repeat 751140914
+        cw
+    end
+end
+ccw
+repeat 2
+    repeat 999999997
+        repeat 634950782
+            repeat 459085137
+                move -300591387
+            end
+            changey 96990660
+        end
+        repeat 999999997
+            repeat 2
+                move -871185756
+                ccw
+            end
+        end
+        changex 251534269
+        move 999999999
+    end
+    repeat 9
+        move 887221433
+        ccw
+    end
+    changex 9
+end

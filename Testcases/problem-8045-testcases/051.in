@@ -1,0 +1,51 @@
+repeat 2
+    repeat 888247509
+        repeat 5
+            repeat 6
+                repeat 690189454
+                    repeat 975035751
+                        repeat 1000000000
+                            repeat 542028920
+                                repeat 7
+                                    repeat 663838893
+                                        repeat 3
+                                            repeat 5
+                                                repeat 5
+                                                    repeat 894252579
+                                                        repeat 9
+                                                            repeat 541235800
+                                                                repeat 2
+                                                                    changey -1
+                                                                    changex -831751136
+                                                                    move -490581293
+                                                                    cw
+                                                                    ccw
+                                                                    changex -6
+                                                                    cw
+                                                                    move -1000000000
+                                                                    move 346594930
+                                                                    cw
+                                                                    cw
+                                                                    move -999999999
+                                                                    move 77303116
+                                                                    move -1
+                                                                    changey -999999999
+                                                                    changex 586599035
+                                                                    cw
+                                                                end
+                                                            end
+                                                        end
+                                                    end
+                                                end
+                                            end
+                                        end
+                                    end
+                                end
+                            end
+                        end
+                    end
+                end
+            end
+        end
+    end
+end

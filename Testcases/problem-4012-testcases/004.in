@@ -1,0 +1,34 @@
+6
+G14
+S19
+Y6
+D8
+A14
+Y1
+26
+reserve A14
+show S19
+show D8
+cancel A14
+show D8
+reserve S19
+reserve Y1
+cancel A14
+reserve Y1
+reserve Y1
+show S19
+cancel G14
+cancel G14
+show D8
+cancel Y1
+cancel Y1
+show D8
+cancel A14
+cancel S19
+reserve G14
+cancel S19
+cancel S19
+cancel Y1
+cancel Y1
+show D8
+show D8

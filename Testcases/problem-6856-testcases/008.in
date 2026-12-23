@@ -1,0 +1,27 @@
+2 24
+air U0
+ground U1
+march U0 6
+march U0 26
+resupply U1
+march U1 32
+march U1 6
+march U0 45
+march U1 31
+resupply U1
+resupply U1
+march U0 25
+resupply U1
+march U0 22
+march U0 32
+resupply U0
+march U0 39
+march U0 32
+resupply U0
+resupply U1
+resupply U1
+march U1 55
+resupply U0
+march U0 35
+resupply U1
+resupply U1

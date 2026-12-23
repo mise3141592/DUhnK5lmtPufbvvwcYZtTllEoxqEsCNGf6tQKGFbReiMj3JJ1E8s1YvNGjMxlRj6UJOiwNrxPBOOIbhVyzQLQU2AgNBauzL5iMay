@@ -1,0 +1,33 @@
+changex 7
+move 1000000000
+cw
+changex 738122404
+cw
+changey -1000000000
+cw
+move 1
+move -1000000000
+ccw
+move -549638981
+move 1
+cw
+cw
+move 1000000000
+move 0
+changex 2
+changex 1000000000
+move 5
+cw
+cw
+ccw
+changey 230089674
+move 27454384
+move 282254302
+move -734719563
+changey -838113597
+ccw
+ccw
+move -5
+changex -174122058
+move -1000000000
+changex 432227502

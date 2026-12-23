@@ -1,0 +1,40 @@
+4 4
+Member0
+Member1
+Member2
+Member3
+34
+borrow Member1
+borrow Member0
+borrow Member1
+return Member1
+return Member0
+return Member3
+return Member3
+return Member1
+return Member0
+borrow Member1
+status Member2
+return Member3
+status Member3
+status Member0
+borrow Member2
+return Member0
+borrow Member3
+return Member0
+status Member1
+return Member0
+status Member1
+status Member1
+status Member0
+return Member0
+borrow Member1
+status Member3
+return Member3
+return Member2
+borrow Member1
+status Member0
+status Member2
+status Member2
+status Member3
+return Member1

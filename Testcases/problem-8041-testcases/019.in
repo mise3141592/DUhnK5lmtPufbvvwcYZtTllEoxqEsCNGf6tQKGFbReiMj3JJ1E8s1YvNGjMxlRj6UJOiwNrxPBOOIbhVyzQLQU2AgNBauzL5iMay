@@ -1,0 +1,100 @@
+changex 1000000000
+repeat 30265
+    changex 668876883
+    cw
+    repeat 1
+        repeat 1
+            repeat 1
+                repeat 1
+                    cw
+                end
+                move 5
+                changex 676627576
+            end
+            move -4
+            move -914415477
+            repeat 1
+                cw
+                repeat 1
+                    repeat 1
+                        changey 812324957
+                    end
+                end
+                move -3
+                ccw
+                move -4
+            end
+            changey 788838792
+            cw
+            repeat 1
+                changey 315411476
+                repeat 1
+                    move -562767640
+                    move 1
+                    repeat 1
+                        move -670040698
+                    end
+                    cw
+                end
+                ccw
+                move 0
+                repeat 1
+                    changex 464265520
+                    changex -784877552
+                    move 282566272
+                end
+                move 0
+            end
+            changex -3
+            ccw
+        end
+        repeat 1
+            changex -5
+        end
+    end
+end
+repeat 2008
+    cw
+    changey 5
+    repeat 1
+        move 0
+        cw
+        repeat 48
+            move -2
+        end
+        repeat 7
+            move -863185583
+        end
+        move -83013093
+    end
+    move -40183599
+    cw
+    changex 754240703
+    move 284974433
+    move -935699797
+    cw
+end
+move -307970240
+move -4
+repeat 2
+    move -480437274
+    changey -565217423
+    repeat 1297
+        changey -154556161
+        changex 54081838
+        move 5
+        changex 267731514
+        repeat 1
+            repeat 1
+                changey 0
+            end
+        end
+        move -369956206
+        move 994959044
+    end
+end
+move -936996077
+changey -1
+repeat 1174
+    move 319271795
+end

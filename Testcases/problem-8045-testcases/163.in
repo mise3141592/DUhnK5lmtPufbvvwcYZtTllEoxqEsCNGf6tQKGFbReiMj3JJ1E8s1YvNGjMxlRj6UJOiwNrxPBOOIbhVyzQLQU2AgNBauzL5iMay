@@ -1,0 +1,81 @@
+changey -507523604
+changey -292588030
+changey -120958761
+repeat 507413981
+    changey 1
+    repeat 67329304
+        changex 10
+        repeat 10
+            changey -365889966
+            changey 7
+        end
+        changex 51104208
+    end
+    repeat 620373888
+        changex -231560376
+        repeat 722077313
+            changex 975696473
+        end
+    end
+    repeat 999999997
+        repeat 5
+            changey 10
+            changex 1
+        end
+        changex -666746779
+        changex -608717025
+    end
+    changex 1000000000
+    changey 866463873
+end
+changex 221625824
+repeat 392540132
+    changey 774415582
+    repeat 7
+        repeat 819993777
+            changey 3
+            changex -10
+        end
+        repeat 204065607
+            changey -906683251
+        end
+    end
+    repeat 479358015
+        repeat 2
+            repeat 8
+                changex 7
+                changex -730452886
+                repeat 587734246
+                    changey -603223123
+                    changey -95385598
+                end
+            end
+            changex 6
+            changex 0
+            changex -400288563
+            changex 185244083
+        end
+        repeat 999999999
+            changex 4
+        end
+        repeat 317062884
+            changey -258267163
+        end
+        repeat 4
+            changex -712489156
+        end
+    end
+    changex -123488395
+end
+changey -162704062
+repeat 9
+    repeat 6
+        repeat 940436538
+            repeat 5
+                changex -1
+            end
+        end
+        changey 104287802
+    end
+end
+changex 9

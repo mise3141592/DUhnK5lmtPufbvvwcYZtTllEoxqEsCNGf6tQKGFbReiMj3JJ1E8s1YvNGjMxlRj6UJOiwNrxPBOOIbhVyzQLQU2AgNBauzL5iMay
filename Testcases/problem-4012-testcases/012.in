@@ -1,0 +1,27 @@
+10
+X17
+X3
+J15
+J10
+Y8
+J11
+E17
+W18
+P11
+H6
+15
+show P11
+show X17
+cancel E17
+show H6
+show J15
+show X17
+reserve X3
+reserve X17
+show J10
+cancel X17
+cancel J11
+reserve H6
+reserve P11
+cancel Y8
+show X17

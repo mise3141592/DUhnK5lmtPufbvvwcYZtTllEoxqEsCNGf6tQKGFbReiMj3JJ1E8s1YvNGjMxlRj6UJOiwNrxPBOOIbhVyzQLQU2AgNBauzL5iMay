@@ -1,0 +1,39 @@
+15
+E3
+Y17
+N8
+B18
+A1
+H10
+Y2
+T3
+Q8
+B3
+N20
+Z1
+K3
+V4
+E17
+22
+show B3
+show Z1
+show A1
+show K3
+reserve N20
+cancel V4
+reserve H10
+cancel H10
+cancel K3
+show T3
+reserve Y17
+show Z1
+cancel K3
+reserve Y17
+reserve B3
+show V4
+cancel E17
+reserve T3
+show Q8
+show N20
+show E17
+reserve E17

@@ -1,0 +1,12 @@
+28 11
+get
+get
+set 11
+get
+get
+decrease
+increase
+set 21
+get
+decrease
+set 12

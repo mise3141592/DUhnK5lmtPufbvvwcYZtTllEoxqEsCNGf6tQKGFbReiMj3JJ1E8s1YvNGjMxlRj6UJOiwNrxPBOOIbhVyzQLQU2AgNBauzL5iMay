@@ -1,0 +1,100 @@
+repeat 999999997
+    repeat 6
+        repeat 8
+            repeat 4
+                repeat 1000000000
+                    repeat 999999997
+                        repeat 1000000000
+                            repeat 62371453
+                                changex -6
+                            end
+                        end
+                    end
+                    cw
+                    move 230866676
+                end
+                move 199881471
+                repeat 849652495
+                    changex -593145651
+                    changex 3
+                    changex -1
+                end
+            end
+        end
+        repeat 189312958
+            repeat 623829766
+                move 551320153
+                repeat 60572547
+                    ccw
+                end
+                repeat 5
+                    changex 523552109
+                end
+                ccw
+            end
+            repeat 629706896
+                move -4
+                repeat 846888281
+                    repeat 87061519
+                        changex 77122501
+                    end
+                end
+                move -581873338
+            end
+            repeat 247713268
+                move -1
+            end
+        end
+        repeat 999999997
+            move -717280301
+        end
+    end
+    repeat 1
+        repeat 826261610
+            changex 1
+            changey 5
+        end
+        move -5
+        changey -4
+    end
+    repeat 4
+        repeat 3
+            repeat 1000000000
+                move -422263037
+            end
+            move -1
+            move 1000000000
+        end
+    end
+    repeat 6
+        repeat 9
+            move 757329598
+            changey 222225622
+        end
+        changey -883337788
+    end
+    cw
+end
+changex -890701640
+repeat 968855188
+    repeat 988529021
+        ccw
+        changey 195785892
+    end
+end
+repeat 913688502
+    cw
+    move -440523897
+end
+changey 1
+repeat 7
+    changex -4
+end
+cw
+repeat 1
+    repeat 999999999
+        move -749811452
+        changex -8
+    end
+end
+move -999999999

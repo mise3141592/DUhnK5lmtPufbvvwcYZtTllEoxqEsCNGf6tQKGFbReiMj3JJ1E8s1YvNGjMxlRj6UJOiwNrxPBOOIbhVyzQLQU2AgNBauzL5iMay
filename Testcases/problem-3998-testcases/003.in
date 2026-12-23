@@ -1,0 +1,19 @@
+8
+0 29 -94 -1798 26271
+10 0 420 38 3612
+26 0 2028 42 40050
+0 16 -94 -96 50
+-16 13 800 52 6527
+16 7 928 -28 -11475
+-22 5 -1056 180 -7964
+0 25 32 -1600 26912
+9
+2 normal
+5 isParabola
+1 normal
+4 tangentline 96 -50
+3 isParabola
+2 isEllipse
+5 isHyperbola
+2 isHyperbola
+6 tangentline 3 37

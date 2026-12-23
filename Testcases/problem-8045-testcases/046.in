@@ -1,0 +1,100 @@
+repeat 1000000000
+    repeat 183111045
+        repeat 7
+            repeat 437255096
+                move 0
+            end
+            repeat 3
+                repeat 8
+                    move 760801199
+                end
+            end
+            ccw
+            changey 6
+        end
+        move 400538935
+        move -926231046
+    end
+    repeat 4
+        move 8
+    end
+    repeat 5
+        repeat 619411077
+            repeat 891318346
+                repeat 7
+                    cw
+                    move 540863469
+                end
+            end
+            cw
+            changex -65206480
+        end
+    end
+    cw
+    repeat 8
+        changex -345073735
+        ccw
+    end
+end
+repeat 3
+    changex -1
+    repeat 1
+        repeat 6
+            repeat 369256967
+                move -912343403
+                move -314610695
+                repeat 628764999
+                    move 1000000000
+                    move 821614180
+                end
+                changex -610089505
+            end
+            repeat 617973840
+                repeat 3
+                    move 435346405
+                    changey 231936337
+                end
+                repeat 952675105
+                    move 314814165
+                    repeat 995702049
+                        ccw
+                    end
+                    ccw
+                end
+            end
+            repeat 2
+                move 8
+                move 547591019
+                move 428878473
+            end
+            changex -759186336
+        end
+        cw
+        changex 6
+    end
+    move -288475306
+    repeat 1
+        move 131238538
+    end
+    move -1
+end
+changey 833610418
+repeat 2
+    repeat 201984120
+        ccw
+        repeat 1
+            ccw
+        end
+    end
+end
+repeat 1000000000
+    repeat 871290889
+        cw
+    end
+    move -6
+    cw
+end
+changey 999999999
+repeat 4
+    ccw
+end

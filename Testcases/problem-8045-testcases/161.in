@@ -1,0 +1,100 @@
+repeat 293938545
+    changex -1
+    repeat 917259745
+        changex -1000000000
+        changex 907355123
+    end
+end
+changey -10
+repeat 742974617
+    changex -232619471
+    changex 0
+    repeat 1
+        changex -152198806
+        changex 0
+        repeat 10
+            changex 946392807
+            repeat 9
+                changex -637893611
+                changex -4
+            end
+            changex 4
+            changex 2
+        end
+        changex 236402484
+        changex -1
+        changex -539973093
+        changey -999999999
+        repeat 290968080
+            repeat 116452566
+                changey 999999999
+                changex -999999999
+                changex 228452586
+            end
+            repeat 4
+                changey -1000000000
+                changex -220043203
+            end
+        end
+        changey -1
+        changex 866986590
+    end
+    changex 684420497
+    changey -9
+    changey -3
+    changex 0
+    changex 999999999
+    changey 258535971
+    repeat 2
+        changex -9
+        changex 0
+        changex -8
+        changex 9
+        repeat 5
+            changex -4
+            changex -794979366
+            changex -12238684
+        end
+        repeat 181016899
+            repeat 2
+                changex 0
+                changex 1000000000
+                changex 1000000000
+                changex -1000000000
+                changex -4
+                changex 3
+            end
+        end
+        changey -9
+        changex 0
+        changey -749406727
+        changey -814162282
+    end
+    changey -1
+    changex -1000000000
+    changex 691569498
+    repeat 941926861
+        changex 87666532
+        changex 621726801
+    end
+    changex 7
+    changex 0
+end
+changey -999999999
+changey 90218958
+changex -999999999
+repeat 656600965
+    repeat 352728946
+        repeat 866606403
+            changex -146197662
+            changex 2
+        end
+    end
+    changex 291524417
+end
+repeat 999999998
+    changex -471218910
+    repeat 98300712
+        changex 8
+    end
+end

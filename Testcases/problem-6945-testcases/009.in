@@ -1,0 +1,22 @@
+move -475448674
+move 335571094
+repeat 545878182
+    changex 1000000000
+    ccw
+    cw
+    changex -864226616
+    changey -8
+    repeat 969739106
+        changey 910412274
+        move 999999999
+        move 11459795
+    end
+    move -1
+    ccw
+    move 4
+end
+move 851969138
+repeat 678847852
+    move -24106263
+    move 1
+end

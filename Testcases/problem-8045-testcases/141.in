@@ -1,0 +1,10 @@
+changey 140112611
+cw
+changex -9
+move 738737875
+cw
+repeat 142
+    repeat 3
+        move -555824757
+    end
+end

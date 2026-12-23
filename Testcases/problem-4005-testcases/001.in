@@ -1,0 +1,29 @@
+14 28
+set 13
+set 20
+get
+get
+get
+increase
+set 20
+set 33
+get
+get
+set 27
+get
+decrease
+increase
+set 33
+decrease
+set 5
+set 25
+set 35
+get
+increase
+get
+set 21
+increase
+get
+get
+increase
+decrease

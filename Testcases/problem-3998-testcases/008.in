@@ -1,0 +1,100 @@
+43
+-29 0 348 20 -464
+1 4 -92 -16 -9212
+0 -16 18 -32 -232
+-1 0 82 -96 1775
+-27 27 702 -594 3429
+-23 26 46 -1560 21904
+3 27 66 -1242 -33813
+-10 -30 -80 -240 50520
+-3 29 126 2030 26886
+0 -10 -20 200 -640
+15 -14 1200 -1148 3315
+-24 11 1776 220 13929
+-26 0 -1092 96 -8298
+0 24 40 768 5784
+11 -27 -330 -1620 -32814
+14 0 -1400 -76 32112
+0 -8 70 -16 -778
+-10 0 400 -92 -872
+-1 10 60 480 -1501
+14 0 -448 -2 3612
+18 -20 -1440 1880 -29960
+10 -16 -340 -992 14410
+0 -16 -88 -288 -5168
+24 8 2112 -48 20608
+0 -18 50 1188 -17302
+5 16 240 -256 -30485
+15 16 240 1568 16257
+-9 -14 378 -812 -13691
+18 30 144 -180 -45804
+-20 12 160 -168 9756
+-3 0 -168 6 -2094
+0 -14 52 -980 -19698
+0 6 32 -96 1536
+13 -9 494 -108 9985
+0 17 -6 68 -154
+0 19 20 -874 9491
+0 -12 -18 -120 456
+-23 26 -1012 -2236 -8347
+-3 19 276 -1140 -6739
+10 -18 600 1584 32594
+20 5 -1880 -90 39280
+0 27 22 1998 36941
+-9 14 -198 -224 27671
+55
+2 isHyperbola
+10 isParabola
+35 isParabola
+26 tangentline -67 53
+35 cent
+7 cent
+34 cent
+38 isEllipse
+38 normal
+37 normal
+17 cent
+8 isEllipse
+41 isHyperbola
+4 normal
+16 normal
+17 isEllipse
+12 isParabola
+18 isEllipse
+6 cent
+39 normal
+24 tangentline 9 -3
+14 normal
+18 normal
+41 normal
+17 cent
+35 cent
+11 tangentline -82 -16
+17 isParabola
+32 isParabola
+12 isEllipse
+21 isEllipse
+11 isEllipse
+11 normal
+34 normal
+18 normal
+7 isHyperbola
+38 cent
+40 normal
+20 normal
+27 normal
+33 normal
+13 isParabola
+41 cent
+1 cent
+5 isParabola
+13 isParabola
+32 isEllipse
+37 isHyperbola
+18 cent
+22 isHyperbola
+27 isEllipse
+32 isEllipse
+27 normal
+24 cent
+19 isHyperbola

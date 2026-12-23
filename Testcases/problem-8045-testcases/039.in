@@ -1,0 +1,98 @@
+repeat 1
+    repeat 4
+        repeat 209757103
+            changex 9
+            repeat 973651717
+                repeat 4
+                    repeat 611980618
+                        ccw
+                    end
+                end
+                cw
+            end
+            cw
+        end
+        repeat 999999998
+            repeat 4
+                repeat 327832839
+                    repeat 333189411
+                        ccw
+                    end
+                end
+                repeat 464783776
+                    repeat 528088700
+                        move 1
+                    end
+                    changex -3
+                end
+                cw
+            end
+            repeat 630391998
+                cw
+                cw
+            end
+            move -184045206
+        end
+        repeat 335557955
+            repeat 8
+                repeat 359360440
+                    move -999999999
+                end
+                changey 1
+            end
+            ccw
+        end
+        move -5
+    end
+    repeat 3
+        repeat 421756689
+            changex 675407127
+            repeat 9
+                repeat 196766695
+                    move -950493610
+                end
+            end
+            repeat 686146323
+                repeat 10
+                    move -1000000000
+                    move -4
+                end
+            end
+            changex -1
+        end
+        move -1000000000
+        ccw
+    end
+    move -1000000000
+    repeat 6
+        repeat 4
+            changey 1000000000
+            cw
+            move -926208549
+        end
+    end
+    move -999999999
+    changex 9
+    ccw
+end
+changey 6
+repeat 13771060
+    repeat 707444809
+        ccw
+    end
+    repeat 999999999
+        move -1
+        move -232153620
+        repeat 1
+            cw
+        end
+        move -942169466
+    end
+    cw
+    move 1
+end
+repeat 503275953
+    move -916715510
+end
+move 5
+move 10

@@ -1,0 +1,30 @@
+repeat 100534
+    ccw
+    repeat 1
+        move -1000000000
+    end
+    move 0
+    repeat 1
+        move -437153909
+        changex -1
+    end
+    repeat 1
+        cw
+    end
+    ccw
+    changey 391826344
+end
+repeat 65241
+    repeat 1
+        move -835619500
+    end
+    move -1000000000
+    ccw
+end
+repeat 1
+    repeat 1
+        ccw
+    end
+    changex -9
+    move 0
+end

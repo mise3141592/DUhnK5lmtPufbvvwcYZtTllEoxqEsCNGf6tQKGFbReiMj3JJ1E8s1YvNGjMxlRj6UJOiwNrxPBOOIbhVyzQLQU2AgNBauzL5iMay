@@ -1,0 +1,100 @@
+repeat 1
+    repeat 9
+        repeat 2
+            repeat 1
+                repeat 1
+                    repeat 1
+                        repeat 1
+                            repeat 1
+                                repeat 1
+                                    repeat 1
+                                        repeat 1
+                                            repeat 1
+                                                repeat 1
+                                                    repeat 1
+                                                        repeat 1
+                                                            repeat 1
+                                                                repeat 1
+                                                                    repeat 1
+                                                                        repeat 1
+                                                                            repeat 1
+                                                                                repeat 1
+                                                                                    repeat 1
+                                                                                        repeat 1
+                                                                                            repeat 1
+                                                                                                repeat 1
+                                                                                                    repeat 1
+                                                                                                        repeat 1
+                                                                                                            repeat 1
+                                                                                                                repeat 1
+                                                                                                                    move 1
+                                                                                                                    changex 999999999
+                                                                                                                    changex -6
+                                                                                                                    changex -1
+                                                                                                                    move -77217877
+                                                                                                                    ccw
+                                                                                                                    move -1
+                                                                                                                    ccw
+                                                                                                                    move 445356177
+                                                                                                                    changex 962955549
+                                                                                                                    changey 242387915
+                                                                                                                    move 1
+                                                                                                                    ccw
+                                                                                                                    changey 662666224
+                                                                                                                    changey -497845496
+                                                                                                                    move -798315844
+                                                                                                                    changex 0
+                                                                                                                    changey -1
+                                                                                                                    changey -8
+                                                                                                                    changey -10
+                                                                                                                    move -999999999
+                                                                                                                    move -194529551
+                                                                                                                    changex -3
+                                                                                                                    move 993650712
+                                                                                                                    move -73280764
+                                                                                                                    ccw
+                                                                                                                    changey 0
+                                                                                                                    move -1
+                                                                                                                    move -1
+                                                                                                                    cw
+                                                                                                                    move 1
+                                                                                                                    move -999999999
+                                                                                                                    move -468417318
+                                                                                                                    changex 2
+                                                                                                                    cw
+                                                                                                                    ccw
+                                                                                                                    changex 831949666
+                                                                                                                    move -867207855
+                                                                                                                    ccw
+                                                                                                                    cw
+                                                                                                                    ccw
+                                                                                                                    cw
+                                                                                                                end
+                                                                                                            end
+                                                                                                        end
+                                                                                                    end
+                                                                                                end
+                                                                                            end
+                                                                                        end
+                                                                                    end
+                                                                                end
+                                                                            end
+                                                                        end
+                                                                    end
+                                                                end
+                                                            end
+                                                        end
+                                                    end
+                                                end
+                                            end
+                                        end
+                                    end
+                                end
+                            end
+                        end
+                    end
+                end
+            end
+        end
+    end
+end
